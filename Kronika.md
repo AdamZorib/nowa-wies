@@ -14,7 +14,7 @@ W 1570 roku spisywano podatek. „Nowa Wiesz” miała 22 [łany](https://adam
 
 ![„Nowa Wiesz ad parochiam Szampolin”](assets/nowawiesz1570.webp)
 
-Wpis o wsi w rejestrze podatku, po łacinie. Druk z XIX lub początku XX wieku. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
+Wpis o wsi w rejestrze podatku, po łacinie. Druk z 1911 roku. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
 
 Wieś należała do króla. Dlaczego więc płacił Konarski? Już w spisie dóbr królewskich z 1565 roku Nowa Wieś i Nowy Dwór były oddane panom z Konarzyn. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Najpewniej chodzi o Konarskich.
 
@@ -62,7 +62,7 @@ Wpis o pogrzebie Augusta Döpke w spisie kapelana. Druk z 1872 roku. [12](ht
 
 ### Pięćset jeden osób
 
-1 grudnia 1871 roku naliczono 54 domy i 501 mieszkańców. Trzystu dwóch urodziło się we wsi. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Trzy lata później Neuguth zostało siedzibą obwodu urzędowego, czyli małego urzędu dla kilku miejscowości. Kierował nim Zierold z folwarku Josephshof, tuż za wsią. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Potem przyszły poczta i urząd stanu cywilnego. [15](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566) [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+1 grudnia 1871 roku naliczono 54 domy i 501 mieszkańców. Trzystu dwóch urodziło się we wsi. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Od 1 października 1874 roku działał urząd stanu cywilnego Neuguth dla czterech miejscowości. Zapisywał narodziny, śluby i zgony. Prowadził go Zierold z folwarku Josephshof, tuż za wsią. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Potem przyszła poczta. [15](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566)
 
 ### Biblia i klucz
 
@@ -92,7 +92,7 @@ Ktoś złożył protest przeciw wyborom. Komisja sejmowa w Berlinie kazała wi�
 
 ### Dar dla muzeum
 
-Około 1900 roku nauczyciel Spors z Neuguth podarował muzeum w Gdańsku kawałek dużej urny bez ozdób. Dołożył do niej małą urnę z uchem, jeszcze jedno małe naczynie i kilka innych rzeczy. Gdzie je znaleziono, sprawozdanie nie podaje. [24](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47) W takich naczyniach grzebano popioły zmarłych na wiele wieków przed założeniem wsi. Podobny grób otwarto już w 1885 roku w sąsiednim majątku Neuhof. Leżała na nim płyta tak ciężka, że czterech mężczyzn ledwo ją odsunęło. W suchym piasku stały trzy dobrze zachowane urny. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
+Około 1900 roku nauczyciel Spors z Neuguth podarował muzeum w Gdańsku kawałek dużej urny bez ozdób. Dołożył do niej małą urnę z uchem, jeszcze jedno małe naczynie i kilka innych rzeczy. Gdzie je znaleziono, sprawozdanie nie podaje. [24](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47) W takich naczyniach grzebano popioły zmarłych na wiele wieków przed założeniem wsi. W sąsiednim majątku Neuhof otwarto stary grób z urnami. Gazeta pisała o tym w 1885 roku. Leżała na nim płyta tak ciężka, że czterech mężczyzn ledwo ją odsunęło. W suchym piasku stały trzy dobrze zachowane urny. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
 
 ![Dar nauczyciela Sporsa](assets/urna1900.webp)
 
@@ -164,7 +164,7 @@ Zaraz potem rozbudowano szkołę. Wieś dostała za 1985 rok tytuł „Sołectwo
 
 ### Szyny na złom
 
-Dawniej z tartaków w Nowej Wsi i Bielsku oraz ze składnicy w Nowej Brdzie odjeżdżało codziennie około trzydziestu wagonów z drewnem. Pociągi osobowe jeździły najpewniej do 1991 roku. [28](https://de.wikipedia.org/wiki/Przechlewo) Towarowe znikły około 1992 roku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 1995 roku kolej postanowiła rozebrać tory. Dyrektor firmy „Poltarex”, która miała tartak w Bielsku, proponował, że wymieni zużyte podkłady. Kolej się nie zgodziła. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+Dawniej z tartaków w Nowej Wsi i [Bielsku](https://adamzorib.github.io/bielsko/) oraz ze składnicy w Nowej Brdzie odjeżdżało codziennie około trzydziestu wagonów z drewnem. Pociągi osobowe jeździły najpewniej do 1991 roku. [28](https://de.wikipedia.org/wiki/Przechlewo) Towarowe znikły około 1992 roku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 1995 roku kolej postanowiła rozebrać tory. Dyrektor firmy „Poltarex”, która miała tartak w Bielsku, proponował, że wymieni zużyte podkłady. Kolej się nie zgodziła. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
 
 ### „Wszystko nam weźcie”
 
@@ -202,7 +202,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1871** — Spis: 501 mieszkańców. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-**1874** — Neuguth siedzibą obwodu urzędowego. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+**1 X 1874** — Zaczyna działać urząd stanu cywilnego Neuguth. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
 
 **6 II 1885** — Gazeta opisuje „mądrą” z Neuguth. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
 
@@ -271,7 +271,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **August Döpke** — żołnierz, pochowany we Francji w 1871 roku
 
-**Zierold** — naczelnik obwodu, z folwarku Josephshof
+**Zierold** — pierwszy urzędnik stanu cywilnego, z folwarku Josephshof
 
 **„mądra” z Neuguth** — wróżyła z Biblii i klucza, 1885 rok
 
@@ -339,7 +339,7 @@ Folwark, o którego 32 mieszkańców pytano w pruskim sejmie. [20](https://www
 
 W lipcu 1899 roku grad zniszczył pola także tutaj. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
 
-**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Nowa Wieś na mapie z 1935 roku
 
@@ -375,7 +375,7 @@ W 1927 roku do szkoły w Neuguth chodziło 142 dzieci. [60](http://maps.mapyw
 
 ### Folwark Josefshof (Josefshof)
 
-W 1874 roku mieszkał tu Zierold, naczelnik obwodu. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+W 1874 roku mieszkał tu Zierold, pierwszy urzędnik stanu cywilnego. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
 
 ## Neuguth im Kreis Schlochau
 
@@ -406,7 +406,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 5. [L. Weber, Preussen vor 500 Jahren, 1878](https://www.digitale-sammlungen.de/de/view/bsb11370481?page=384) · DE  
    Spis wsi z czasów krzyżackich, okręg człuchowski, wsie czynszowe, s. 370: „Neugut, Neugut” (nazwa dawna i nowa). — Tekst rozpoznany maszynowo · XII 2026
 
-6. [Rejestr poborowy województwa pomorskiego z 1570 r., wydanie drukowane](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up) · PL  
+6. [I. T. Baranowski (wyd.), Źródła dziejowe, t. XXIII: Prusy Królewskie, rejestr poborowy z 1570 r., Warszawa 1911](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up) · PL  
    S. 233: „Nowa Wiesz ad parochiam Szampolin” — 22 łany, Michał Konarski, sędzia człuchowski. — Odczyt ze skanu · XII 2026
 
 7. [K. Kościński, parafia Konarzyny, Roczniki Towarzystwa Naukowego w Toruniu 13, 1906](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
@@ -431,7 +431,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 484–485, nr 61: 54 domy, 501 mieszkańców, 518 w 1867 r., wyznania, umiejętność czytania. — Odczyt ze skanu · XII 2026
 
 14. [Amtsblatt für den Regierungsbezirk Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) · DE  
-   Utworzenie obwodu urzędowego Neuguth; naczelnik Zierold z Josephshof. — Tekst rozpoznany maszynowo · XII 2026
+   Dodatek z 1 X 1874, s. 3, nr 25: urząd stanu cywilnego Neuguth; urzędnik Zierold z Josephshof, zastępca Köppen z Neuhof. — Odczyt ze skanu · XII 2026
 
 15. [Amtsblatt für den Regierungsbezirk Marienwerder, 1884](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566) · DE  
    Agencja pocztowa w Neuguth: odjazd po nadejściu listonosza z Zechlau. — Tekst rozpoznany maszynowo · XII 2026
