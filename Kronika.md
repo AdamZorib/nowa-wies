@@ -1,0 +1,588 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1772 · Jak stara jest Nowa Wieś?
+
+Nowa Wieś leży kilka kilometrów na północny wschód od [Przechlewa](https://adamzorib.github.io/przechlewo/). Stoi przy małym placu, od którego odchodzi długa ulica w stronę dawnego dworca. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Do 1945 roku nazywała się Neuguth. [3](https://polona.pl/preview/8d8a61a2-8c44-4cde-9f0e-762fde73dc39) Dokumentu, którym ją założono, nie znaleźliśmy.
+
+Badacz z XIX wieku wpisał „Neugut” na listę wsi, które istniały już za Krzyżaków i płaciły im czynsz. [5](https://www.digitale-sammlungen.de/de/view/bsb11370481?page=384) Najpewniej to nasza Nowa Wieś. Inny historyk napisał, że przy nadaniu rozdano w Neuguth nieużytki. Daty nie podał. [49](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=382) Także kształt wsi, z domami wokół placu, wygląda na dawny. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+### „Nowa Wiesz”
+
+W 1570 roku spisywano podatek. „Nowa Wiesz” miała 22 [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i należała do parafii w [Sąpolnie](https://adamzorib.github.io/sapolno/). Dwa łany obsadzono dopiero niedawno, więc wieś jeszcze rosła albo podnosiła się po stratach. Podatek zapłacił Michał Konarski, sędzia ziemi człuchowskiej. Wyszło trzynaście florenów i dwanaście groszy. Dwa grosze były od jedynego zagrodnika, człowieka z małym kawałkiem ziemi. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
+
+![„Nowa Wiesz ad parochiam Szampolin”](assets/nowawiesz1570.webp)
+
+Wpis o wsi w rejestrze podatku, po łacinie. Druk z XIX lub początku XX wieku. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
+
+Wieś należała do króla. Dlaczego więc płacił Konarski? Już w spisie dóbr królewskich z 1565 roku Nowa Wieś i Nowy Dwór były oddane panom z Konarzyn. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Najpewniej chodzi o Konarskich.
+
+### Jedenastu gburów
+
+4 czerwca 1629 roku Mirosław Konarski, chorąży pomorski, spisał po polsku, co się należy kościołowi w [Konarzynach](https://adamzorib.github.io/konarzyny/). „Należy i Nowawieś z dawna”, czytamy w tym akcie. Mieszkało tu jedenastu gburów, czyli gospodarzy na całych gospodarstwach. Każdy dawał księdzu „czwertnię” żyta i pół „czwertni” owsa. Była to miara zboża, najpewniej ćwierć korca. Dwie puste włóki przyłączono już do folwarku. [7](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+
+![„Należy i Nowawieś z dawna”](assets/gburzy1629.webp)
+
+Początek zdania o Nowej Wsi w akcie Mirosława Konarskiego. Przedruk Konstantego Kościńskiego z 1906 roku. [7](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+
+Parafie mogły się o tę wieś spierać. W 1570 i 1653 roku zapisano ją przy Sąpolnie, a Konarski twierdził, że „z dawna” należy do Konarzyn. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up) [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) [7](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) W XIX wieku katolicy chodzili do Konarzyn, a ewangelicy do Sąpolna. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+### Kawał lasu dla Wojciechowskiego
+
+W 1736 roku starościna Anna Radziwiłłowa dała Stefanowi Wojciechowskiemu z Nowej Wsi „kawał borowizny przy drodze pietrzykowskiej”. Powstało tam pustkowie Kiełpinek. [8](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Pustkowiem nazywano samotne gospodarstwo w lesie.
+
+## 1772–1871 · Wieczne trzy pola
+
+Mapa z około 1800 roku pokazuje Neuguth na skraju mokrej doliny. Na południe prowadzą od niej drogi do Dąbrowy i Sąpolna. [59](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+![Neuguth między łąkami](assets/mapa1800.webp)
+
+Mapa z pomiarów z lat 1796–1802. Wieś leży na skraju mokrej doliny, na wschodzie widać Neuhoff i Sichts, czyli Żychce. [59](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Zmuszeni na zawsze
+
+Dawniej wieś dzieliła ziemię na trzy wielkie pola. Na jednym rosło zboże ozime, na drugim jare, a trzecie odpoczywało. W XIX wieku grunty rozdzielono między gospodarzy, żeby każdy mógł gospodarować po swojemu. Tak przynajmniej miało być.
+
+W 1847 roku gazeta opisała, jak to wyszło w Przechlewie, Nowej Wsi i kilku innych wsiach. Każdy gospodarz dostał kawałek w każdym z trzech starych pól. Zostało więc po staremu. Rolnicy są „zmuszeni wiecznie gospodarować na trzech polach”, narzekał autor. [10](https://www.digitale-sammlungen.de/de/view/bsb10137000?page=680)
+
+### Czterdzieści osiem domów
+
+Urzędowa książka z 1868 roku podaje 102 budynki, w tym 48 domów. Mieszkało tu 486 osób: 271 ewangelików i 206 katolików, a poza nimi garstka innych. Wieś miała własną szkołę. Uczyły się w niej też dzieci z majątku Neuhof. [11](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n224/mode/1up)
+
+### Pogrzeb we Francji
+
+Zimą 1871 roku kończyła się wojna Prus z Francją. Heinrich Bauer, kapelan z Badenii, pracował w niemieckich szpitalach polowych we Francji. Chował tam zmarłych żołnierzy. Prowadził spis pogrzebów „na pamiątkę dla bliskich”. Pod 3 lutego, o trzeciej po południu, zapisał Augusta Döpke z 21. pułku, z Neugut w powiecie człuchowskim. Pogrzeb był najpewniej w Dijon. To ostatnia miejscowość, którą kapelan wymienił przed tą datą. Razem z nim chowano sierżanta z Badenii. Obok kapelan zanotował słowa psalmu: „Pan nie opuszcza swoich”. [12](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155) Na co umarł Döpke, w spisie nie ma.
+
+![„Pan nie opuszcza swoich”](assets/dopke1871.webp)
+
+Wpis o pogrzebie Augusta Döpke w spisie kapelana. Druk z 1872 roku. [12](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
+
+## 1871–1918 · Klucz, grad i dworzec
+
+### Pięćset jeden osób
+
+1 grudnia 1871 roku naliczono 54 domy i 501 mieszkańców. Trzystu dwóch urodziło się we wsi. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Trzy lata później Neuguth zostało siedzibą obwodu urzędowego, czyli małego urzędu dla kilku miejscowości. Kierował nim Zierold z folwarku Josephshof, tuż za wsią. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Potem przyszły poczta i urząd stanu cywilnego. [15](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566) [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+### Biblia i klucz
+
+Zimą 1885 roku na folwarku tuż pod Chojnicami okradziono robotnicę. Poszła do „mądrej” kobiety w Neuguth. Ta wzięła rodzinną Biblię i rodzinny klucz, odprawiła swoje czary i bez wahania wskazała złodzieja. Miał nim być młody robotnik z tego samego folwarku. Podała nawet miejsce, gdzie miały leżeć skradzione rzeczy. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
+
+![Biblia i klucz](assets/madra1885.webp)
+
+Początek wiadomości z Chojnic z 2 lutego 1885 roku. W przedostatnim wierszu widać nazwę „Neuguth”. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
+
+Okradziona uwierzyła we wszystko. Znalazła kogoś, kto napisał jej doniesienie, i prokuratura kazała zrobić rewizję. Urzędnik nic nie znalazł. Dowiedział się za to, skąd wzięło się oskarżenie. Skończyło się tak, że niewinny robotnik podał okradzioną do sądu, a „mądrą” zaczęto ścigać za oszustwo. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up) Wyroku nie znamy.
+
+Gazeta nie podała powiatu, a wsi o nazwie Neuguth było kilka. Najpewniej chodzi o naszą. Wiadomość przyszła z Chojnic, a w następnej jest mowa o sąsiednim majątku Neuhof pod Przechlewem. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
+
+### Stu siedemdziesięciu jeden na jednego
+
+Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Nazywał się Hugo Schmidt i nie miał jeszcze trzydziestu lat. Uczniów wpisano stu siedemdziesięciu jeden. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) To ogromna liczba, bo cała wieś miała wtedy około 470 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Część dzieci przychodziła najpewniej z okolicy.
+
+### Trzydzieści dwie osoby
+
+Posłów do pruskiego sejmu wybierali elektorzy. Obwód, który miał ponad 1250 mieszkańców, dostawał ich pięciu. W 1893 roku obwód Neuguth liczył 1277 osób. Ale 32 z nich mieszkały na folwarku Eichenfelde. Bez nich elektorów byłoby tylko czterech. [19](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
+
+Ktoś złożył protest przeciw wyborom. Komisja sejmowa w Berlinie kazała więc zapytać landrata, czyli szefa powiatu, dlaczego Eichenfelde przydzielono właśnie tutaj. [20](https://www.digitale-sammlungen.de/de/view/bsb11502604?page=130) Landrat odpowiedział, że folwark graniczy z Neuguth i jest z nim „pod każdym względem” związany. Komisja przyznała mu rację, choć nie jednogłośnie. [21](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) Nauczycielowi Schmidtowi zarzucono jeszcze, że w innej wsi namawiał biedniejszych wyborców do głosowania na konserwatystów. Bez skutku. Wybrano tam na elektorów młynarza i szewca, a obaj głosowali na Wolszlegiera, przeciwnika konserwatystów. [19](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
+
+### Grad
+
+27 lipca 1899 roku nad Sąpolno, Nową Wieś, Dąbrowę i Przechlewo nadeszła burza. Zboże było już ścięte i stało na polach w snopach. Spadł grad wielkości małych kurzych jaj i całkiem je powalił. „Co jeszcze oszczędził grad, to deszcz wbił w ziemię”, napisała gazeta. Ziemniaki zaczęły gnić na polach. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
+
+### Dar dla muzeum
+
+Około 1900 roku nauczyciel Spors z Neuguth podarował muzeum w Gdańsku kawałek dużej urny bez ozdób. Dołożył do niej małą urnę z uchem, jeszcze jedno małe naczynie i kilka innych rzeczy. Gdzie je znaleziono, sprawozdanie nie podaje. [24](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47) W takich naczyniach grzebano popioły zmarłych na wiele wieków przed założeniem wsi. Podobny grób otwarto już w 1885 roku w sąsiednim majątku Neuhof. Leżała na nim płyta tak ciężka, że czterech mężczyzn ledwo ją odsunęło. W suchym piasku stały trzy dobrze zachowane urny. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
+
+![Dar nauczyciela Sporsa](assets/urna1900.webp)
+
+Sprawozdanie muzeum w Gdańsku. Zdanie o nauczycielu z Neuguth jest w lewej kolumnie. Urna na zdjęciu pochodzi z innej wsi, z Blękwitu. [24](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47)
+
+### „Dobre źródło utrzymania”
+
+W listopadzie 1900 roku kupiec Jacks chciał sprzedać swój sklep w Neuguth. Handlował tkaninami, mąką i towarami z dalekich krajów, takimi jak kawa. W ogłoszeniu zachwalał okolicę: dwa tartaki, duża huta szkła i kilka majątków. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962) Sprzedawał „z powodu okoliczności”. Jakich, nie napisał.
+
+W 1895 roku mieszkało tu dwunastu Żydów, dziesięć lat później już tylko czworo. [22](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Czy należał do nich Jacks, nie wiemy.
+
+### Trzecia stacja
+
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Dworzec stanął prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+![Budynki na trzech przystankach](assets/przetarg1901.webp)
+
+Kolej szuka firm, które postawią budynki w Sąpolnie, Przechlewie i Nowej Wsi. Oferty do 5 listopada, do godziny jedenastej. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
+
+W 1910 roku mieszkały tu 533 osoby, najwięcej ze wszystkich spisów. Po polsku mówiły 23, a pięć podało dwa języki. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+## 1918–1945 · Za polami Polska
+
+### Rowery w jedną stronę, kiełbasa w drugą
+
+Po pierwszej wojnie światowej wytyczono nową granicę. Konarzyny przypadły Polsce, a Neuguth zostało w Niemczech. [31](https://polona.pl/preview/00fbeda9-9b54-4b81-b2b5-b53c6f5f094a) Katolicy ze wsi mieli odtąd swój kościół parafialny za granicą. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+Na drodze do Nowej Karczmy, na północny wschód od wsi, stanął niemiecki urząd celny. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) W 1939 roku był osobną osadą w gminie. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Polska gazeta urzędowa z października 1936 roku wymienia przejście Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409) Były też inne drogi, bez okienka. Z Niemiec przemycano tytoń, alkohol, zegarki i rowery. Z Polski szły zwierzęta, mięso, kiełbasa i jajka. Jeszcze w 2006 roku gazeta pisała, że budynek straży granicznej w Nowej Wsi stoi do dziś. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643)
+
+### Szkoła wspólna
+
+W 1927 roku do szkoły chodziło 142 dzieci: 66 ewangelików i 76 katolików. Uczyli się razem, w trzech klasach. Nauczycieli było dwóch, jeden ewangelik i jeden katolik. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Budynek szkoły stał za wsią, przy drodze na północ. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+![142 uczniów, dwóch nauczycieli](assets/szkola1927.webp)
+
+Wiersz 276 w urzędowym spisie szkół. Wiersz wyżej to inne Neuguth, w powiecie Fraustadt, dziś Wschowa. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+### Przed wojną
+
+W 1939 roku gmina miała 466 mieszkańców i 132 gospodarstwa domowe. Największy był majątek Eichenfelde, 325 hektarów. Dwudziestu trzech gospodarzy miało mniej niż pięć. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Co działo się tu w czasie wojny, nie wiemy. Nie znaleźliśmy żadnego źródła.
+
+## 1945–1989 · Tartak, sum i kościół
+
+### Szkoła w sierpniu
+
+Walki o Przechlewo skończyły się 28 lutego 1945 roku. W marcu w gminie pojawili się pierwsi osadnicy. 15 sierpnia zaczęto w Nowej Wsi organizować szkołę. W tym samym miesiącu znów ruszył pociąg. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+We wrześniu 1947 roku mieszkało tu 79 rodzin polskich i jedenaście ukraińskich. [35](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców wysiedlono tego lata z południowo-wschodniej Polski, w akcji „Wisła”. Tu mieli zacząć od nowa, wśród ludzi, którzy sami przyjechali niedawno.
+
+### Tartak przy młynie
+
+W styczniu i lutym 1947 roku państwo ogłosiło listy zakładów, które przejmie. Był na nich młyn z tartakiem parowym w Nowej Wsi. Jako dawnego właściciela podano Franza Austena. [36](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Tartak pracował dalej. W latach sześćdziesiątych gazeta chwaliła go za drewno wysyłane za granicę. [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66119) [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68056)
+
+![„Przy młynie tartak parowy”](assets/tartak1947.webp)
+
+Nr 1638 w wykazie zakładów do przejęcia przez państwo. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71)
+
+### Sum
+
+Maksymilian Hoppe z Nowej Wsi pracował sezonowo w państwowym gospodarstwie rybackim. 19 maja 1966 roku złowił w niewielkim Jeziorze Kiełpińskim suma. Ryba ważyła 30 kilogramów i miała 172 centymetry, „tyle, co rosły człowiek”. Trafiła do baru rybnego w Chojnicach. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231)
+
+### Na półkach tylko ocet
+
+W 1983 roku wieś zaczęła budować kościół. „Na chwałę Bożą pracowała cała wieś, pomagały nawet dzieci”, opowiadał po latach ksiądz z Sąpolna. W sklepach brakowało wtedy wszystkiego. „Przecież na półkach stał tylko ocet”. Mimo to 13 lipca 1984 roku biskup Ignacy Jeż poświęcił gotową świątynię. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464)
+
+Zaraz potem rozbudowano szkołę. Wieś dostała za 1985 rok tytuł „Sołectwo – Mistrz Gospodarności”. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3533) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3597) Na początku 1989 roku uczniowie ze szkolnego koła PCK wysłali potrzebującym dzieciom zabawki i książki. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3894)
+
+## Od 1989 · „Szkoły nie oddamy”
+
+### Szyny na złom
+
+Dawniej z tartaków w Nowej Wsi i Bielsku oraz ze składnicy w Nowej Brdzie odjeżdżało codziennie około trzydziestu wagonów z drewnem. Pociągi osobowe jeździły najpewniej do 1991 roku. [28](https://de.wikipedia.org/wiki/Przechlewo) Towarowe znikły około 1992 roku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 1995 roku kolej postanowiła rozebrać tory. Dyrektor firmy „Poltarex”, która miała tartak w Bielsku, proponował, że wymieni zużyte podkłady. Kolej się nie zgodziła. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+
+### „Wszystko nam weźcie”
+
+W styczniu 2001 roku gmina chciała zostawić w Nowej Wsi tylko klasy od pierwszej do trzeciej. Starsze dzieci miały dojeżdżać do Przechlewa. We wsi nie było już przychodni, kolei ani poczty. „Wszystko nam weźcie, ale szkoły nie oddamy”, krzyczał jeden z mieszkańców na zebraniu. Rodzice zebrali 280 podpisów. Przypominali, że sami tę szkołę budowali, za darmo, po pracy. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+Nauczyciele bali się, że w Przechlewie dzieci trafią do zatłoczonych klas. Jeden nazwał takie klasy „przechowalniami pingwinów”. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Na przełomie lutego i marca głosowali radni. Dziewięciu było przeciw zmianom, pięciu za. Gmina zrezygnowała z oszczędności, prawie 150 tysięcy złotych. „Szkoła ocalała”, ogłosiła gazeta. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
+Nie na długo. W grudniu 2003 roku szkoła miała 63 dzieci i ani jednego ucznia w drugiej klasie. W 1996 roku nie urodziło się tu żadne dziecko. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74595) W styczniu 2006 roku szkoła jeszcze działała. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81564) W październiku gazeta pisała już o decyzji, żeby ją zamknąć. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) W 2007 roku dzieci z Nowej Wsi dojeżdżały do Przechlewa. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060) W 2010 roku na terenie dawnej szkoły urządzono plac zabaw. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636)
+
+### „Odnaleźć siebie”
+
+Na 1 czerwca 2002 roku zapowiedziano Dni Nowej Wsi. Miało zacząć działać Koło Przyjaciół Nowej Wsi, a na wystawie miały wisieć stare fotografie. Tytuł brzmiał „Odnaleźć siebie”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Cztery lata później wyremontowano świetlicę. Kosztowało to prawie 84 tysiące złotych, a ponad cztery tysiące dali mieszkańcy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) W 2008 i 2009 roku wieś miała najpiękniejszy wieniec na dożynkach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82456)
+
+### Dziś
+
+W 2021 roku w Nowej Wsi mieszkało 490 osób, prawie tyle samo co półtora wieku wcześniej. [1](https://pl.wikipedia.org/wiki/Nowa_Wie%C5%9B_(powiat_cz%C5%82uchowski)) [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Na drzewie w środku wsi wisi mała drewniana kapliczka. Tak było przynajmniej w 2009 roku, kiedy ktoś zrobił jej zdjęcie. [63](https://commons.wikimedia.org/wiki/File:Kapliczka_Nowa_Wies_Czluchowska.JPG)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**1565** — Wieś królewska, oddana panom z Konarzyn. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
+
+**1570** — Rejestr podatku: „Nowa Wiesz”, 22 łany. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up)
+
+**4 VI 1629** — Jedenastu gburów daje zboże księdzu z Konarzyn. [7](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+
+**1653** — Wieś zapisana przy kościele w Sąpolnie. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
+
+**1736** — Stefan Wojciechowski dostaje kawał lasu. [8](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1847** — Gazeta pisze o wsiach zmuszonych do trzech pól. [10](https://www.digitale-sammlungen.de/de/view/bsb10137000?page=680)
+
+**3 II 1871** — Kapelan chowa we Francji żołnierza Augusta Döpke. [12](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
+
+**1 XII 1871** — Spis: 501 mieszkańców. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+**1874** — Neuguth siedzibą obwodu urzędowego. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+
+**6 II 1885** — Gazeta opisuje „mądrą” z Neuguth. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
+
+**1887** — Około tego roku: jeden nauczyciel i 171 uczniów. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+
+**1893** — Wybory. Potem spór, czy folwark Eichenfelde wolno było doliczyć do Neuguth. [19](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
+
+**27 VII 1899** — Grad niszczy pola. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
+
+**XI 1900** — Kupiec Jacks sprzedaje sklep. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962)
+
+**15 X 1901** — Przetarg na budynki przystanku. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
+
+**1902** — Pierwszy pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo)
+
+**1 XII 1910** — Spis: 533 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+**1 V 1927** — W szkole jest 142 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**X 1936** — Przejście graniczne Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409)
+
+**15 VIII 1945** — Zaczyna się organizowanie polskiej szkoły. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+**II 1947** — Młyn z tartakiem na liście zakładów do przejęcia. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71)
+
+**14 IX 1947** — W wykazie 79 rodzin polskich i jedenaście ukraińskich. [35](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**19 V 1966** — Maksymilian Hoppe łowi suma. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231)
+
+**13 VII 1984** — Biskup poświęca nowy kościół. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464)
+
+**X 1995** — Decyzja o rozebraniu torów. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+
+**I 2001** — 280 podpisów w obronie szkoły. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+**III 2001** — Gazeta: „Szkoła ocalała”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
+**X 2006** — Świetlica po remoncie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
+
+**VII 2010** — Plac zabaw na terenie dawnej szkoły. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Nowej Wsi?
+
+*Wieś w granicach z danego roku; do 1939 roku gmina powiększyła się o sąsiednie folwarki*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1867 | 518 | Podano przy spisie z 1871 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 501 | 54 domy. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1885 | 473 | 289 ewangelików, 175 katolików, 9 Żydów. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 516 | 274 ewangelików, 230 katolików, 12 Żydów. [22](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 512 | 243 ewangelików, 265 katolików, 4 Żydów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 533 | 62 domy. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1939 | 466 | Większy obszar niż w 1910 roku. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
+| 2021 | 490 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/Nowa_Wie%C5%9B_(powiat_cz%C5%82uchowski)) |
+
+### Imiona i nazwiska
+
+**Michał Konarski** — sędzia ziemi człuchowskiej, 1570 rok
+
+**Mirosław Konarski** — chorąży pomorski, 1629 rok
+
+**Stefan Wojciechowski** — dostał kawał lasu w 1736 roku
+
+**August Döpke** — żołnierz, pochowany we Francji w 1871 roku
+
+**Zierold** — naczelnik obwodu, z folwarku Josephshof
+
+**„mądra” z Neuguth** — wróżyła z Biblii i klucza, 1885 rok
+
+**Hugo Schmidt** — nauczyciel, urodzony w 1859 roku
+
+**Spors** — nauczyciel, dał muzeum stare naczynia
+
+**Jacks** — kupiec, 1900 rok
+
+**Franz Austen** — dawny właściciel młyna i tartaku
+
+**Maksymilian Hoppe** — rybak, złowił suma w 1966 roku
+
+**Ignacy Jeż** — biskup, poświęcił kościół w 1984 roku
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj zestawu *Neuguth, Kreis Schlochau*. Pisano też *Neugut*, a po polsku *Nowawieś*. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [12](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155) [4](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) Uważaj na inne miejscowości o tej nazwie, na przykład w dawnych powiatach Kulm, Berent, Rosenberg i Fraustadt. Dzisiejsza „Nowa Wieś Człuchowska” to nazwa dawnego przystanku i poczty. [2](https://pl.wikipedia.org/wiki/Nowa_Wie%C5%9B_Cz%C5%82uchowska_(przystanek_kolejowy)) [38](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0)
+
+Urząd stanu cywilnego był na miejscu, w Neuguth. Ewangelicy należeli do parafii w Sąpolnie, katolicy do Konarzyn. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia z budowy kościoła i szkoły. Świadectwa ze szkoły w Nowej Wsi. Fotografie z wystawy „Odnaleźć siebie” z 2002 roku. Zdjęcia dworca, tartaku i budynku straży granicznej. Wspomnienia o tym, jak wieś wyglądała w 1945 roku.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Nową Wsią. Możesz przełączać polskie i niemieckie podpisy.
+
+### Nowa Wieś (Neuguth)
+
+W 1871 roku 54 domy i 501 mieszkańców. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+### Dawny dworzec (Bahnhof)
+
+Budynki zamówiono w październiku 1901 roku. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+### Przechlewo (Prechlau)
+
+Tu od 2001 roku miały dojeżdżać starsze dzieci. Wieś się wtedy nie zgodziła. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+### Sąpolno (Sampohl)
+
+Parafia Nowej Wsi w 1570 roku i dziś. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464)
+
+### Konarzyny (Groß Konarczyn)
+
+Tutejszemu księdzu gburzy z Nowej Wsi oddawali żyto i owies. Po 1920 roku wieś leżała już w Polsce. [7](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [31](https://polona.pl/preview/00fbeda9-9b54-4b81-b2b5-b53c6f5f094a)
+
+### Nowy Dwór (Neuhof)
+
+W 1885 roku otwarto tu stary grób z trzema urnami. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
+
+### Żychce (Sichts)
+
+Sąsiednia wieś, na mapie z około 1800 roku „Sichts”. [59](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
+
+### Eichenfelde (Eichenfelde)
+
+Folwark, o którego 32 mieszkańców pytano w pruskim sejmie. [20](https://www.digitale-sammlungen.de/de/view/bsb11502604?page=130)
+
+### Dąbrowa (Damerau)
+
+W lipcu 1899 roku grad zniszczył pola także tutaj. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
+
+**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Nowa Wieś na mapie z 1935 roku
+
+Zaczynamy na dworcu i idziemy przez całą wieś do szkoły i folwarku. Część miejsc może być prywatna.
+
+### Dworzec (Bf.)
+
+Na mapie widać budynek i kilka torów. Po torach nie ma już ruchu. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+
+### Młyn przy dworcu (D.M.)
+
+Skrót „D.M.” znaczy najpewniej młyn parowy, „Dampfmühle”. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+### Tartak (Schneidemühle)
+
+Stoi przy drodze między dworcem a wsią. Po wojnie wysyłał drewno za granicę. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66119)
+
+### Długa ulica (Dorfstraße)
+
+Domy stoją po obu stronach drogi, która prowadzi w stronę dworca. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+### Plac (Dorfanger)
+
+Najstarsza część wsi. Domy stoją tu wokół owalnego placu. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+### Staw (Teich)
+
+Mały zbiornik o poszarpanych brzegach, tuż przy drodze na północ. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+### Szkoła (Sch.)
+
+W 1927 roku do szkoły w Neuguth chodziło 142 dzieci. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+### Folwark Josefshof (Josefshof)
+
+W 1874 roku mieszkał tu Zierold, naczelnik obwodu. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+
+## Neuguth im Kreis Schlochau
+
+Nowa Wieś, bis 1945 Neuguth, liegt nordöstlich von Przechlewo (Prechlau). 1565 gehörte das Dorf dem König und war den Herren von Konarzyny überlassen. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) 1570 hatte „Nowa Wiesz“ 22 Hufen, die Steuer zahlte der Landrichter Michał Konarski. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up) 1629 gaben elf Bauern dem Pfarrer von Konarzyny Roggen und Hafer. [7](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+
+1885 berichtete eine Zeitung von einer „klugen Frau“ in Neuguth, die mit Erbbibel und Erbschlüssel einen Dieb bestimmte, und zwar den falschen. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up) 1902 kam die Eisenbahn. [28](https://de.wikipedia.org/wiki/Przechlewo) Nach 1920 verlief die polnische Grenze östlich des Dorfes. [31](https://polona.pl/preview/00fbeda9-9b54-4b81-b2b5-b53c6f5f094a)
+
+Einwohner: 501 im Jahr 1871, 473 im Jahr 1885, 533 im Jahr 1910, 466 im Jahr 1939. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+Zur Familienforschung: Standesamt Neuguth, evangelische Kirche Sampohl, katholische Pfarrei Groß Konarczyn. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Nowa Wieś (powiat człuchowski), Wikipedia](https://pl.wikipedia.org/wiki/Nowa_Wie%C5%9B_(powiat_cz%C5%82uchowski)) · PL  
+   Położenie, liczba mieszkańców w 2021 r., części sołectwa, nazwa kaszubska. — Opracowanie wtórne · odczyt XII 2026
+
+2. [Nowa Wieś Człuchowska (przystanek kolejowy), Wikipedia](https://pl.wikipedia.org/wiki/Nowa_Wie%C5%9B_Cz%C5%82uchowska_(przystanek_kolejowy)) · PL  
+   Położenie przystanku, linia 413, kilometraż. — Opracowanie wtórne · odczyt XII 2026
+
+3. [Informator adresowy, 1948](https://polona.pl/preview/8d8a61a2-8c44-4cde-9f0e-762fde73dc39) · PL  
+   S. 226 i 313: „Nowa Wieś — człuchowski — Neuguth”. — Tekst rozpoznany maszynowo · XII 2026
+
+4. [Skorowidz nazw miejscowości, 1920](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   S. 60 i 149: „Nowawieś — Neuguth — człuchowski”. — Tekst rozpoznany maszynowo · XII 2026
+
+5. [L. Weber, Preussen vor 500 Jahren, 1878](https://www.digitale-sammlungen.de/de/view/bsb11370481?page=384) · DE  
+   Spis wsi z czasów krzyżackich, okręg człuchowski, wsie czynszowe, s. 370: „Neugut, Neugut” (nazwa dawna i nowa). — Tekst rozpoznany maszynowo · XII 2026
+
+6. [Rejestr poborowy województwa pomorskiego z 1570 r., wydanie drukowane](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n252/mode/1up) · PL  
+   S. 233: „Nowa Wiesz ad parochiam Szampolin” — 22 łany, Michał Konarski, sędzia człuchowski. — Odczyt ze skanu · XII 2026
+
+7. [K. Kościński, parafia Konarzyny, Roczniki Towarzystwa Naukowego w Toruniu 13, 1906](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+   S. 92–93 (obrazy 100–101): akt z 4 VI 1629, jedenastu gburów w Nowejwsi; obraz 90: wykaz miejscowości parafii [tylko OCR]. — Odczyt ze skanu · XII 2026
+
+8. [K. Kościński, opracowanie o powiecie człuchowskim, 1909](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) · PL  
+   Obraz 72: nadanie z 1736 r. dla Stefana Wojciechowskiego „z Nowejwsi”, początek Kiełpinka. — Tekst rozpoznany maszynowo · XII 2026
+
+9. [Zeitschrift des Westpreußischen Geschichtsvereins 74, 1938](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) · DE  
+   Lustracja z 1565 r.: Neuhof i Neuguth to dobra królewskie oddane panom z Konarzyn. Dekanat człuchowski: w 1653 r. do Sąpolna należała Nowa Wieś. — Tekst rozpoznany maszynowo · XII 2026
+
+10. [Der Wächter an der Ostsee, 1847](https://www.digitale-sammlungen.de/de/view/bsb10137000?page=680) · DE  
+   S. 674: Prechlau i Neuguth po separacji gruntów nadal w trójpolówce. — Tekst rozpoznany maszynowo · XII 2026
+
+11. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n224/mode/1up) · DE  
+   S. 139: obszar, 48 domów, 486 mieszkańców, wyznania, szkoła, poczta Prechlau. — Odczyt ze skanu · XII 2026
+
+12. [H. Bauer, Erinnerungen eines Feldgeistlichen aus den badischen Feldlazarethen im Kriege 1870–71, Heidelberg 1872](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155) · DE  
+   Obraz 155, „Beerdigungsregister”: 3 II 1871, godz. 15, August Döpke, 21. pułk, 10. kompania, „aus Neugut, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
+
+13. [Die Gemeinden und Gutsbezirke … Provinz Preußen, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 61: 54 domy, 501 mieszkańców, 518 w 1867 r., wyznania, umiejętność czytania. — Odczyt ze skanu · XII 2026
+
+14. [Amtsblatt für den Regierungsbezirk Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) · DE  
+   Utworzenie obwodu urzędowego Neuguth; naczelnik Zierold z Josephshof. — Tekst rozpoznany maszynowo · XII 2026
+
+15. [Amtsblatt für den Regierungsbezirk Marienwerder, 1884](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566) · DE  
+   Agencja pocztowa w Neuguth: odjazd po nadejściu listonosza z Zechlau. — Tekst rozpoznany maszynowo · XII 2026
+
+16. [Thorner Zeitung nr 31, 6 II 1885](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up) · DE  
+   Doniesienie z Chojnic z 2 II: okradziona robotnica z Gizel u „mądrej” w Neuguth (dokończenie na następnej stronie); obok wiadomość o grobie z urnami w Neuhof. — Odczyt ze skanu · XII 2026
+
+17. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+   Nr 57 i strona następna: 473 ha, 55 domów, 473 mieszkańców, wyznania, parafie. — Odczyt ze skanu · XII 2026
+
+18. [B. Pompecki, Schul-Schematismus der Provinz Westpreußen, Gdańsk 1887, s. 118](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) · DE  
+   Neuguth: ewangelicka szkoła jednoklasowa, jeden nauczyciel, 171 uczniów. Hugo Schmidt, ur. 8 IV 1859. — Odczyt ze skanu · XII 2026
+
+19. [Stenographische Berichte, pruska Izba Poselska, 1894](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777) · DE  
+   S. 1477 i nast.: protest wyborczy, prawybory 1893 w obwodzie Neuguth, nauczyciel Schmidt. — Tekst rozpoznany maszynowo · XII 2026
+
+20. [Verhandlungen des Hauses der Abgeordneten, 1894](https://www.digitale-sammlungen.de/de/view/bsb11502604?page=130) · DE  
+   Pytania komisji: dlaczego folwark Eichenfelde przydzielono do obwodu Neuguth. — Tekst rozpoznany maszynowo · XII 2026
+
+21. [Stenographische Berichte, pruska Izba Poselska, 1895](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) · DE  
+   S. 1851–1852: odpowiedź landrata Kerstena z 14 VI 1894 i uchwała komisji. — Tekst rozpoznany maszynowo · XII 2026
+
+22. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   Nr 57 i strona następna: 472,8 ha, 54 domy, 516 mieszkańców, wyznania. — Odczyt ze skanu · XII 2026
+
+23. [Der Gesellige nr 178, 1 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423) · DE  
+   Gradobicie 27 VII 1899: Sampohl, Neugut, Neukirch, Damrau, Prechlau. — Tekst rozpoznany maszynowo · XII 2026
+
+24. [Amtlicher Bericht über die Verwaltung der … Sammlungen des Westpreussischen Provinzial-Museums, ok. 1900](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47) · DE  
+   S. 42 obrazu (s. 41–42 druku): nauczyciel Spors z Neuguth podarował fragment dużej urny bez ozdób. — Odczyt ze skanu · XII 2026
+
+25. [Der Gesellige nr 270, 17 XI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962) · DE  
+   Ogłoszenie: kupiec Jacks sprzedaje sklep w Neuguth. — Tekst rozpoznany maszynowo · XII 2026
+
+26. [Zentralblatt der Bauverwaltung, Anzeiger, 1901](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) · DE  
+   Przetarg z 15 X 1901 na budynki przystanków Sampohl, Prechlau i Neuguth. — Odczyt ze skanu · XII 2026
+
+27. [Zentralblatt der Bauverwaltung, Anzeiger, 1901](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) · DE  
+   Przetarg na studnie, część II: Neuguth, Neubraa, Bölzig, Flötenstein, Lanken. — Tekst rozpoznany maszynowo · XII 2026
+
+28. [Przechlewo, Wikipedia niemiecka](https://de.wikipedia.org/wiki/Przechlewo) · DE  
+   Otwarcie linii w 1902 r., ruch pasażerski do 1991 r. — Opracowanie wtórne · odczyt XII 2026
+
+29. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+   Nr 58: 471,7 ha, 57 domów, 512 mieszkańców, wyznanie i język. — Odczyt ze skanu · XII 2026
+
+30. [Gemeindelexikon, spis z 1 XII 1910, rejencja kwidzyńska](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+   Nr 58 i strona następna: 474,3 ha, 62 domy, 533 mieszkańców, wyznanie i język, parafie. — Odczyt ze skanu · XII 2026
+
+31. [Traktat pokoju z Niemcami, tekst polski, 1919](https://polona.pl/preview/00fbeda9-9b54-4b81-b2b5-b53c6f5f094a) · PL  
+   S. 25: przebieg granicy w okolicy Nowejwsi (Neuguth), Konarzyn, Kiełpina i Brzeźna. — Tekst rozpoznany maszynowo · XII 2026
+
+32. [Spis szkół powszechnych prowincji Marchia Graniczna, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
+   S. 75, nr 276: szkoła symultanna, 3 klasy, 142 uczniów, 2 nauczycieli. — Odczyt ze skanu · XII 2026
+
+33. [Orędownik Powiatowy Powiatu Chojnickiego nr 37, 14 X 1936](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409) · PL  
+   S. 1: przejście graniczne Nowa Karczma — Neuguth. — Tekst rozpoznany maszynowo · XII 2026
+
+34. [Gminy powiatu Schlochau, strona ziomkostwa](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) · DE  
+   Neuguth w 1939 r.: 792 ha, 466 mieszkańców, 132 gospodarstwa domowe, wielkość gospodarstw, osady. — Opracowanie wtórne · odczyt XII 2026
+
+35. [R. Drozd, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   Tabela 1, s. 236–238: rodziny polskie i ukraińskie 14 IX 1947; Nowa Wieś 79 i 11. Skan obejrzany przy opracowaniu wspólnego spisu. — Odczyt ze skanu · XII 2026
+
+36. [Szczeciński Dziennik Wojewódzki nr 1, 14 I 1947](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) · PL  
+   S. 12, nr 1222: „Tartak przy młynie, Neuguth Nowa Wieś”. — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Szczeciński Dziennik Wojewódzki nr 3, 14 II 1947](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) · PL  
+   S. 43 i 47: nr 1508 „Tartak przy młynie”, nr 1638 „przy młynie tartak parowy”, Franz Austen. — Odczyt ze skanu · XII 2026
+
+38. [Spis urzędów pocztowych, ok. 1948](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
+   S. 21 i 38: urząd w Nowej Wsi Człuchowskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+39. [Głos Słupski, początek II 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66119) · PL  
+   Tartak w Nowej Wsi, drewno na eksport. — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Głos Słupski nr 130, ok. 1 VI 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231) · PL  
+   Maksymilian Hoppe złowił 19 V 1966 suma: 30 kg, 172 cm. — Tekst rozpoznany maszynowo · XII 2026
+
+41. [Głos Słupski, I 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68056) · PL  
+   Tartak w Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+42. [Głos Pomorza, I 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3533) · PL  
+   Rozbudowa szkoły w Nowej Wsi w 1985 r. — Tekst rozpoznany maszynowo · XII 2026
+
+43. [Głos Pomorza, ok. 2 IV 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3597) · PL  
+   Tytuł „Sołectwo — Mistrz Gospodarności” za 1985 r. — Tekst rozpoznany maszynowo · XII 2026
+
+44. [Głos Pomorza, 19 I 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3894) · PL  
+   Koło PCK szkoły w Nowej Wsi wysłało zabawki i książki. — Tekst rozpoznany maszynowo · XII 2026
+
+45. [Głos Pomorza nr 233, 7–8 X 1995](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) · PL  
+   Decyzja o rozbiórce linii Słosinko–Przechlewo; wspomnienie pociągów z drewnem z Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [Dziennik Bałtycki, dodatek człuchowski, 12 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) · PL  
+   Obrona szkoły: wieś straciła już przychodnię, kolej i pocztę. — Tekst rozpoznany maszynowo · XII 2026
+
+47. [Dziennik Bałtycki, dodatek człuchowski, 2 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) · PL  
+   „Szkoła ocalała”: głosowanie 9 do 5. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [Dziennik Bałtycki, dodatek człuchowski, 15 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) · PL  
+   Kalendarium gminy: 1945, szkoła w Nowej Wsi 15 VIII, kolej, 1946–1949. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Zeitschrift für Ostforschung 5, 1956, s. 368](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=382) · DE  
+   Zdanie o nieużytkach rozdawanych przy nadaniu Prechlau (1341), Stolzenfelde (1350) i Neuguth. — Opracowanie wtórne · odczyt XII 2026
+
+50. [Dziennik Bałtycki, dodatek człuchowski, 12 XII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74595) · PL  
+   Dyskusja o szkołach gminy Przechlewo: 63 dzieci w Nowej Wsi, brak drugiej klasy. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Dziennik Bałtycki, dodatek człuchowski, 6 I 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81564) · PL  
+   Zapowiedź zbiórki pieniędzy w szkole w Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Dziennik Bałtycki, dodatek człuchowski, 27 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) · PL  
+   Otwarcie wyremontowanej świetlicy 20 X, 83 710,44 zł; wzmianka o decyzji zamknięcia szkoły. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Dziennik Bałtycki, dodatek człuchowski, 24 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643) · PL  
+   Przemyt przez granicę przed wojną; budynek straży granicznej w Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [Dziennik Bałtycki, dodatek człuchowski, 29 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060) · PL  
+   Dzieci z Nowej Wsi dojeżdżają do Przechlewa. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Dziennik Bałtycki, dodatek człuchowski, 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577) · PL  
+   Najpiękniejszy wieniec dożynkowy. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Dziennik Bałtycki, dodatek człuchowski, 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82456) · PL  
+   Najpiękniejszy wieniec dożynkowy. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Dziennik Bałtycki, dodatek człuchowski, 13 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464) · PL  
+   Budowa kościoła 1983–1984: „pracowała cała wieś”. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [Dziennik Bałtycki, dodatek człuchowski, 23 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) · PL  
+   Plac zabaw na terenie dawnej szkoły podstawowej. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Mapa 1∶150 000: „Neuguth” między dwiema mokrymi dolinami, na wschodzie „Neuhoff” i „Sichts”. — Odczyt ze skanu · XII 2026
+
+60. [Meßtischblatt 1∶25 000, arkusz 2169 Prechlau, pomiar 1921, wydanie 1927, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
+   Wieś z domami wokół placu, dworzec, młyn, tartak, szkoła i folwark Josefshof. — Odczyt ze skanu · XII 2026
+
+61. [Meßtischblatt 1∶25 000, arkusz 2170 Sampohl, wydanie 1941](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) · MAPA  
+   Okolica na wschód od wsi: Neuhof, Sichts, Konarzyny, Sampohl. Odnośnik prowadzi do spisu arkuszy. — Odczyt ze skanu · XII 2026
+
+62. [„Dziennik Człuchowski”, dodatek „Dziennika Bałtyckiego”, przełom maja i czerwca 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) · PL  
+   Zapowiedź Dni Nowej Wsi 1 czerwca: Koło Przyjaciół Nowej Wsi, wystawa starej fotografii „Odnaleźć siebie”. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [S. Czachorowski, zdjęcie drewnianej kapliczki na drzewie w środku wsi, 2009](https://commons.wikimedia.org/wiki/File:Kapliczka_Nowa_Wies_Czluchowska.JPG) · FOTO  
+   Wikimedia Commons, licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Nie znaleźliśmy dokumentu założenia wsi ani źródeł o latach wojny. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
