@@ -34,7 +34,7 @@ W 1736 roku starościna Anna Radziwiłłowa dała Stefanowi Wojciechowskiemu z
 
 ## 1772–1871 · Wieczne trzy pola
 
-Mapa z około 1800 roku pokazuje Neuguth na skraju mokrej doliny. Na południe prowadzą od niej drogi do Dąbrowy i Sąpolna. [61](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Mapa z około 1800 roku pokazuje Neuguth na skraju mokrej doliny. Na południe prowadzą od niej drogi do [Dąbrowy](https://adamzorib.github.io/dabrowa/) i Sąpolna. [61](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ![Neuguth między łąkami](assets/mapa1800.webp)
 
@@ -355,7 +355,7 @@ Folwark, o którego 32 mieszkańców pytano w pruskim sejmie. [20](https://www
 
 W lipcu 1899 roku grad zniszczył pola także tutaj. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
 
-**Kroniki okolicy** [Żychce](https://adamzorib.github.io/zychce/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Polnica](https://adamzorib.github.io/polnica/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Żychce](https://adamzorib.github.io/zychce/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Polnica](https://adamzorib.github.io/polnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Nowa Wieś na mapie z 1935 roku
 
