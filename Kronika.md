@@ -339,7 +339,7 @@ Folwark, o którego 32 mieszkańców pytano w pruskim sejmie. [20](https://www
 
 W lipcu 1899 roku grad zniszczył pola także tutaj. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
 
-**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Polnica](https://adamzorib.github.io/polnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Polnica](https://adamzorib.github.io/polnica/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Nowa Wieś na mapie z 1935 roku
 
