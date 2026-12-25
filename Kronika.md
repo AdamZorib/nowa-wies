@@ -40,6 +40,12 @@ Mapa z około 1800 roku pokazuje Neuguth na skraju mokrej doliny. Na południe
 
 Mapa z pomiarów z lat 1796–1802. Wieś leży na skraju mokrej doliny, na wschodzie widać Neuhoff i Sichts, czyli Żychce. [61](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Neuguth”, najpewniej szkoła wiejska w Nowej Wsi. [81](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) To najstarszy ślad szkoły we wsi, jaki mamy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [81](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Zmuszeni na zawsze
 
 Dawniej wieś dzieliła ziemię na trzy wielkie pola. Na jednym rosło zboże ozime, na drugim jare, a trzecie odpoczywało. W XIX wieku grunty rozdzielono między gospodarzy, żeby każdy mógł gospodarować po swojemu. Tak przynajmniej miało być.
@@ -247,6 +253,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1653** — Wieś zapisana przy kościele w Sąpolnie. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
 
 **1736** — Stefan Wojciechowski dostaje kawał lasu. [8](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1823** — Szkoła w Nowej Wsi zamawia kronikę wydaną w Królewcu. [81](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **1843** — Neuguth w książce odległości pocztowych. [69](https://www.digitale-sammlungen.de/de/view/bsb10014941?page=179)
 
@@ -702,6 +710,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [„Dziennik Bałtycki”, dodatek lokalny, 13 lutego 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341) · PL  
    Ile osób zostało w pracy w tartakach w Polnicy, Bielsku i Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+81. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Neuguth”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
