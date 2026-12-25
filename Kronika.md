@@ -80,7 +80,7 @@ Wpis o pogrzebie Augusta Döpke w spisie kapelana. Druk z 1872 roku. [12](ht
 
 ### Pięćset jeden osób
 
-1 grudnia 1871 roku naliczono 54 domy i 501 mieszkańców. Trzystu dwóch urodziło się we wsi. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Od 1 października 1874 roku działał urząd stanu cywilnego Neuguth dla czterech miejscowości. Zapisywał narodziny, śluby i zgony. Prowadził go Zierold z folwarku Josephshof, tuż za wsią. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Potem poczta wróciła do wsi. [15](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566) Od 20 lipca 1885 roku można tu było nadać telegram. [73](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=917)
+1 grudnia 1871 roku naliczono 54 domy i 501 mieszkańców. Trzystu dwóch urodziło się we wsi. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Od 1 października 1874 roku działał urząd stanu cywilnego Neuguth dla czterech miejscowości. Zapisywał narodziny, śluby i zgony. Prowadził go Zierold z folwarku Josephshof, tuż za wsią. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Potem poczta wróciła do wsi. [15](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566) Od 20 lipca 1885 roku można tu było nadać telegram. [73](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=917) W 1898 roku można też było zadzwonić, na przykład do Człuchowa. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 ### Biblia i klucz
 
@@ -718,6 +718,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Thorner Zeitung, 7 I 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) · DE  
    Wiadomość z Chojnic z 5 stycznia: spłonął budynek przystanku Neugut. — Odczyt ze skanu · XII 2026
+
+83. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
