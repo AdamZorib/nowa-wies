@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Jak stara jest Nowa Wieś?
 
-Nowa Wieś leży kilka kilometrów na północny wschód od [Przechlewa](https://adamzorib.github.io/przechlewo/). Stoi przy małym placu, od którego odchodzi długa ulica w stronę dawnego dworca. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Do 1945 roku nazywała się Neuguth. [3](https://polona.pl/preview/8d8a61a2-8c44-4cde-9f0e-762fde73dc39) Dokumentu, którym ją założono, nie znaleźliśmy.
+Nowa Wieś leży kilka kilometrów na północny wschód od [Przechlewa](https://adamzorib.github.io/przechlewo/). Stoi przy małym placu, od którego odchodzi długa ulica w stronę dawnego dworca. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Do 1945 roku nazywała się Neuguth. [3](https://polona.pl/preview/8d8a61a2-8c44-4cde-9f0e-762fde73dc39) Dokumentu, którym ją założono, nie znaleźliśmy.
 
 Badacz z XIX wieku wpisał „Neugut” na listę wsi, które istniały już za Krzyżaków i płaciły im czynsz. [5](https://www.digitale-sammlungen.de/de/view/bsb11370481?page=384) Najpewniej to nasza Nowa Wieś. Inny historyk napisał, że przy nadaniu rozdano w Neuguth nieużytki. Daty nie podał. [49](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=382) Także kształt wsi, z domami wokół placu, wygląda na dawny. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
@@ -34,11 +34,11 @@ W 1736 roku starościna Anna Radziwiłłowa dała Stefanowi Wojciechowskiemu z
 
 ## 1772–1871 · Wieczne trzy pola
 
-Mapa z około 1800 roku pokazuje Neuguth na skraju mokrej doliny. Na południe prowadzą od niej drogi do Dąbrowy i Sąpolna. [59](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Mapa z około 1800 roku pokazuje Neuguth na skraju mokrej doliny. Na południe prowadzą od niej drogi do Dąbrowy i Sąpolna. [61](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ![Neuguth między łąkami](assets/mapa1800.webp)
 
-Mapa z pomiarów z lat 1796–1802. Wieś leży na skraju mokrej doliny, na wschodzie widać Neuhoff i Sichts, czyli Żychce. [59](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Mapa z pomiarów z lat 1796–1802. Wieś leży na skraju mokrej doliny, na wschodzie widać Neuhoff i Sichts, czyli Żychce. [61](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Zmuszeni na zawsze
 
@@ -106,7 +106,7 @@ W 1895 roku mieszkało tu dwunastu Żydów, dziesięć lat później już tylk
 
 ### Trzecia stacja
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Dworzec stanął prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Dworzec stanął prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ![Budynki na trzech przystankach](assets/przetarg1901.webp)
 
@@ -120,19 +120,31 @@ W 1910 roku mieszkały tu 533 osoby, najwięcej ze wszystkich spisów. Po pols
 
 Po pierwszej wojnie światowej wytyczono nową granicę. Konarzyny przypadły Polsce, a Neuguth zostało w Niemczech. [31](https://polona.pl/preview/00fbeda9-9b54-4b81-b2b5-b53c6f5f094a) Katolicy ze wsi mieli odtąd swój kościół parafialny za granicą. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-Na drodze do Nowej Karczmy, na północny wschód od wsi, stanął niemiecki urząd celny. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) W 1939 roku był osobną osadą w gminie. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Polska gazeta urzędowa z października 1936 roku wymienia przejście Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409) Były też inne drogi, bez okienka. Z Niemiec przemycano tytoń, alkohol, zegarki i rowery. Z Polski szły zwierzęta, mięso, kiełbasa i jajka. Jeszcze w 2006 roku gazeta pisała, że budynek straży granicznej w Nowej Wsi stoi do dziś. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643)
+Na drodze do Nowej Karczmy, na północny wschód od wsi, stanął niemiecki urząd celny. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) W 1939 roku był osobną osadą w gminie. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Polska gazeta urzędowa z października 1936 roku wymienia przejście Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409) Były też inne drogi, bez okienka. Z Niemiec przemycano tytoń, alkohol, zegarki i rowery. Z Polski szły zwierzęta, mięso, kiełbasa i jajka. Jeszcze w 2006 roku gazeta pisała, że budynek straży granicznej w Nowej Wsi stoi do dziś. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643)
 
 ### Szkoła wspólna
 
-W 1927 roku do szkoły chodziło 142 dzieci: 66 ewangelików i 76 katolików. Uczyli się razem, w trzech klasach. Nauczycieli było dwóch, jeden ewangelik i jeden katolik. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Budynek szkoły stał za wsią, przy drodze na północ. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+W 1927 roku do szkoły chodziło 142 dzieci: 66 ewangelików i 76 katolików. Uczyli się razem, w trzech klasach. Nauczycieli było dwóch, jeden ewangelik i jeden katolik. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Budynek szkoły stał za wsią, przy drodze na północ. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ![142 uczniów, dwóch nauczycieli](assets/szkola1927.webp)
 
 Wiersz 276 w urzędowym spisie szkół. Wiersz wyżej to inne Neuguth, w powiecie Fraustadt, dziś Wschowa. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
+### Drezyna we mgle
+
+We wtorek 1 listopada 1938 roku o 6.13 pociąg do [Człuchowa](https://adamzorib.github.io/czluchow/) stanął na stacji Nowa Brda. Następna była Nowa Wieś. Nad okolicą wisiała gęsta mgła. Dwa kilometry dalej pociąg zderzył się z drezyną, czyli małym wozem kolejarzy, która jechała z przeciwka. Zginęli wszyscy czterej kolejarze z drezyny. Był wśród nich Konrad Vogler, nowy prezes szczecińskiego okręgu kolei. Na skarpie dawnego toru stoi mały kamień z literami „KV” i datą. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+
 ### Przed wojną
 
-W 1939 roku gmina miała 466 mieszkańców i 132 gospodarstwa domowe. Największy był majątek Eichenfelde, 325 hektarów. Dwudziestu trzech gospodarzy miało mniej niż pięć. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Co działo się tu w czasie wojny, nie wiemy. Nie znaleźliśmy żadnego źródła.
+W 1939 roku gmina miała 466 mieszkańców i 132 gospodarstwa domowe. Największy był majątek Eichenfelde, 325 hektarów. Dwudziestu trzech gospodarzy miało mniej niż pięć. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+### Posiłek na szopę
+
+Prakseda Gierszewska urodziła się w 1908 roku w Upiłce. Po pierwszej wojnie wieś znalazła się po polskiej stronie granicy. W 1936 roku Prakseda wyszła za mąż za Polaka z niemieckim obywatelstwem, gospodarza z Neuguth, czyli z Nowej Wsi. W 1940 roku zabrano go do niemieckiego wojska. Nigdy nie wrócił. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+
+W zabudowaniach gospodarstwa Prakseda ukrywała Polaków, od jednego do trzech naraz. Jedzenie nosił im jej siostrzeniec, jeszcze uczeń. „Ciocia miała do mnie wielkie zaufanie, bo wiedziałem o ukrywających się; nosiłem im posiłek na szopę”, wspominał. W grudniu 1944 roku gestapo aresztowało ją i jej brata. Po kilku tygodniach ich zwolniono. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+
+Przyjęła też pięcioro młodszego rodzeństwa tego chłopca, zwolnione z obozu w Potulicach. Warunkiem było miejsce u niemieckiej rodziny, a ona mieszkała po niemieckiej stronie. Dzieci zostały u niej do końca wojny. Prakseda zginęła w grudniu 1952 roku. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
 ## 1945–1989 · Tartak, sum i kościół
 
@@ -176,11 +188,11 @@ Nie na długo. W grudniu 2003 roku szkoła miała 63 dzieci i ani jednego ucz
 
 ### „Odnaleźć siebie”
 
-Na 1 czerwca 2002 roku zapowiedziano Dni Nowej Wsi. Miało zacząć działać Koło Przyjaciół Nowej Wsi, a na wystawie miały wisieć stare fotografie. Tytuł brzmiał „Odnaleźć siebie”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Cztery lata później wyremontowano świetlicę. Kosztowało to prawie 84 tysiące złotych, a ponad cztery tysiące dali mieszkańcy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) W 2008 i 2009 roku wieś miała najpiękniejszy wieniec na dożynkach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82456)
+Na 1 czerwca 2002 roku zapowiedziano Dni Nowej Wsi. Miało zacząć działać Koło Przyjaciół Nowej Wsi, a na wystawie miały wisieć stare fotografie. Tytuł brzmiał „Odnaleźć siebie”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Cztery lata później wyremontowano świetlicę. Kosztowało to prawie 84 tysiące złotych, a ponad cztery tysiące dali mieszkańcy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) W 2008 i 2009 roku wieś miała najpiękniejszy wieniec na dożynkach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82456)
 
 ### Dziś
 
-W 2021 roku w Nowej Wsi mieszkało 490 osób, prawie tyle samo co półtora wieku wcześniej. [1](https://pl.wikipedia.org/wiki/Nowa_Wie%C5%9B_(powiat_cz%C5%82uchowski)) [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Na drzewie w środku wsi wisi mała drewniana kapliczka. Tak było przynajmniej w 2009 roku, kiedy ktoś zrobił jej zdjęcie. [63](https://commons.wikimedia.org/wiki/File:Kapliczka_Nowa_Wies_Czluchowska.JPG)
+W 2021 roku w Nowej Wsi mieszkało 490 osób, prawie tyle samo co półtora wieku wcześniej. [1](https://pl.wikipedia.org/wiki/Nowa_Wie%C5%9B_(powiat_cz%C5%82uchowski)) [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Na drzewie w środku wsi wisi mała drewniana kapliczka. Tak było przynajmniej w 2009 roku, kiedy ktoś zrobił jej zdjęcie. [65](https://commons.wikimedia.org/wiki/File:Kapliczka_Nowa_Wies_Czluchowska.JPG)
 
 ## Kalendarium
 
@@ -223,6 +235,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 V 1927** — W szkole jest 142 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 **X 1936** — Przejście graniczne Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409)
+
+**1 XI 1938** — Pociąg zderza się z drezyną. Giną czterej kolejarze. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+
+**XII 1944** — Gestapo aresztuje Praksedę Gierszewską. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
 **15 VIII 1945** — Zaczyna się organizowanie polskiej szkoły. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
@@ -293,7 +309,7 @@ Szukaj zestawu *Neuguth, Kreis Schlochau*. Pisano też *Neugut*, a po polsku *N
 
 Urząd stanu cywilnego był na miejscu, w Neuguth. Ewangelicy należeli do parafii w Sąpolnie, katolicy do Konarzyn. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -309,7 +325,7 @@ W 1871 roku 54 domy i 501 mieszkańców. [13](https://www.digitale-sammlungen
 
 ### Dawny dworzec (Bahnhof)
 
-Budynki zamówiono w październiku 1901 roku. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Budynki zamówiono w październiku 1901 roku. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ### Przechlewo (Prechlau)
 
@@ -329,7 +345,7 @@ W 1885 roku otwarto tu stary grób z trzema urnami. [16](https://archive.org/
 
 ### Żychce (Sichts)
 
-Sąsiednia wieś, na mapie z około 1800 roku „Sichts”. [59](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [61](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
+Sąsiednia wieś, na mapie z około 1800 roku „Sichts”. [61](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
 
 ### Eichenfelde (Eichenfelde)
 
@@ -347,35 +363,35 @@ Zaczynamy na dworcu i idziemy przez całą wieś do szkoły i folwarku. Częś
 
 ### Dworzec (Bf.)
 
-Na mapie widać budynek i kilka torów. Po torach nie ma już ruchu. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+Na mapie widać budynek i kilka torów. Po torach nie ma już ruchu. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
 
 ### Młyn przy dworcu (D.M.)
 
-Skrót „D.M.” znaczy najpewniej młyn parowy, „Dampfmühle”. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Skrót „D.M.” znaczy najpewniej młyn parowy, „Dampfmühle”. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ### Tartak (Schneidemühle)
 
-Stoi przy drodze między dworcem a wsią. Po wojnie wysyłał drewno za granicę. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66119)
+Stoi przy drodze między dworcem a wsią. Po wojnie wysyłał drewno za granicę. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66119)
 
 ### Długa ulica (Dorfstraße)
 
-Domy stoją po obu stronach drogi, która prowadzi w stronę dworca. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Domy stoją po obu stronach drogi, która prowadzi w stronę dworca. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ### Plac (Dorfanger)
 
-Najstarsza część wsi. Domy stoją tu wokół owalnego placu. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+Najstarsza część wsi. Domy stoją tu wokół owalnego placu. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
 ### Staw (Teich)
 
-Mały zbiornik o poszarpanych brzegach, tuż przy drodze na północ. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Mały zbiornik o poszarpanych brzegach, tuż przy drodze na północ. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ### Szkoła (Sch.)
 
-W 1927 roku do szkoły w Neuguth chodziło 142 dzieci. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+W 1927 roku do szkoły w Neuguth chodziło 142 dzieci. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 ### Folwark Josefshof (Josefshof)
 
-W 1874 roku mieszkał tu Zierold, pierwszy urzędnik stanu cywilnego. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+W 1874 roku mieszkał tu Zierold, pierwszy urzędnik stanu cywilnego. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
 
 ## Neuguth im Kreis Schlochau
 
@@ -565,22 +581,28 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 58. [Dziennik Bałtycki, dodatek człuchowski, 23 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) · PL  
    Plac zabaw na terenie dawnej szkoły podstawowej. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+59. [ks. Jacek Halman, „Historia i kalendarium parafii pw. Ducha Świętego w Borowym Młynie”, cz. II, „Osorya” nr 3 (22) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) · PL  
+   S. 4: zderzenie pociągu z drezyną 1 listopada 1938 roku. Drugiego źródła jeszcze nie znaleźliśmy. — Opracowanie wtórne · odczyt XII 2026
+
+60. [Kamil Frymark, „Morderstwo w Nowej Wsi”, „Osorya” nr 3 (22) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) · PL  
+   S. 27–30: wojna w gospodarstwie w Neuguth. Autor jest z rodziny i korzysta ze wspomnień siostrzeńca. — Opracowanie wtórne · odczyt XII 2026
+
+61. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    Mapa 1∶150 000: „Neuguth” między dwiema mokrymi dolinami, na wschodzie „Neuhoff” i „Sichts”. — Odczyt ze skanu · XII 2026
 
-60. [Meßtischblatt 1∶25 000, arkusz 2169 Prechlau, pomiar 1921, wydanie 1927, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
+62. [Meßtischblatt 1∶25 000, arkusz 2169 Prechlau, pomiar 1921, wydanie 1927, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
    Wieś z domami wokół placu, dworzec, młyn, tartak, szkoła i folwark Josefshof. — Odczyt ze skanu · XII 2026
 
-61. [Meßtischblatt 1∶25 000, arkusz 2170 Sampohl, wydanie 1941](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) · MAPA  
+63. [Meßtischblatt 1∶25 000, arkusz 2170 Sampohl, wydanie 1941](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) · MAPA  
    Okolica na wschód od wsi: Neuhof, Sichts, Konarzyny, Sampohl. Odnośnik prowadzi do spisu arkuszy. — Odczyt ze skanu · XII 2026
 
-62. [„Dziennik Człuchowski”, dodatek „Dziennika Bałtyckiego”, przełom maja i czerwca 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) · PL  
+64. [„Dziennik Człuchowski”, dodatek „Dziennika Bałtyckiego”, przełom maja i czerwca 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) · PL  
    Zapowiedź Dni Nowej Wsi 1 czerwca: Koło Przyjaciół Nowej Wsi, wystawa starej fotografii „Odnaleźć siebie”. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [S. Czachorowski, zdjęcie drewnianej kapliczki na drzewie w środku wsi, 2009](https://commons.wikimedia.org/wiki/File:Kapliczka_Nowa_Wies_Czluchowska.JPG) · FOTO  
+65. [S. Czachorowski, zdjęcie drewnianej kapliczki na drzewie w środku wsi, 2009](https://commons.wikimedia.org/wiki/File:Kapliczka_Nowa_Wies_Czluchowska.JPG) · FOTO  
    Wikimedia Commons, licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
