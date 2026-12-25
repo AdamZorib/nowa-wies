@@ -126,7 +126,7 @@ W 1895 roku mieszkało tu dwunastu Żydów, dziesięć lat później już tylk
 
 ### Trzecia stacja
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Dworzec stanął prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ![Budynki na trzech przystankach](assets/przetarg1901.webp)
 
@@ -283,6 +283,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 X 1901** — Przetarg na budynki przystanku. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
 
 **1902** — Pierwszy pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo)
+
+**I 1905** — Pali się budynek stacji. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4)
 
 **1 XII 1910** — Spis: 533 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
@@ -713,6 +715,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Neuguth”. — Odczyt ze skanu · XII 2026
+
+82. [Thorner Zeitung, 7 I 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) · DE  
+   Wiadomość z Chojnic z 5 stycznia: spłonął budynek przystanku Neugut. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
