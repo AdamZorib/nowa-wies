@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Jak stara jest Nowa Wieś?
 
-Nowa Wieś leży kilka kilometrów na północny wschód od [Przechlewa](https://adamzorib.github.io/przechlewo/). Stoi przy małym placu, od którego odchodzi długa ulica w stronę dawnego dworca. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Do 1945 roku nazywała się Neuguth. [3](https://polona.pl/preview/8d8a61a2-8c44-4cde-9f0e-762fde73dc39) Dokumentu, którym ją założono, nie znaleźliśmy.
+Nowa Wieś leży kilka kilometrów na północny wschód od Przechlewa. Stoi przy małym placu, od którego odchodzi długa ulica w stronę dawnego dworca. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Do 1945 roku nazywała się Neuguth. [3](https://polona.pl/preview/8d8a61a2-8c44-4cde-9f0e-762fde73dc39) Dokumentu, którym ją założono, nie znaleźliśmy.
 
 Badacz z XIX wieku wpisał „Neugut” na listę wsi, które istniały już za Krzyżaków i płaciły im czynsz. [5](https://www.digitale-sammlungen.de/de/view/bsb11370481?page=384) Najpewniej to nasza Nowa Wieś. Inny historyk napisał, że przy nadaniu rozdano w Neuguth nieużytki. Daty nie podał. [49](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=382) Także kształt wsi, z domami wokół placu, wygląda na dawny. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
@@ -46,6 +46,18 @@ Dawniej wieś dzieliła ziemię na trzy wielkie pola. Na jednym rosło zboże oz
 
 W 1847 roku gazeta opisała, jak to wyszło w Przechlewie, Nowej Wsi i kilku innych wsiach. Każdy gospodarz dostał kawałek w każdym z trzech starych pól. Zostało więc po staremu. Rolnicy są „zmuszeni wiecznie gospodarować na trzech polach”, narzekał autor. [10](https://www.digitale-sammlungen.de/de/view/bsb10137000?page=680)
 
+### Kariolka o jedenastej w nocy
+
+Zanim powstała kolej, przez wieś jeździła poczta. W 1843 roku Neuguth miało własne hasło w pruskiej książce odległości pocztowych. Do [Człuchowa](https://adamzorib.github.io/czluchow/) było trzy mile, do Chojnic trzy i pół, do Miastka cztery, do Bytowa pięć i pół. [69](https://www.digitale-sammlungen.de/de/view/bsb10014941?page=179) Pruska mila to siedem i pół kilometra.
+
+![Neuguth w książce pocztowej](assets/poczta1843.webp)
+
+Odległości z Neuguth w milach: Biały Bór, Bytów, Kramarzyny, Czarne, Chojnice, Miastko i Człuchów. [69](https://www.digitale-sammlungen.de/de/view/bsb10014941?page=179)
+
+W 1851 roku tędy szła poczta z Chojnic do Miastka. [70](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=76) Woziła ją [kariolka](https://adamzorib.github.io/czarne/slownik.html#kariolka). W 1852 roku urząd w Berlinie wydrukował rozkład. Z Chojnic kariolka ruszała o siódmej rano, we wtorki, czwartki i piątki. Z Neuguth w poniedziałki, środy i piątki, o jedenastej w nocy. [71](https://www.digitale-sammlungen.de/de/view/bsb10514164?page=692)
+
+Jeszcze w książce z 1862 roku wieś ma swój urząd pocztowy. [72](https://www.digitale-sammlungen.de/de/view/bsb11962455?page=274) W książce z 1868 roku listy szły już przez Przechlewo. [11](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n224/mode/1up) Dlaczego pocztę zabrano, nie wiemy.
+
 ### Czterdzieści osiem domów
 
 Urzędowa książka z 1868 roku podaje 102 budynki, w tym 48 domów. Mieszkało tu 486 osób: 271 ewangelików i 206 katolików, a poza nimi garstka innych. Wieś miała własną szkołę. Uczyły się w niej też dzieci z majątku Neuhof. [11](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n224/mode/1up)
@@ -62,7 +74,7 @@ Wpis o pogrzebie Augusta Döpke w spisie kapelana. Druk z 1872 roku. [12](ht
 
 ### Pięćset jeden osób
 
-1 grudnia 1871 roku naliczono 54 domy i 501 mieszkańców. Trzystu dwóch urodziło się we wsi. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Od 1 października 1874 roku działał urząd stanu cywilnego Neuguth dla czterech miejscowości. Zapisywał narodziny, śluby i zgony. Prowadził go Zierold z folwarku Josephshof, tuż za wsią. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Potem przyszła poczta. [15](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566)
+1 grudnia 1871 roku naliczono 54 domy i 501 mieszkańców. Trzystu dwóch urodziło się we wsi. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Od 1 października 1874 roku działał urząd stanu cywilnego Neuguth dla czterech miejscowości. Zapisywał narodziny, śluby i zgony. Prowadził go Zierold z folwarku Josephshof, tuż za wsią. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Potem poczta wróciła do wsi. [15](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566) Od 20 lipca 1885 roku można tu było nadać telegram. [73](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=917)
 
 ### Biblia i klucz
 
@@ -79,6 +91,8 @@ Gazeta nie podała powiatu, a wsi o nazwie Neuguth było kilka. Najpewniej cho
 ### Stu siedemdziesięciu jeden na jednego
 
 Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Nazywał się Hugo Schmidt i nie miał jeszcze trzydziestu lat. Uczniów wpisano stu siedemdziesięciu jeden. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) To ogromna liczba, bo cała wieś miała wtedy około 470 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Część dzieci przychodziła najpewniej z okolicy.
+
+Wiosną część ludzi wyjeżdżała do pracy za Łabę, głównie na pola buraków w Saksonii. W książce z 1890 roku naliczono we wsi dwanaście takich osób na 473 mieszkańców. [77](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Trzydzieści dwie osoby
 
@@ -118,9 +132,21 @@ W 1910 roku mieszkały tu 533 osoby, najwięcej ze wszystkich spisów. Po pols
 
 ### Rowery w jedną stronę, kiełbasa w drugą
 
-Po pierwszej wojnie światowej wytyczono nową granicę. Konarzyny przypadły Polsce, a Neuguth zostało w Niemczech. [31](https://polona.pl/preview/00fbeda9-9b54-4b81-b2b5-b53c6f5f094a) Katolicy ze wsi mieli odtąd swój kościół parafialny za granicą. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Po pierwszej wojnie światowej wytyczono nową granicę. Konarzyny przypadły Polsce, a Neuguth zostało w Niemczech. [31](https://polona.pl/preview/00fbeda9-9b54-4b81-b2b5-b53c6f5f094a) Już 26 czerwca 1919 roku podało to wieczorne wydanie gazety z Monachium. [76](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423) Katolicy ze wsi mieli odtąd swój kościół parafialny za granicą. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 Na drodze do Nowej Karczmy, na północny wschód od wsi, stanął niemiecki urząd celny. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) W 1939 roku był osobną osadą w gminie. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Polska gazeta urzędowa z października 1936 roku wymienia przejście Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409) Były też inne drogi, bez okienka. Z Niemiec przemycano tytoń, alkohol, zegarki i rowery. Z Polski szły zwierzęta, mięso, kiełbasa i jajka. Jeszcze w 2006 roku gazeta pisała, że budynek straży granicznej w Nowej Wsi stoi do dziś. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643)
+
+### Dziewięć osób na polu
+
+12 marca 1927 roku w berlińskim Reichstagu poseł Ernst Putz, komunista, czytał na głos list. Znalazł go w piśmie drobnych rolników. List przyszedł z osady Neuhof, „poczta Neuguth”, tuż obok Nowej Wsi. Bank ziemski wydzielił tam z majątku jedenaście gospodarstw. Osadnicy pisali, że ziemia jest licha. W pierwszym roku zebrali z morgi cetnar żyta, czyli pięćdziesiąt kilogramów. Resztę majątku miał baron. Drugi, jeszcze większy majątek w tej samej gminie należał do innego barona. „Wobec obu baronów mamy ciężkie położenie”, skarżyli się. Wybory do rady gminy unieważniono po skardze. Komisji przewodniczył jeden z baronów. [67](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=534)
+
+![List z Neuhof](assets/osadnicy1927.webp)
+
+Początek listu osadników w protokole Reichstagu z 12 marca 1927 roku. W pierwszym wierszu: „Neuhoff, Post Neuguth”. [67](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=534)
+
+Dalej było o jednej rodzinie, która zalegała ze spłatami. 25 stycznia 1927 roku komornik z Człuchowa opróżnił jej dom, chociaż nikt nie znalazł jej innego mieszkania. Dziewięć osób, w tym małe dzieci, stanęło z meblami na polu. Był ostry mróz i wiatr. Zostali tam całą noc, do piątej po południu następnego dnia. Wieczorem urzędnik zawiózł ich z meblami do domu ubogich. Osadnicy pisali, że dom się wali i jest pełen szczurów. Leżał tam ciężko chory człowiek i ojciec rodziny nie chciał z nim mieszkać. Trzeciego dnia rodzina wciąż nie miała dachu nad głową. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535)
+
+Autorzy listu sami przenieśli się tu z Polski, „z miłości do niemieckiej ojczyzny”. „To niesłychany skandal, jak tu, na polskiej granicy, obchodzi się z ludźmi. W Polsce coś takiego się nie zdarzy”, napisali. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535) Znamy tylko ich stronę tej historii. Co stało się z rodziną później, nie wiemy.
 
 ### Szkoła wspólna
 
@@ -130,9 +156,17 @@ W 1927 roku do szkoły chodziło 142 dzieci: 66 ewangelików i 76 katolików.
 
 Wiersz 276 w urzędowym spisie szkół. Wiersz wyżej to inne Neuguth, w powiecie Fraustadt, dziś Wschowa. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
+### Kraków dzwoni
+
+Od 1 marca 1928 roku z Krakowa można było zadzwonić do Neuguth. Krakowski „Nowy Dziennik” wydrukował listę nowych połączeń z Niemcami. Obok Hanoweru i niemieckich uzdrowisk stało na niej kilkanaście miejscowości z powiatu człuchowskiego, wśród nich Neuguth, [Przechlewo](https://adamzorib.github.io/przechlewo/) i [Sąpolno](https://adamzorib.github.io/sapolno/). [74](https://polona.pl/preview/6bbbe7f5-76bb-42f6-905c-eacd89197785) Z Koźmina w Wielkopolsce też się dało. Trzy minuty rozmowy kosztowały trzy franki. [75](https://polona.pl/preview/f8dcb449-b11b-43bc-ab3f-f0cce9f6602a) Czy ktoś kiedyś zadzwonił, nie wiemy.
+
+![Telefon z Krakowa](assets/telefon1928.webp)
+
+Notatka z krakowskiego „Nowego Dziennika”. „Neuguth Kr. Schlochau” stoi w trzecim wierszu od dołu. [74](https://polona.pl/preview/6bbbe7f5-76bb-42f6-905c-eacd89197785)
+
 ### Drezyna we mgle
 
-We wtorek 1 listopada 1938 roku o 6.13 pociąg do [Człuchowa](https://adamzorib.github.io/czluchow/) stanął na stacji Nowa Brda. Następna była Nowa Wieś. Nad okolicą wisiała gęsta mgła. Dwa kilometry dalej pociąg zderzył się z drezyną, czyli małym wozem kolejarzy, która jechała z przeciwka. Zginęli wszyscy czterej kolejarze z drezyny. Był wśród nich Konrad Vogler, nowy prezes szczecińskiego okręgu kolei. Na skarpie dawnego toru stoi mały kamień z literami „KV” i datą. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+We wtorek 1 listopada 1938 roku o 6.13 pociąg do Człuchowa stanął na stacji Nowa Brda. Następna była Nowa Wieś. Nad okolicą wisiała gęsta mgła. Dwa kilometry dalej pociąg zderzył się z drezyną, czyli małym wozem kolejarzy, która jechała z przeciwka. Zginęli wszyscy czterej kolejarze z drezyny. Był wśród nich Konrad Vogler, nowy prezes szczecińskiego okręgu kolei. Na skarpie dawnego toru stoi mały kamień z literami „KV” i datą. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
 ### Przed wojną
 
@@ -162,6 +196,10 @@ W styczniu i lutym 1947 roku państwo ogłosiło listy zakładów, które prz
 
 Nr 1638 w wykazie zakładów do przejęcia przez państwo. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71)
 
+### „Jeden skandal”
+
+W październiku 1949 roku dziennikarz „Ilustrowanego Kuriera Polskiego” opisał stację Nowa Wieś Człuchowska. Nikt na niej nie pracował. „Wszystkie szyby powybijane, otwory okienne zabite deskami”, napisał. Z pieca kaflowego została „kupka gliny”, a ściany pokrywały niecenzuralne napisy. „Jeden skandal”. Dziennikarz pytał, czy nie taniej zabezpieczyć takie budynki od razu, niż potem je remontować. Dodał, że podobnych stacji widział więcej. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up)
+
 ### Sum
 
 Maksymilian Hoppe z Nowej Wsi pracował sezonowo w państwowym gospodarstwie rybackim. 19 maja 1966 roku złowił w niewielkim Jeziorze Kiełpińskim suma. Ryba ważyła 30 kilogramów i miała 172 centymetry, „tyle, co rosły człowiek”. Trafiła do baru rybnego w Chojnicach. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231)
@@ -177,6 +215,8 @@ Zaraz potem rozbudowano szkołę. Wieś dostała za 1985 rok tytuł „Sołectwo
 ### Szyny na złom
 
 Dawniej z tartaków w Nowej Wsi i [Bielsku](https://adamzorib.github.io/bielsko/) oraz ze składnicy w Nowej Brdzie odjeżdżało codziennie około trzydziestu wagonów z drewnem. Pociągi osobowe jeździły najpewniej do 1991 roku. [28](https://de.wikipedia.org/wiki/Przechlewo) Towarowe znikły około 1992 roku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 1995 roku kolej postanowiła rozebrać tory. Dyrektor firmy „Poltarex”, która miała tartak w Bielsku, proponował, że wymieni zużyte podkłady. Kolej się nie zgodziła. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+
+W styczniu 2009 roku „Poltarex” złożył wniosek o upadłość. W trzech tartakach, w Bielsku, [Polnicy](https://adamzorib.github.io/polnica/) i Nowej Wsi, pracę straciły 72 osoby. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) W Nowej Wsi zostało kilku ludzi. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341)
 
 ### „Wszystko nam weźcie”
 
@@ -208,7 +248,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1736** — Stefan Wojciechowski dostaje kawał lasu. [8](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+**1843** — Neuguth w książce odległości pocztowych. [69](https://www.digitale-sammlungen.de/de/view/bsb10014941?page=179)
+
 **1847** — Gazeta pisze o wsiach zmuszonych do trzech pól. [10](https://www.digitale-sammlungen.de/de/view/bsb10137000?page=680)
+
+**1852** — Rozkład kariolki do Chojnic. [71](https://www.digitale-sammlungen.de/de/view/bsb10514164?page=692)
 
 **3 II 1871** — Kapelan chowa we Francji żołnierza Augusta Döpke. [12](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
 
@@ -217,6 +261,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 X 1874** — Zaczyna działać urząd stanu cywilnego Neuguth. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
 
 **6 II 1885** — Gazeta opisuje „mądrą” z Neuguth. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
+
+**20 VII 1885** — Telegraf na poczcie. [73](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=917)
 
 **1887** — Około tego roku: jeden nauczyciel i 171 uczniów. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
@@ -232,7 +278,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1910** — Spis: 533 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
+**25 I 1927** — Komornik wystawia rodzinę na mróz w Neuhof. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535)
+
 **1 V 1927** — W szkole jest 142 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**1 III 1928** — Z Krakowa można zadzwonić do Neuguth. [74](https://polona.pl/preview/6bbbe7f5-76bb-42f6-905c-eacd89197785)
 
 **X 1936** — Przejście graniczne Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409)
 
@@ -246,6 +296,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — W wykazie 79 rodzin polskich i jedenaście ukraińskich. [35](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+**X 1949** — Gazeta opisuje zniszczoną stację. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up)
+
 **19 V 1966** — Maksymilian Hoppe łowi suma. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231)
 
 **13 VII 1984** — Biskup poświęca nowy kościół. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464)
@@ -257,6 +309,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 2001** — Gazeta: „Szkoła ocalała”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
 
 **X 2006** — Świetlica po remoncie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
+
+**6 I 2009** — Wniosek o upadłość firmy „Poltarex”. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
 
 **VII 2010** — Plac zabaw na terenie dawnej szkoły. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636)
 
@@ -296,6 +350,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Spors** — nauczyciel, dał muzeum stare naczynia
 
 **Jacks** — kupiec, 1900 rok
+
+**Ernst Putz** — poseł komunistyczny, w 1927 roku czytał w Reichstagu list osadników
 
 **Franz Austen** — dawny właściciel młyna i tartaku
 
@@ -604,6 +660,48 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+67. [Verhandlungen des Reichstags, 283. posiedzenie, 12 marca 1927, s. 9420–9421](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=534) · DE  
+   Poseł Putz czyta list osadników z Neuhof, poczta Neuguth: podział majątku, plony, wybory do rady gminy. — Odczyt ze skanu · XII 2026
+
+68. [Verhandlungen des Reichstags, 283. posiedzenie, 12 marca 1927, s. 9422](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535) · DE  
+   Dalszy ciąg listu: wyrzucenie rodziny osadnika z domu 25 stycznia 1927 roku. — Odczyt ze skanu · XII 2026
+
+69. [Post-Meilenzeiger, 1843, s. 171](https://www.digitale-sammlungen.de/de/view/bsb10014941?page=179) · DE  
+   Pruska książka odległości pocztowych. Hasło Neuguth z odległościami do siedmiu stacji. — Odczyt ze skanu · XII 2026
+
+70. [Amtsblatt für den Regierungsbezirk Marienwerder, 1851](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=76) · DE  
+   Wykaz kursów pocztowych: kariolka z Chojnic do Miastka przez Neuguth. — Odczyt ze skanu · XII 2026
+
+71. [Amtsblatt des Königlichen Post-Departements, 1852, s. 570](https://www.digitale-sammlungen.de/de/view/bsb10514164?page=692) · DE  
+   Rozkład kariolki pocztowej między Chojnicami a Neuguth. — Odczyt ze skanu · XII 2026
+
+72. [Hugo Franz von Brachelli, Geographie und Statistik des Königreichs Preußen, Lipsk 1862, s. 262](https://www.digitale-sammlungen.de/de/view/bsb11962455?page=274) · DE  
+   Neuguth: 400 mieszkańców i urząd pocztowy (Postexpedition). — Odczyt ze skanu · XII 2026
+
+73. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 29, 22 lipca 1885, s. 189](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=917) · DE  
+   Ogłoszenie o otwarciu telegrafu przy agencji pocztowej w Neuguth 20 lipca 1885 roku. — Odczyt ze skanu · XII 2026
+
+74. [„Nowy Dziennik”, Kraków, 27 lutego 1928, s. 13](https://polona.pl/preview/6bbbe7f5-76bb-42f6-905c-eacd89197785) · PL  
+   Lista miejscowości w Niemczech, z którymi Kraków dostał połączenie telefoniczne. — Odczyt ze skanu · XII 2026
+
+75. [„Orędownik Urzędowy Powiatu Koźmińskiego”, 12 maja 1928](https://polona.pl/preview/f8dcb449-b11b-43bc-ab3f-f0cce9f6602a) · PL  
+   Spis miejscowości w Niemczech, do których można telefonować, z opłatą za trzy minuty. Neuguth pod numerem 87. — Odczyt ze skanu · XII 2026
+
+76. [„Münchner Neueste Nachrichten”, nr 246, 26 czerwca 1919, s. 1](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423) · DE  
+   Artykuł „Die neue Ostgrenze”: które wsie zostają w Niemczech, a które przypadają Polsce. — Odczyt ze skanu · XII 2026
+
+77. [Karl Kaerger, Die Sachsengängerei, 1890, s. 263](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   Tabela z liczbą osób wyjeżdżających ze wsi do pracy sezonowej na zachodzie Niemiec. — Odczyt ze skanu · XII 2026
+
+78. [„Ilustrowany Kurier Polski”, nr 278, 9 października 1949, s. 3](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) · PL  
+   Rubryka „W krzywym zwierciadle”: opuszczona stacja Nowa Wieś Człuchowska. — Odczyt ze skanu · XII 2026
+
+79. [„Dziennik Bałtycki”, dodatek lokalny, 23 stycznia 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) · PL  
+   Wniosek o upadłość firmy Poltarex i zwolnienia w trzech tartakach. — Tekst rozpoznany maszynowo · XII 2026
+
+80. [„Dziennik Bałtycki”, dodatek lokalny, 13 lutego 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341) · PL  
+   Ile osób zostało w pracy w tartakach w Polnicy, Bielsku i Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
