@@ -128,6 +128,10 @@ W 1895 roku mieszkało tu dwunastu Żydów, dziesięć lat później już tylk
 
 W listopadzie 1901 roku nauczyciel Franz Schlumm z Nowej Wsi dostał nową posadę. Była w Chile, w Ameryce Południowej. Od 15 stycznia 1902 roku miał uczyć w niemieckim seminarium w Valparaíso, mieście nad Oceanem Spokojnym. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1) Seminarium to najpewniej szkoła dla przyszłych nauczycieli. Czy tam popłynął i czy wrócił, nie wiemy.
 
+![„Nach Südamerika”](assets/u_schlumm1901.webp)
+
+Po polsku: do Ameryki Południowej. Neuguth to Nowa Wieś. Gazeta pisze Valparaiso, miasto w Chile. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1)
+
 ### Trzecia stacja
 
 W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
@@ -137,6 +141,10 @@ W październiku 1901 roku kolej szukała firm, które postawią budynki na prz
 Kolej szuka firm, które postawią budynki w Sąpolnie, Przechlewie i Nowej Wsi. Oferty do 5 listopada, do godziny jedenastej. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
 
 W 1910 roku mieszkały tu 533 osoby, najwięcej ze wszystkich spisów. Po polsku mówiły 23, a pięć podało dwa języki. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+### Wypadek przy kotle
+
+Tuż obok wsi leżała osada z młynem, Prechlauer Mühle, dzisiejsze Przechlewko. Rano 17 stycznia 1912 roku pracował tam przy kotle Karl Schlichter z Człuchowa. Uczył się na ślusarza. Poparzył się tak ciężko, że odwieziono go do szpitala w Chojnicach. Gazeta pisała, że może nie przeżyć. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5) Co było dalej, nie wiemy.
 
 ## 1918–1945 · Za polami Polska
 
@@ -293,6 +301,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1905** — Pali się budynek stacji. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4)
 
 **1 XII 1910** — Spis: 533 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+**17 I 1912** — Uczeń ślusarza parzy się przy kotle. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5)
 
 **25 I 1927** — Komornik wystawia rodzinę na mróz w Neuhof. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535)
 
@@ -633,7 +643,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Zapowiedź zbiórki pieniędzy w szkole w Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
 
 52. [Dziennik Bałtycki, dodatek człuchowski, 27 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) · PL  
-   Otwarcie wyremontowanej świetlicy 20 X, 83 710,44 zł; wzmianka o decyzji zamknięcia szkoły. — Tekst rozpoznany maszynowo · XII 2026
+   Otwarcie wyremontowanej świetlicy 20 X, 83 710,44 zł; wzmianka o decyzji zamknięcia szkoły. — Tekst rozpoznany maszynowo · XII 2026
 
 53. [Dziennik Bałtycki, dodatek człuchowski, 24 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643) · PL  
    Przemyt przez granicę przed wojną; budynek straży granicznej w Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
@@ -660,7 +670,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 27–30: wojna w gospodarstwie w Neuguth. Autor jest z rodziny i korzysta ze wspomnień siostrzeńca. — Opracowanie wtórne · odczyt XII 2026
 
 61. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000: „Neuguth” między dwiema mokrymi dolinami, na wschodzie „Neuhoff” i „Sichts”. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000: „Neuguth” między dwiema mokrymi dolinami, na wschodzie „Neuhoff” i „Sichts”. — Odczyt ze skanu · XII 2026
 
 62. [Meßtischblatt 1∶25 000, arkusz 2169 Prechlau, pomiar 1921, wydanie 1927, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
    Wieś z domami wokół placu, dworzec, młyn, tartak, szkoła i folwark Josefshof. — Odczyt ze skanu · XII 2026
@@ -730,6 +740,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [„Die Presse”, Toruń, nr 268, 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1) · DE  
    Wiadomość z 8 listopada: nauczyciel z Nowej Wsi dostaje posadę w Valparaíso — Odczyt ze skanu · XII 2026
+
+85. [„Die Presse”, Toruń, nr 15, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5) · DE  
+   Wiadomość z Człuchowa z 17 stycznia: wypadek w Prechlauer Mühle — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
