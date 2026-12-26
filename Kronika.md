@@ -126,7 +126,7 @@ W 1895 roku mieszkało tu dwunastu Żydów, dziesięć lat później już tylk
 
 ### Posada za oceanem
 
-W listopadzie 1901 roku nauczyciel Franz Schlumm z Nowej Wsi dostał nową posadę. Była w Chile, w Ameryce Południowej. Od 15 stycznia 1902 roku miał uczyć w niemieckim seminarium w Valparaíso, mieście nad Oceanem Spokojnym. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1) Seminarium to najpewniej szkoła dla przyszłych nauczycieli. Czy tam popłynął i czy wrócił, nie wiemy.
+W listopadzie 1901 roku gazeta podała, że nauczyciel Franz Schlumm z Nowej Wsi dostał nową posadę. Była w Chile, w Ameryce Południowej. Od 15 stycznia 1902 roku miał uczyć w niemieckim seminarium w Valparaíso, mieście nad Oceanem Spokojnym. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1) Seminarium to najpewniej szkoła dla przyszłych nauczycieli. Czy tam popłynął i czy wrócił, nie wiemy.
 
 ![„Nach Südamerika”](assets/u_schlumm1901.webp)
 
