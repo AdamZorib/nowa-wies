@@ -106,6 +106,20 @@ Posłów do pruskiego sejmu wybierali elektorzy. Obwód, który miał ponad 1250
 
 Ktoś złożył protest przeciw wyborom. Komisja sejmowa w Berlinie kazała więc zapytać landrata, czyli szefa powiatu, dlaczego Eichenfelde przydzielono właśnie tutaj. [20](https://www.digitale-sammlungen.de/de/view/bsb11502604?page=130) Landrat odpowiedział, że folwark graniczy z Neuguth i jest z nim „pod każdym względem” związany. Komisja przyznała mu rację, choć nie jednogłośnie. [21](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) Nauczycielowi Schmidtowi zarzucono jeszcze, że w innej wsi namawiał biedniejszych wyborców do głosowania na konserwatystów. Bez skutku. Wybrano tam na elektorów młynarza i szewca, a obaj głosowali na Wolszlegiera, przeciwnika konserwatystów. [19](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
 
+### Towarzystwa pastora
+
+W lutym 1894 roku gazeta z Grudziądza napisała o pastorze Endemannie z [Sąpolna](https://adamzorib.github.io/sapolno/). Założył w okolicy ewangelickie towarzystwa mężczyzn i młodzieńców. Były w pięciu miejscowościach, także w Nowej Wsi. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_046_246702) Co robiły i jak długo działały, nie wiemy.
+
+### Ogień późnym wieczorem
+
+21 listopada 1895 roku, późnym wieczorem, zapaliło się u gospodarza Gischewskiego. Ogień „z szybkością błyskawicy” przeszedł na budynek dla zwierząt i na stodołę. Zwierzęta uratowano, przepadło tylko trochę drobiu. Spaliła się za to cała pasza. Nie była ubezpieczona. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604)
+
+![„Mit Blitzesschnelle”](assets/u_pozar1895.webp)
+
+Po polsku: z szybkością błyskawicy. Neuguth to dawna nazwa Nowej Wsi. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604)
+
+W kwietniu 1907 roku gazeta z Torunia pisała o innym pożarze. Spalił się dom i budynki gospodarza Isbauera, który mieszkał poza wsią, na wybudowaniu. Zwierzęta ledwo uratowano. On też nie był ubezpieczony. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599216)
+
 ### Grad
 
 27 lipca 1899 roku nad Sąpolno, Nową Wieś, Dąbrowę i Przechlewo nadeszła burza. Zboże było już ścięte i stało na polach w snopach. Spadł grad wielkości małych kurzych jaj i całkiem je powalił. „Co jeszcze oszczędził grad, to deszcz wbił w ziemię”, napisała gazeta. Ziemniaki zaczęły gnić na polach. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
@@ -123,6 +137,14 @@ Sprawozdanie muzeum w Gdańsku. Zdanie o nauczycielu z Neuguth jest w lewej 
 W listopadzie 1900 roku kupiec Jacks chciał sprzedać swój sklep w Neuguth. Handlował tkaninami, mąką i towarami z dalekich krajów, takimi jak kawa. W ogłoszeniu zachwalał okolicę: dwa tartaki, duża huta szkła i kilka majątków. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962) Sprzedawał „z powodu okoliczności”. Jakich, nie napisał.
 
 W 1895 roku mieszkało tu dwunastu Żydów, dziesięć lat później już tylko czworo. [22](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Czy należał do nich Jacks, nie wiemy.
+
+### Kawałek skały
+
+W 1900 roku Niemcy wysłały do Chin wojsko, żeby razem z innymi państwami stłumić tam powstanie. Był wśród żołnierzy gefrajter Johannes Fritz z Nowej Wsi. 23 kwietnia 1901 roku jego pułk walczył przy Wielkim Murze Chińskim. Kawałek skały zranił Fritza w prawą rękę. Rana była lekka. [90](https://www.digitale-sammlungen.de/de/view/bsb12052607?page=670) Co było z nim dalej, nie wiemy.
+
+![„Gefreiter Johannes Fritz, aus Neuguth”](assets/u_fritz1901.webp)
+
+Numer 27 na liście strat. Skrót „L. v.” znaczy: lekko ranny. [90](https://www.digitale-sammlungen.de/de/view/bsb12052607?page=670)
 
 ### Posada za oceanem
 
@@ -230,6 +252,12 @@ W październiku 1949 roku dziennikarz „Ilustrowanego Kuriera Polskiego” op
 
 Maksymilian Hoppe z Nowej Wsi pracował sezonowo w państwowym gospodarstwie rybackim. 19 maja 1966 roku złowił w niewielkim Jeziorze Kiełpińskim suma. Ryba ważyła 30 kilogramów i miała 172 centymetry, „tyle, co rosły człowiek”. Trafiła do baru rybnego w Chojnicach. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231)
 
+### Żurawina z Ameryki
+
+Na początku 1970 roku Nowa Wieś była jednym z pięciu miejsc w województwie, w których na próbę sadzono żurawinę, amerykańską i krajową. Wszystkie poletka razem miały tylko około dziesięciu arów. Jeszcze w tym samym roku miały być dwa razy większe. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224)
+
+Potem na torfowiskach koło Nowej Wsi miała powstać prawdziwa plantacja. Zależało na niej grupie tutejszych rolników. Gazeta pisała, że na Zachodzie cena za kilogram sięga pół dolara. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224) Czy plantacja powstała, nie wiemy.
+
 ### Na półkach tylko ocet
 
 W 1983 roku wieś zaczęła budować kościół. „Na chwałę Bożą pracowała cała wieś, pomagały nawet dzieci”, opowiadał po latach ksiądz z Sąpolna. W sklepach brakowało wtedy wszystkiego. „Przecież na półkach stał tylko ocet”. Mimo to 13 lipca 1984 roku biskup Ignacy Jeż poświęcił gotową świątynię. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464)
@@ -296,9 +324,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1893** — Wybory. Potem spór, czy folwark Eichenfelde wolno było doliczyć do Neuguth. [19](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
 
+**II 1894** — Pastor z Sąpolna założył towarzystwa, także w Nowej Wsi. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_046_246702)
+
+**21 XI 1895** — Pożar u gospodarza Gischewskiego. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604)
+
 **27 VII 1899** — Grad niszczy pola. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
 
 **XI 1900** — Kupiec Jacks sprzedaje sklep. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962)
+
+**23 IV 1901** — Johannes Fritz ranny w walce przy Wielkim Murze Chińskim. [90](https://www.digitale-sammlungen.de/de/view/bsb12052607?page=670)
 
 **15 X 1901** — Przetarg na budynki przystanku. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
 
@@ -307,6 +341,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1902** — Pierwszy pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo)
 
 **I 1905** — Pali się budynek stacji. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4)
+
+**IV 1907** — Gazeta pisze o pożarze u Isbauera. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599216)
 
 **1 XII 1910** — Spis: 533 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
@@ -335,6 +371,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1949** — Gazeta opisuje zniszczoną stację. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up)
 
 **19 V 1966** — Maksymilian Hoppe łowi suma. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231)
+
+**II 1970** — Na próbę rośnie tu żurawina. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224)
 
 **13 VII 1984** — Biskup poświęca nowy kościół. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464)
 
@@ -386,6 +424,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Spors** — nauczyciel, dał muzeum stare naczynia
 
 **Jacks** — kupiec, 1900 rok
+
+**Gischewski** — gospodarz, stracił paszę w pożarze w 1895 roku
+
+**Johannes Fritz** — żołnierz, ranny w Chinach w 1901 roku
 
 **Ernst Putz** — poseł komunistyczny, w 1927 roku czytał w Reichstagu list osadników
 
@@ -759,6 +801,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 58: Neuguth, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+88. [Der Gesellige (Grudziądz), nr 46, 24 II 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_046_246702) · DE  
+   Wiadomość z powiatu człuchowskiego z 21 lutego: towarzystwa pastora Endemanna — Odczyt ze skanu · XII 2026
+
+89. [Der Gesellige (Grudziądz), nr 277, 26 XI 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604) · DE  
+   Wiadomość z powiatu człuchowskiego z 22 listopada: pożar u Gischewskiego — Odczyt ze skanu · XII 2026
+
+90. [Militär-Wochenblatt, 1901, nr 48](https://www.digitale-sammlungen.de/de/view/bsb12052607?page=670) · DE  
+   Lista strat nr 13 wojsk w Chinach: walki przy Wielkim Murze 23 kwietnia 1901, numer 27 (nagłówek tej części na poprzedniej stronie) — Odczyt ze skanu · XII 2026
+
+91. [Thorner Zeitung (Toruń), 10 IV 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599216) · DE  
+   Pożar u Isbauera na wybudowaniu Nowej Wsi koło Przechlewa — Odczyt ze skanu · XII 2026
+
+92. [„Głos Koszaliński”, nr 43, 12 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224) · PL  
+   Artykuł o uprawie żurawiny na torfowiskach, poletko w Nowej Wsi w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
