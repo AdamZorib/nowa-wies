@@ -138,7 +138,7 @@ Sprawozdanie muzeum w Gdańsku. Zdanie o nauczycielu z Neuguth jest w lewej 
 
 ### „Dobre źródło utrzymania”
 
-W listopadzie 1900 roku kupiec Jacks chciał sprzedać swój sklep w Neuguth. Handlował tkaninami, mąką i towarami z dalekich krajów, takimi jak kawa. W ogłoszeniu zachwalał okolicę: dwa tartaki, duża huta szkła i kilka majątków. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962) Sprzedawał „z powodu okoliczności”. Jakich, nie napisał.
+W listopadzie 1900 roku kupiec Jacks chciał sprzedać swój sklep w Neuguth. Handlował tkaninami, mąką i towarami z dalekich krajów, takimi jak kawa. W ogłoszeniu zachwalał okolicę: dwa tartaki, duża huta szkła i kilka majątków. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962) Najpewniej chodziło o hutę w Żołnie, dawnym Eisenbrück. Prowadzili ją Beckerowie. Ich firma była w sądowej księdze od 1874 do 1905 roku. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) Więcej o hucie jest w [kronice Rudnik](https://adamzorib.github.io/rudniki/#huta1870). Sprzedawał „z powodu okoliczności”. Jakich, nie napisał.
 
 W 1895 roku mieszkało tu dwunastu Żydów, dziesięć lat później już tylko czworo. [22](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Czy należał do nich Jacks, nie wiemy.
 
@@ -160,7 +160,7 @@ Po polsku: do Ameryki Południowej. Neuguth to Nowa Wieś. Gazeta pisze Valparai
 
 ### Trzecia stacja
 
-Jesienią 1892 roku sejmik powiatowy postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść z Chojnic albo z Człuchowa do Słosinka, także przez Neuguth, czyli Nową Wieś. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała. Dopiero w październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Odcinek z Sąpolnem, Przechlewem i Nową Wsią miano otworzyć 1 listopada 1902 roku. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Jesienią 1892 roku sejmik powiatowy postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść z Chojnic albo z Człuchowa do Słosinka, także przez Neuguth, czyli Nową Wieś. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała. Dopiero w październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Odcinek z Sąpolnem, Przechlewem i Nową Wsią miano otworzyć 1 listopada 1902 roku. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Otwarto go właśnie tego dnia. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ![Budynki na trzech przystankach](assets/przetarg1901.webp)
 
@@ -1014,6 +1014,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Deutscher Reichsanzeiger, 21 X 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) · DE  
    S. 1–2: lista 82 Żydów, którym państwo zabiera majątek. Nr 22: Pauline Baum, ur. 8 XII 1875 w Człuchowie. — Odczyt ze skanu · XII 2026
+
+123. [Deutscher Reichsanzeiger, 23 IX 1874](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) · DE  
+   S. 10: wpis firmy „Glasfabrik Eisenbrueck, Gebrüder Becker” z 19 września. — Odczyt ze skanu · XII 2026
+
+124. [Deutscher Reichsanzeiger, 20 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) · DE  
+   S. 31: wykreślenie tej firmy 3 kwietnia. — Odczyt ze skanu · XII 2026
+
+125. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
+   S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli Ciecholewy–Nowa Brda: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
