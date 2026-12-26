@@ -48,7 +48,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [81](https://w
 
 ### Zmuszeni na zawsze
 
-Dawniej wieś dzieliła ziemię na trzy wielkie pola. Na jednym rosło zboże ozime, na drugim jare, a trzecie odpoczywało. W XIX wieku grunty rozdzielono między gospodarzy, żeby każdy mógł gospodarować po swojemu. Tak przynajmniej miało być.
+Dawniej wieś dzieliła ziemię na trzy wielkie pola. Na jednym rosło zboże ozime, na drugim jare, a trzecie odpoczywało. W XIX wieku grunty rozdzielono między gospodarzy, żeby każdy mógł gospodarować po swojemu.
 
 W 1847 roku gazeta opisała, jak to wyszło w Przechlewie, Nowej Wsi i kilku innych wsiach. Każdy gospodarz dostał kawałek w każdym z trzech starych pól. Zostało więc po staremu. Rolnicy są „zmuszeni wiecznie gospodarować na trzech polach”, narzekał autor. [10](https://www.digitale-sammlungen.de/de/view/bsb10137000?page=680)
 
@@ -66,7 +66,7 @@ Jeszcze w książce z 1862 roku wieś ma swój urząd pocztowy. [72](https://
 
 ### Czterdzieści osiem domów
 
-Urzędowa książka z 1868 roku podaje 102 budynki, w tym 48 domów. Mieszkało tu 486 osób: 271 ewangelików i 206 katolików, a poza nimi garstka innych. Wieś miała własną szkołę. Uczyły się w niej też dzieci z majątku Neuhof. [11](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n224/mode/1up)
+Urzędowa książka z 1868 roku podaje 102 budynki, w tym 48 domów. Mieszkało tu 486 osób: 271 ewangelików i 206 katolików, a poza nimi garstka innych. Wieś miała własną szkołę. Uczyły się w niej też dzieci z majątku Neuhof, dzisiejszego Nowego Dworu. [11](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n224/mode/1up)
 
 ### Pogrzeb we Francji
 
@@ -78,7 +78,7 @@ Wpis o pogrzebie Augusta Döpke w spisie kapelana. Druk z 1872 roku. [12](ht
 
 ## 1871–1918 · Klucz, grad i dworzec
 
-### Pięćset jeden osób
+### Spis, urząd i telegraf
 
 1 grudnia 1871 roku naliczono 54 domy i 501 mieszkańców. Trzystu dwóch urodziło się we wsi. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Od 1 października 1874 roku działał urząd stanu cywilnego Neuguth dla czterech miejscowości. Zapisywał narodziny, śluby i zgony. Prowadził go Zierold z folwarku Josephshof, tuż za wsią. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Potem poczta wróciła do wsi. [15](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566) Od 20 lipca 1885 roku można tu było nadać telegram. [73](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=917) W 1898 roku można też było zadzwonić, na przykład do Człuchowa. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
@@ -102,9 +102,11 @@ Gazeta nie podała powiatu, a wsi o nazwie Neuguth było kilka. Najpewniej cho
 
 Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Nazywał się Hugo Schmidt i nie miał jeszcze trzydziestu lat. Uczniów wpisano stu siedemdziesięciu jeden. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) To ogromna liczba, bo cała wieś miała wtedy około 470 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Część dzieci przychodziła najpewniej z okolicy. Szkoła była ewangelicka. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W listopadzie 1900 roku urzędowy wykaz podaje przy Nowej Wsi już dwie posady nauczycieli i oba wyznania, katolickie i ewangelickie. [87](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
-Wiosną część ludzi wyjeżdżała do pracy za Łabę, głównie na pola buraków w Saksonii. W książce z 1890 roku naliczono we wsi dwanaście takich osób na 473 mieszkańców. [77](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+### Na buraki do Saksonii
 
-### Trzydzieści dwie osoby
+Wiosną część ludzi wyjeżdżała ze wsi do pracy za Łabę, głównie na pola buraków w Saksonii. W książce z 1890 roku naliczono we wsi dwanaście takich osób na 473 mieszkańców. [77](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
+### Spór o wybory
 
 Posłów do pruskiego sejmu wybierali elektorzy. Obwód, który miał ponad 1250 mieszkańców, dostawał ich pięciu. W 1893 roku obwód Neuguth liczył 1277 osób. Ale 32 z nich mieszkały na folwarku Eichenfelde. Bez nich elektorów byłoby tylko czterech. [19](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
 
@@ -138,7 +140,7 @@ Sprawozdanie muzeum w Gdańsku. Zdanie o nauczycielu z Neuguth jest w lewej 
 
 ### „Dobre źródło utrzymania”
 
-W listopadzie 1900 roku kupiec Jacks chciał sprzedać swój sklep w Neuguth. Handlował tkaninami, mąką i towarami z dalekich krajów, takimi jak kawa. W ogłoszeniu zachwalał okolicę: dwa tartaki, duża huta szkła i kilka majątków. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962) Najpewniej chodziło o hutę w Żołnie, dawnym Eisenbrück. Prowadzili ją Beckerowie. Ich firma była w sądowej księdze od 1874 do 1905 roku. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) Więcej o hucie jest w [kronice Rudnik](https://adamzorib.github.io/rudniki/#huta1870). Sprzedawał „z powodu okoliczności”. Jakich, nie napisał.
+W listopadzie 1900 roku kupiec Jacks chciał sprzedać swój sklep w Neuguth. Handlował tkaninami, mąką i towarami z dalekich krajów, takimi jak kawa. W ogłoszeniu zachwalał okolicę: dwa tartaki, duża huta szkła i kilka majątków. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962) Najpewniej chodziło o hutę w Żołnie, dawnym Eisenbrück. Prowadzili ją Beckerowie. Ich firma była w sądowej księdze od 1874 do 1905 roku. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) Więcej o hucie jest w [kronice Rudnik](https://adamzorib.github.io/rudniki/#huta1870). Jacks sprzedawał sklep „z powodu okoliczności”. Jakich, nie napisał.
 
 W 1895 roku mieszkało tu dwunastu Żydów, dziesięć lat później już tylko czworo. [22](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Czy należał do nich Jacks, nie wiemy.
 
@@ -158,33 +160,31 @@ W listopadzie 1901 roku gazeta podała, że nauczyciel Franz Schlumm z Nowej 
 
 Po polsku: do Ameryki Południowej. Neuguth to Nowa Wieś. Gazeta pisze Valparaiso, miasto w Chile. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1)
 
-### Trzecia stacja
+### Kolej i dworzec
 
-Jesienią 1892 roku sejmik powiatowy postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść z Chojnic albo z Człuchowa do Słosinka, także przez Neuguth, czyli Nową Wieś. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała. Dopiero w październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Odcinek z Sąpolnem, Przechlewem i Nową Wsią miano otworzyć 1 listopada 1902 roku. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Otwarto go właśnie tego dnia. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Jesienią 1892 roku sejmik powiatowy postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść z Chojnic albo z Człuchowa do Słosinka, także przez Neuguth, czyli Nową Wieś. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała. Dopiero w październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Odcinek z Sąpolnem, Przechlewem i Nową Wsią otwarto 1 listopada 1902 roku. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ![Budynki na trzech przystankach](assets/przetarg1901.webp)
 
 Kolej szuka firm, które postawią budynki w Sąpolnie, Przechlewie i Nowej Wsi. Oferty do 5 listopada, do godziny jedenastej. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
 
-W 1910 roku mieszkały tu 533 osoby. Po polsku mówiły 23, a pięć podało dwa języki. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+### Tartak Honiga i Jacoby’ego
 
-### Spółka numer jeden
+Pod koniec 1906 roku sąd w Człuchowie wpisał do swojej księgi pierwszą spółkę z ograniczoną odpowiedzialnością. Nazywała się Adolf Honig i Jacoby. Miała w Nowej Wsi i w Człuchowie prowadzić tartak parowy, handlować drewnem, mleć zboże i sprzedawać mąkę. Honig był z Człuchowa, Jacoby z Eberswalde koło Berlina. Włożyli razem 55 000 marek. Umówili się, że interes powyżej tysiąca marek jeden może zawrzeć tylko za zgodą drugiego. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27)
 
-Pod koniec 1906 roku sąd w Człuchowie wpisał do swojej księgi pierwszą spółkę z ograniczoną odpowiedzialnością. Nazywała się Adolf Honig i Jacoby. Miała w Nowej Wsi i w Człuchowie prowadzić tartak parowy, handlować drewnem, mleć zboże i sprzedawać mąkę. Honig był z Człuchowa, Jacoby z Eberswalde koło Berlina. Włożyli razem 55 000 marek. Umówili się, że interes powyżej tysiąca marek jeden może zawrzeć tylko za zgodą drugiego. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27)
-
-W marcu 1910 roku spółkę już zamykano. 6 marca sąd ogłosił jej upadłość. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38) W 1922 roku młyn w Nowej Wsi miał Max Fischer. 31 października sąd wpisał jego firmę do rejestru. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) W marcu 1934 roku ją wykreślono. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54GS6AJ2WMNUMCTA6KBRK45RF2PD47LN?issuepage=19) Tartak z młynem był we wsi jeszcze w 1947 roku. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Czy to wciąż ten sam zakład, nie wiemy.
+W marcu 1910 roku spółkę już zamykano. 6 marca sąd ogłosił jej upadłość. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38) W 1922 roku młyn w Nowej Wsi miał Max Fischer. 31 października sąd wpisał jego firmę do rejestru. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) W marcu 1934 roku ją wykreślono. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54GS6AJ2WMNUMCTA6KBRK45RF2PD47LN?issuepage=19) Tartak z młynem był we wsi jeszcze w 1947 roku. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Czy to wciąż ten sam zakład, nie wiemy.
 
 ### Wypadek przy kotle
 
-Tuż obok wsi leżała osada z młynem, Prechlauer Mühle, dzisiejsze Przechlewko. Rano 17 stycznia 1912 roku pracował tam przy kotle Karl Schlichter z Człuchowa. Uczył się na ślusarza. Poparzył się tak ciężko, że odwieziono go do szpitala w Chojnicach. Gazeta pisała, że może nie przeżyć. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5) Co było dalej, nie wiemy.
+Niedaleko wsi leżała osada z młynem, Prechlauer Mühle, dzisiejsze Przechlewko. Rano 17 stycznia 1912 roku pracował tam przy kotle Karl Schlichter z Człuchowa. Uczył się na ślusarza. Poparzył się tak ciężko, że odwieziono go do szpitala w Chojnicach. Gazeta pisała, że może nie przeżyć. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5) Co było dalej, nie wiemy.
 
 ### Centrala Znaczków „Stella”
 
-Przed wojną zbierano w Niemczech kolorowe znaczki z reklamami. W kwietniu 1914 roku można je było zamówić przez berlińską gazetę w „Centrali Znaczków Stella”. Sto różnych kosztowało 95 fenigów, pięćdziesiąt 50, a dwadzieścia pięć 35. Adres brzmiał: „Neuguth I, powiat Schlochau”. To najpewniej Nowa Wieś. Co znaczyła jedynka przy nazwie, nie wiemy. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15) Kto prowadził tę centralę, nie wiemy.
+Przed wojną zbierano w Niemczech kolorowe znaczki z reklamami. W kwietniu 1914 roku można je było zamówić przez berlińską gazetę w „Centrali Znaczków Stella”. Sto różnych kosztowało 95 fenigów, pięćdziesiąt 50, a dwadzieścia pięć 35. Adres brzmiał: „Neuguth I, powiat Schlochau”. To najpewniej Nowa Wieś. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15) Co znaczyła jedynka przy nazwie i kto prowadził centralę, nie wiemy.
 
 ![Dla zbieraczy znaczków](assets/u_znaczki1914.webp)
 
-Ogłoszenie centrali „Stella” w berlińskiej gazecie, 7 kwietnia 1914 roku. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15)
+Ogłoszenie centrali „Stella” w berlińskiej gazecie, 7 kwietnia 1914 roku. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15)
 
 ### Listy strat
 
@@ -204,15 +204,15 @@ Na drodze do Nowej Karczmy, na północny wschód od wsi, stanął niemiecki urz
 
 ### Czarny torf
 
-W czerwcu 1920 roku niemiecka spółka handlowa ogłaszała w berlińskiej gazecie torf z Nowej Wsi. Był czarny, prasowany maszyną, „najlepszy” i własnej roboty. Większe ilości były jeszcze do wzięcia. Spółka miała tu cały oddział do spraw torfu. Telefonować trzeba było przez Sąpolno, pod numer 2 albo 7. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11) Siedzibę miała właśnie w Nowej Wsi. Sąd wpisał ją do rejestru 26 lutego 1920 roku. Kierował nią kupiec Arnold Jacoby. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6Y2UVAAFVTIPWHO4FZ42HYHL25GUUC5?issuepage=37) Tak samo nazywał się wspólnik tartaku, który upadł w 1910 roku. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27) To najpewniej ten sam człowiek. W kwietniu 1928 roku sąd zapisał, że spółki już nie ma. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3BZBPCH2HGSKVX3RV24DWBNTYLEAOEJ?issuepage=20)
+W czerwcu 1920 roku niemiecka spółka handlowa ogłaszała w berlińskiej gazecie torf z Nowej Wsi. Był czarny, prasowany maszyną, „najlepszy” i własnej roboty. Większe ilości były jeszcze do wzięcia. Spółka miała tu cały oddział do spraw torfu. Telefonować trzeba było przez Sąpolno, pod numer 2 albo 7. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11) Siedzibę miała właśnie w Nowej Wsi. Sąd wpisał ją do rejestru 26 lutego 1920 roku. Kierował nią kupiec Arnold Jacoby. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6Y2UVAAFVTIPWHO4FZ42HYHL25GUUC5?issuepage=37) Tak samo nazywał się wspólnik tartaku, który upadł w 1910 roku. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27) To najpewniej ten sam człowiek. W kwietniu 1928 roku sąd zapisał, że spółki już nie ma. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3BZBPCH2HGSKVX3RV24DWBNTYLEAOEJ?issuepage=20)
 
 ![Torf z Nowej Wsi](assets/u_torf1920.webp)
 
-Ogłoszenie w berlińskiej gazecie, 6 czerwca 1920 roku. Neuguth to Nowa Wieś. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
+Ogłoszenie w berlińskiej gazecie, 6 czerwca 1920 roku. Neuguth to Nowa Wieś. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
 
 ### Dziewięć osób na polu
 
-12 marca 1927 roku w berlińskim Reichstagu poseł Ernst Putz, komunista, czytał na głos list. Znalazł go w piśmie drobnych rolników. List przyszedł z osady Neuhof, „poczta Neuguth”, tuż obok Nowej Wsi. Bank ziemski wydzielił tam z majątku jedenaście gospodarstw. Osadnicy pisali, że ziemia jest licha. W pierwszym roku zebrali z morgi cetnar żyta, czyli pięćdziesiąt kilogramów. Resztę majątku miał baron. Drugi, jeszcze większy majątek w tej samej gminie należał do innego barona. „Wobec obu baronów mamy ciężkie położenie”, skarżyli się. Wybory do rady gminy unieważniono po skardze. Komisji przewodniczył jeden z baronów. [67](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=534)
+12 marca 1927 roku w berlińskim Reichstagu poseł Ernst Putz, komunista, czytał na głos list. Znalazł go w piśmie drobnych rolników. List przyszedł z osady Neuhof, „poczta Neuguth”, tuż obok Nowej Wsi. Dziś to Nowy Dwór. Bank ziemski wydzielił tam z majątku jedenaście gospodarstw. Osadnicy pisali, że ziemia jest licha. W pierwszym roku zebrali z morgi cetnar żyta, czyli pięćdziesiąt kilogramów. Resztę majątku miał baron. Drugi, jeszcze większy majątek w tej samej gminie należał do innego barona. „Wobec obu baronów mamy ciężkie położenie”, skarżyli się. Wybory do rady gminy unieważniono po skardze. Komisji przewodniczył jeden z baronów. [67](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=534)
 
 ![List z Neuhof](assets/osadnicy1927.webp)
 
@@ -222,7 +222,7 @@ Dalej było o jednej rodzinie, która zalegała ze spłatami. 25 stycznia 1927�
 
 Autorzy listu sami przenieśli się tu z Polski, „z miłości do niemieckiej ojczyzny”. „To niesłychany skandal, jak tu, na polskiej granicy, obchodzi się z ludźmi. W Polsce coś takiego się nie zdarzy”, napisali. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535) Znamy tylko ich stronę tej historii. Co stało się z rodziną później, nie wiemy.
 
-W listopadzie 1928 roku gazeta z Olpe w Westfalii zapraszała do Neuhof nowych osadników, tylko katolików. Gospodarstwo miało od 60 do 70 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Na początek trzeba było zapłacić 5000 marek, a potem co roku około dwunastu marek za morgę. Gospodarstwo można było przejąć 1 kwietnia 1929 roku. Wiosenne siewy miał jeszcze zrobić dwór. Gazeta przyznała, że gleba bywa różna, od drugiej do szóstej klasy. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEQN47WMSZ2EXUNGXALCIL2TWZ5LYZMG?issuepage=3) Ilu ludzi przyjechało, nie wiemy.
+W listopadzie 1928 roku gazeta z Olpe w Westfalii zapraszała do Neuhof nowych osadników, tylko katolików. Gospodarstwo miało od 60 do 70 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Na początek trzeba było zapłacić 5000 marek, a potem co roku około dwunastu marek za morgę. Gospodarstwo można było przejąć 1 kwietnia 1929 roku. Wiosenne siewy miał jeszcze zrobić dwór. Gazeta przyznała, że gleba bywa różna, od drugiej do szóstej klasy. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEQN47WMSZ2EXUNGXALCIL2TWZ5LYZMG?issuepage=3) Ilu ludzi przyjechało, nie wiemy.
 
 ### Szkoła wspólna
 
@@ -242,55 +242,57 @@ Notatka z krakowskiego „Nowego Dziennika”. „Neuguth Kr. Schlochau” stoi
 
 ### Jagody na wagony
 
-„Uwaga! Jagody!”, zaczynało się ogłoszenie w gazecie z Hamburga z 19 czerwca 1928 roku. S. Baum z Nowej Wsi szukał kupców, którzy mają pieniądze. Codziennie mógł im wysyłać świeże jagody, całymi wagonami. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21) Kto je dla niego zbierał i ile za to dostawał, nie wiemy.
+„Uwaga! Jagody!”, zaczynało się ogłoszenie w gazecie z Hamburga z 19 czerwca 1928 roku. S. Baum z Nowej Wsi szukał kupców, którzy mają pieniądze. Codziennie mógł im wysyłać świeże jagody, całymi wagonami. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21) Kto je dla niego zbierał i ile za to dostawał, nie wiemy.
 
 ![„Achtung! Blaubeeren!”](assets/u_jagody1928.webp)
 
-Po polsku: uwaga, jagody. Ogłoszenie S. Bauma z Nowej Wsi w gazecie z Hamburga, 19 czerwca 1928 roku. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21)
+Po polsku: uwaga, jagody. Ogłoszenie S. Bauma z Nowej Wsi w gazecie z Hamburga, 19 czerwca 1928 roku. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21)
 
-Ten S. Baum to najpewniej kupiec Siegmund Baum. Dwa miesiące wcześniej, w kwietniu 1928 roku, Siegmund na pewno był kupcem w Nowej Wsi. Szukał wtedy przez sąd zaginionego dokumentu starego długu. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NUZ4FNRBTONNPDHWIK3SU6PJE2S7ZBEK?issuepage=6) W listopadzie 1922 roku sąd w Człuchowie wpisał do rejestru jego firmę w Nowej Wsi. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) Pół roku później umarł jego ojciec, kupiec Samuel Baum. Miał 71 lat. Zawiadomienie w berlińskiej gazecie podpisali synowie, Siegmund i Leo. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JZOQI2T34HC3OSUQ5XQYI57XVCO5A4M?issuepage=11) Co stało się z rodziną w czasie wojny, piszemy w rozdziale Rodzina Baum.
+Ten S. Baum to najpewniej kupiec Siegmund Baum. Dwa miesiące wcześniej, w kwietniu 1928 roku, Siegmund na pewno był kupcem w Nowej Wsi. Szukał wtedy przez sąd zaginionego dokumentu starego długu. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NUZ4FNRBTONNPDHWIK3SU6PJE2S7ZBEK?issuepage=6) W listopadzie 1922 roku sąd w Człuchowie wpisał do rejestru jego firmę w Nowej Wsi. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) Pół roku później umarł jego ojciec, kupiec Samuel Baum. Miał 71 lat. Zawiadomienie w berlińskiej gazecie podpisali synowie, Siegmund i Leo. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JZOQI2T34HC3OSUQ5XQYI57XVCO5A4M?issuepage=11) Co stało się z rodziną w czasie wojny, piszemy w rozdziale Rodzina Baum.
 
 ### Dwunastu na rowerach
 
-We wtorek 5 kwietnia 1932 roku, przed wyborami, przyjechał tu mówca socjaldemokratów. Z [Przechlewa](https://adamzorib.github.io/przechlewo/#wiec1932) jechał osiem kilometrów na rowerze. Towarzyszyło mu dwunastu ludzi z Reichsbanneru, związku obrońców republiki. Mieli przy rowerach czarno-czerwono-złote chorągiewki, w barwach republiki. Ludzie po drodze otwierali usta ze zdziwienia. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+We wtorek 5 kwietnia 1932 roku, przed wyborami, przyjechał tu mówca socjaldemokratów. Z [Przechlewa](https://adamzorib.github.io/przechlewo/#wiec1932) jechał osiem kilometrów na rowerze. Towarzyszyło mu dwunastu ludzi z Reichsbanneru, związku obrońców republiki. Mieli przy rowerach czarno-czerwono-złote chorągiewki, w barwach republiki. Ludzie po drodze otwierali usta ze zdziwienia. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
-Na zebranie przyszło dużo ludzi. Naziści też byli, ale według mówcy żaden nie odważył się przerwać. W nocy wszyscy wracali z zapalonymi lampami i śpiewali. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) Znamy to tylko z jego relacji, z gazety jego partii.
+Na zebranie przyszło dużo ludzi. Naziści też byli, ale według mówcy żaden nie odważył się przerwać. W nocy wszyscy wracali z zapalonymi lampami i śpiewali. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) Znamy to tylko z jego relacji, z gazety jego partii.
+
+### Odebrane obywatelstwo
+
+Jenny Neumann z domu Eisenstädt urodziła się w Nowej Wsi 9 września 1874 roku. W kwietniu 1937 roku odebrano jej niemieckie obywatelstwo. Podała to urzędowa gazeta. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=1) O takich listach piszemy w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#obywatelstwo). Gdzie Jenny wtedy mieszkała, nie wiemy.
 
 ### Drezyna we mgle
 
-We wtorek 1 listopada 1938 roku o 6.13 pociąg do Człuchowa stanął na stacji Nowa Brda. Następna była Nowa Wieś. Nad okolicą wisiała gęsta mgła. Dwa kilometry dalej pociąg zderzył się z drezyną, czyli małym wozem kolejarzy, która jechała z przeciwka. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) Drezyna się spaliła. Zginęli wszyscy czterej kolejarze, którzy nią jechali. Był wśród nich Konrad Vogler, szef urzędu ruchu kolei w Szczecinku. Komunikat kolei podaje inną godzinę, 6.54, i pisze, że stało się to koło stacji Nowa Wieś. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3FKXHDR4ADKKVSBDTUXNX7HG7UFLGX2?issuepage=4) Na skarpie dawnego toru stoi mały kamień z literami „KV” i datą. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+We wtorek 1 listopada 1938 roku o 6.13 pociąg do Człuchowa stanął na stacji Nowa Brda. Następna była Nowa Wieś. Nad okolicą wisiała gęsta mgła. Dwa kilometry dalej pociąg zderzył się z drezyną, czyli małym wozem kolejarzy, która jechała z przeciwka. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) Drezyna się spaliła. Zginęli wszyscy czterej kolejarze, którzy nią jechali. Był wśród nich Konrad Vogler, szef urzędu ruchu kolei w Szczecinku. Komunikat kolei podaje inną godzinę, 6.54, i pisze, że stało się to koło stacji Nowa Wieś. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3FKXHDR4ADKKVSBDTUXNX7HG7UFLGX2?issuepage=4) Na skarpie dawnego toru stoi mały kamień z literami „KV” i datą. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
-Na początku kwietnia 1939 roku gazeta podała wyrok sądu w Pile. Dyżurny ruchu z Człuchowa i zawiadowca stacji w Przechlewie dostali po pięć tygodni więzienia, a zawiadowca z Nowej Brdy 150 marek grzywny. Sąd złagodził kary, bo według biegłego winni byli przede wszystkim ci, którzy zginęli. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
+Na początku kwietnia 1939 roku gazeta podała wyrok sądu w Pile. Dyżurny ruchu z Człuchowa i zawiadowca stacji w Przechlewie dostali po pięć tygodni więzienia, a zawiadowca z Nowej Brdy 150 marek grzywny. Sąd złagodził kary, bo według biegłego winni byli przede wszystkim ci, którzy zginęli. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
 
-### Przed wojną
+### Ilu ludzi tu mieszkało
 
-W 1925 roku gmina miała 590 mieszkańców, a w 1933 roku 532. [126](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) W 1939 roku było ich już tylko 466, w 132 gospodarstwach domowych. Największy był majątek Eichenfelde, 325 hektarów. Dwudziestu trzech gospodarzy miało mniej niż pięć. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+W 1910 roku mieszkały tu 533 osoby. Po polsku mówiły 23, a pięć podało dwa języki. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W 1925 roku gmina miała 590 mieszkańców, a w 1933 roku 532. [125](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) W 1939 roku było ich już tylko 466, w 132 gospodarstwach domowych. Największy był majątek Eichenfelde, 325 hektarów. Dwudziestu trzech gospodarzy miało mniej niż pięć. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
 ### Śmierć za torebkę
 
-23 lutego 1940 roku stracono człowieka, który urodził się w Nowej Wsi. Miał 25 lat. Sąd specjalny w Szczecinie skazał go na śmierć. Według gazet w czasie zaciemnienia, gdy na ulicach nie wolno było świecić, napadł na kobietę i wyrwał jej torebkę. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) Sądy specjalne służyły nazistom do szybkiego i bardzo surowego karania. Często skazywały na śmierć za drobne czyny. Od wyroku nie było odwołania. [132](https://de.wikipedia.org/wiki/Sondergericht)
+23 lutego 1940 roku stracono człowieka, który urodził się w Nowej Wsi. Miał 25 lat. Sąd specjalny w Szczecinie skazał go na śmierć. Według gazet w czasie zaciemnienia, gdy na ulicach nie wolno było świecić, napadł na kobietę i wyrwał jej torebkę. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) Sądy specjalne służyły nazistom do szybkiego i bardzo surowego karania. Często skazywały na śmierć za drobne czyny. Od wyroku nie było odwołania. [131](https://de.wikipedia.org/wiki/Sondergericht)
 
-Gazety w całych Niemczech wydrukowały jego imię, nazwisko i miejsce urodzenia. Nazwały go „szkodnikiem narodu”. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) My nazwiska nie powtarzamy. Prasą kierowali naziści, więc nie wiemy, czy napisała całą prawdę. Czy mieszkał jeszcze wtedy w Nowej Wsi, też nie wiemy.
+Gazety w całych Niemczech wydrukowały jego imię, nazwisko i miejsce urodzenia. Nazwały go „szkodnikiem narodu”. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) My nazwiska nie powtarzamy. Prasą kierowali naziści, więc nie wiemy, czy napisała całą prawdę. Czy mieszkał jeszcze wtedy w Nowej Wsi, też nie wiemy.
 
 ### Rodzina Baum
 
-Siegmund Baum, najpewniej ten od jagód, był Żydem. Urodził się w Nowej Wsi w 1883 roku. W 1907 roku ożenił się tu z Pauline Rosenthal z Człuchowa. [112](http://spurenimvest.de/2024/03/08/baum-lieselotte/) W ogłoszeniach podpisywała się Paula. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PS73BZIITYR3G4UWVH25VPZ23D5O23OY?issuepage=10) [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) Mieli córki, Rose i Liselotte. Obie urodziły się w Nowej Wsi, w 1909 i 1912 roku. [114](https://www.bundesarchiv.de/gedenkbuch/de838345) [115](https://www.bundesarchiv.de/gedenkbuch/de838276)
+Siegmund Baum, najpewniej ten od jagód, był Żydem. Urodził się w Nowej Wsi w 1883 roku. W 1907 roku ożenił się tu z Pauline Rosenthal z Człuchowa. [111](http://spurenimvest.de/2024/03/08/baum-lieselotte/) W ogłoszeniach podpisywała się Paula. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PS73BZIITYR3G4UWVH25VPZ23D5O23OY?issuepage=10) [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) Mieli córki, Rose i Liselotte. Obie urodziły się w Nowej Wsi, w 1909 i 1912 roku. [113](https://www.bundesarchiv.de/gedenkbuch/de838345) [114](https://www.bundesarchiv.de/gedenkbuch/de838276)
 
-21 lutego 1940 roku naziści zebrali w Pile Żydów z całej rejencji pilskiej, 544 osoby. Należał do niej powiat człuchowski. [116](https://statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Czy Baumowie mieszkali wtedy jeszcze w Nowej Wsi, nie wiemy. W lutym 1941 roku Paula była w Radinkendorf koło Beeskow, na południowy wschód od Berlina. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) Gestapo urządziło tam 1 kwietnia 1940 roku „żydowski dom pracy”. Przez trzy lata przetrzymywano w nim około 300 osób, które wypędzono z ich miejscowości. [119](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) Niemiecka księga ofiar nazywa to miejsce obozem pracy. [114](https://www.bundesarchiv.de/gedenkbuch/de838345)
+21 lutego 1940 roku naziści zebrali w Pile Żydów z całej rejencji pilskiej, 544 osoby. Należał do niej powiat człuchowski. [115](https://statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Czy Baumowie mieszkali wtedy jeszcze w Nowej Wsi, nie wiemy. W lutym 1941 roku Paula była w Radinkendorf koło Beeskow, na południowy wschód od Berlina. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) Gestapo urządziło tam 1 kwietnia 1940 roku „żydowski dom pracy”. Przez trzy lata przetrzymywano w nim około 300 osób, które wypędzono z ich miejscowości. [118](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) Niemiecka księga ofiar nazywa to miejsce obozem pracy. [113](https://www.bundesarchiv.de/gedenkbuch/de838345)
 
-Siegmund zmarł 18 stycznia 1941 roku. Miał 57 lat. Gdzie i na co umarł, nie wiemy. [112](http://spurenimvest.de/2024/03/08/baum-lieselotte/) Miesiąc po jego śmierci Paula i córki podziękowały w gazecie dla Żydów za wyrazy współczucia. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3)
+Siegmund zmarł 18 stycznia 1941 roku. Miał 57 lat. Gdzie i na co umarł, nie wiemy. [111](http://spurenimvest.de/2024/03/08/baum-lieselotte/) Miesiąc po jego śmierci Paula i córki podziękowały w gazecie dla Żydów za wyrazy współczucia. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3)
 
 ![„Dawniej Neuguth”](assets/u_baum1941.webp)
 
-Całe ogłoszenie Pauli Baum i jej córek, gazeta dla Żydów z 18 lutego 1941 roku. Imiona „Israel” i „Sara” kazały dopisywać władze. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) [120](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung)
+Całe ogłoszenie Pauli Baum i jej córek, gazeta dla Żydów z 18 lutego 1941 roku. Imiona „Israel” i „Sara” kazały dopisywać władze. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) [119](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung)
 
-W ogłoszeniu są imiona „Siegmund Israel” i „Paula Sara”. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) „Israel” i „Sara” kazały Żydom dopisywać władze, od stycznia 1939 roku. [120](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung)
+W ogłoszeniu są imiona „Siegmund Israel” i „Paula Sara”. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) „Israel” i „Sara” kazały Żydom dopisywać władze, od stycznia 1939 roku. [119](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung)
 
-W kwietniu 1942 roku obie córki wywieziono do getta w Warszawie, Liselotte drugiego, a Rose czternastego. [115](https://www.bundesarchiv.de/gedenkbuch/de838276) [114](https://www.bundesarchiv.de/gedenkbuch/de838345) Według niemieckiej księgi ofiar Paulę wywieziono razem z Rose. [113](https://www.bundesarchiv.de/gedenkbuch/de838314) Na odtworzonej liście tego transportu Rose jest, a jej matki nie ma. [117](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Dokąd naprawdę zabrano Paulę, nie wiemy.
+W kwietniu 1942 roku obie córki wywieziono do getta w Warszawie, Liselotte drugiego, a Rose czternastego. [114](https://www.bundesarchiv.de/gedenkbuch/de838276) [113](https://www.bundesarchiv.de/gedenkbuch/de838345) Według niemieckiej księgi ofiar Paulę wywieziono razem z Rose. [112](https://www.bundesarchiv.de/gedenkbuch/de838314) Na odtworzonej liście tego transportu Rose jest, a jej matki nie ma. [116](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Dokąd naprawdę zabrano Paulę, nie wiemy.
 
-21 października 1942 roku urzędowa gazeta wydrukowała listę 82 „żydowskich osób”. Państwo zabierało im cały majątek. Pod numerem 22 jest Pauline Baum, ostatnio z Radinkendorf, urodzona w Człuchowie 8 grudnia 1875 roku. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) Paula, Rose i Liselotte są w księdze ofiar nazistowskiego prześladowania Żydów. Kiedy zginęły, księga nie podaje. [113](https://www.bundesarchiv.de/gedenkbuch/de838314) [114](https://www.bundesarchiv.de/gedenkbuch/de838345) [115](https://www.bundesarchiv.de/gedenkbuch/de838276)
-
-W urzędowej gazecie jest jeszcze jedna kobieta z Nowej Wsi. Jenny Neumann z domu Eisenstädt urodziła się tu 9 września 1874 roku. W kwietniu 1937 roku odebrano jej niemieckie obywatelstwo. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=1) O takich listach piszemy w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#obywatelstwo). Gdzie Jenny wtedy mieszkała, nie wiemy.
+21 października 1942 roku urzędowa gazeta wydrukowała listę 82 „żydowskich osób”. Państwo zabierało im cały majątek. Pod numerem 22 jest Pauline Baum, ostatnio z Radinkendorf, urodzona w Człuchowie 8 grudnia 1875 roku. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) Paula, Rose i Liselotte są w księdze ofiar nazistowskiego prześladowania Żydów. Kiedy zginęły, księga nie podaje. [112](https://www.bundesarchiv.de/gedenkbuch/de838314) [113](https://www.bundesarchiv.de/gedenkbuch/de838345) [114](https://www.bundesarchiv.de/gedenkbuch/de838276)
 
 ### Posiłek na szopę
 
@@ -302,7 +304,7 @@ Przyjęła też pięcioro młodszego rodzeństwa tego chłopca, zwolnione z obo
 
 ## 1945–1989 · Tartak, sum i kościół
 
-### Szkoła w sierpniu
+### Pierwsi osadnicy i szkoła
 
 Walki o Przechlewo skończyły się 28 lutego 1945 roku. W marcu w gminie pojawili się pierwsi osadnicy. 15 sierpnia zaczęto w Nowej Wsi organizować szkołę. W tym samym miesiącu znów ruszył pociąg. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
@@ -310,13 +312,15 @@ We wrześniu 1947 roku mieszkało tu 79 rodzin polskich i jedenaście ukraińs
 
 ### Tartak przy młynie
 
-W styczniu i lutym 1947 roku państwo ogłosiło listy zakładów, które przejmie. Był na nich młyn z tartakiem parowym w Nowej Wsi. Jako dawnego właściciela podano Franza Austena. [36](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Tartak pracował dalej. W latach sześćdziesiątych gazeta chwaliła go za drewno wysyłane za granicę. [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66119) [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68056)
+W styczniu i lutym 1947 roku państwo ogłosiło listy zakładów, które przejmie. Był na nich młyn z tartakiem parowym w Nowej Wsi. Jako dawnego właściciela podano Franza Austena. [36](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71)
 
 ![„Przy młynie tartak parowy”](assets/tartak1947.webp)
 
 Nr 1638 w wykazie zakładów do przejęcia przez państwo. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71)
 
-W marcu 1947 roku na podobny wykaz trafił młyn elektryczny w Nowej Wsi. Należał do Bernarda Mackego. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Styczniowy wykaz podaje we wsi dwa tartaki. Jeden miał Austen, drugi stał „przy młynie” i nazwiska przy nim nie ma. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) W lutym „przy młynie” zapisano już tartak Franza Austena. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Może więc był tylko jeden, wpisany dwa razy. W 1942 roku Austen miał telefon w tartaku przy Bahnhofstraße w Nowej Wsi i drugi w tartaku w Przechlewku. [135](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
+W marcu 1947 roku na podobny wykaz trafił młyn elektryczny w Nowej Wsi. Należał do Bernarda Mackego. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Styczniowy wykaz podaje we wsi dwa tartaki. Jeden miał Austen, drugi stał „przy młynie” i nazwiska przy nim nie ma. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) W lutym „przy młynie” zapisano już tartak Franza Austena. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Może więc był tylko jeden, wpisany dwa razy. W 1942 roku Austen miał telefon w tartaku przy Bahnhofstraße w Nowej Wsi i drugi w tartaku w Przechlewku. [134](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
+
+Tartak w Nowej Wsi pracował dalej. W latach sześćdziesiątych gazeta chwaliła go za drewno wysyłane za granicę. [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66119) [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68056)
 
 ### „Jeden skandal”
 
@@ -328,9 +332,9 @@ Maksymilian Hoppe z Nowej Wsi pracował sezonowo w państwowym gospodarstwie r
 
 ### Gdzie kupić sieć?
 
-W kwietniu 1967 roku gazeta wydrukowała list z Nowej Wsi. Zamiast nazwiska dała dwie litery: B. M. „Jestem właścicielem stawu i nie wiem czym odłowić ryby”, pisał autor. Pytał, gdzie można kupić sieć. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419)
+W kwietniu 1967 roku gazeta wydrukowała list z Nowej Wsi. Zamiast nazwiska dała dwie litery: B. M. „Jestem właścicielem stawu i nie wiem czym odłowić ryby”, pisał autor. Pytał, gdzie można kupić sieć. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419)
 
-Redakcja odpowiedziała. W Koszalinie sieci sprzedawano tylko rybakom morskim. Ci, którzy łowili w jeziorach, mieli jeździć do Gdyni. Wyjazd mógł jednak kosztować więcej niż sama sieć. Gazeta poradziła więc napisać do dyrekcji w Gdyni i podać dokładne wymiary. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419) Czy B. M. dostał sieć, nie wiemy.
+Redakcja odpowiedziała. W Koszalinie sieci sprzedawano tylko rybakom morskim. Ci, którzy łowili w jeziorach, mieli jeździć do Gdyni. Wyjazd mógł jednak kosztować więcej niż sama sieć. Gazeta poradziła więc napisać do dyrekcji w Gdyni i podać dokładne wymiary. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419) Czy B. M. dostał sieć, nie wiemy.
 
 ### Żurawina z Ameryki
 
@@ -340,7 +344,7 @@ Potem na torfowiskach koło Nowej Wsi miała powstać prawdziwa plantacja. Zale�
 
 ### Dywanik na ulicach
 
-W listopadzie 1971 roku gazeta chwaliła zmiany w powiecie. Napisała, że w Nowej Wsi i w [Sąpolnie](https://adamzorib.github.io/sapolno/) położono na ulicach „dywanik asfaltowy”, bo domagali się tego mieszkańcy. Zdecydowano też, że stary budynek w Nowej Wsi zostanie przerobiony na sklep. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) Który to był budynek i czy sklep powstał, nie wiemy.
+W listopadzie 1971 roku gazeta chwaliła zmiany w powiecie. Napisała, że w Nowej Wsi i w [Sąpolnie](https://adamzorib.github.io/sapolno/) położono na ulicach „dywanik asfaltowy”, bo domagali się tego mieszkańcy. Zdecydowano też, że stary budynek w Nowej Wsi zostanie przerobiony na sklep. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) Który to był budynek i czy sklep powstał, nie wiemy.
 
 ### Na półkach tylko ocet
 
@@ -358,7 +362,7 @@ W styczniu 2009 roku „Poltarex” złożył wniosek o upadłość. W trzec
 
 ### Najpierw rosyjski, potem niemiecki
 
-W październiku 2000 roku gazeta napisała o kłopocie z językami. Dzieci z Nowej Wsi i [Sąpolna](https://adamzorib.github.io/sapolno/) uczyły się w podstawówce rosyjskiego. W gimnazjum przechodziły na niemiecki. Musiały zaczynać od wysokiego poziomu, bo dzieci z Przechlewa uczyły się go od najmłodszych lat. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+W październiku 2000 roku gazeta napisała o kłopocie z językami. Dzieci z Nowej Wsi i [Sąpolna](https://adamzorib.github.io/sapolno/) uczyły się w podstawówce rosyjskiego. W gimnazjum przechodziły na niemiecki. Musiały zaczynać od wysokiego poziomu, bo dzieci z Przechlewa uczyły się go od najmłodszych lat. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
 
 ### „Wszystko nam weźcie”
 
@@ -368,11 +372,11 @@ Nauczyciele bali się, że w Przechlewie dzieci trafią do zatłoczonych klas. 
 
 Nie na długo. W grudniu 2003 roku szkoła miała 63 dzieci i ani jednego ucznia w drugiej klasie. W 1996 roku nie urodziło się tu żadne dziecko. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74595) W styczniu 2006 roku szkoła jeszcze działała. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81564) W październiku gazeta pisała już o decyzji, żeby ją zamknąć. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) W 2007 roku dzieci z Nowej Wsi dojeżdżały do Przechlewa. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060) W 2010 roku na terenie dawnej szkoły urządzono plac zabaw. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636)
 
-### „Odnaleźć siebie”
+### Dni Nowej Wsi, dożynki i świetlica
 
 Na 1 czerwca 2002 roku zapowiedziano Dni Nowej Wsi. Miało zacząć działać Koło Przyjaciół Nowej Wsi, a na wystawie miały wisieć stare fotografie. Tytuł brzmiał „Odnaleźć siebie”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
 
-W 2005 roku na dożynkach w świetlicy bawiło się ponad 150 osób. Był wieniec, dzielono się chlebem z nowego ziarna, a dzieci miały konkursy. Sołtyska mówiła, że wieś urządza dożynki od trzydziestu lat. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
+W 2005 roku na dożynkach w świetlicy bawiło się ponad 150 osób. Był wieniec, dzielono się chlebem z nowego ziarna, a dzieci miały konkursy. Sołtyska mówiła, że wieś urządza dożynki od trzydziestu lat. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
 
 W 2006 roku wyremontowano świetlicę. Kosztowało to prawie 84 tysiące złotych, a ponad cztery tysiące dali mieszkańcy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) W 2008 i 2009 roku wieś miała najpiękniejszy wieniec na dożynkach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82456)
 
@@ -432,29 +436,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1901** — Nauczyciel Schlumm dostaje posadę w Chile. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1)
 
-**1 XI 1902** — Otwarcie kolei. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9)
+**1 XI 1902** — Otwarcie kolei. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9)
 
 **I 1905** — Pali się budynek stacji. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4)
 
 **IV 1907** — Gazeta pisze o pożarze u Isbauera. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599216)
 
-**6 III 1910** — Sąd ogłasza upadłość spółki Honig i Jacoby. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38)
+**6 III 1910** — Sąd ogłasza upadłość spółki Honig i Jacoby. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38)
 
 **1 XII 1910** — Spis: 533 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **17 I 1912** — Uczeń ślusarza parzy się przy kotle. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5)
 
-**IV 1914** — Centrala „Stella” sprzedaje znaczki z reklamami, najpewniej stąd. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15)
-
 **1914–1919** — Listy strat z wojny. Przy 15 nazwiskach słowo „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
 
-**26 II 1920** — Sąd wpisuje do rejestru spółkę od torfu. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6Y2UVAAFVTIPWHO4FZ42HYHL25GUUC5?issuepage=37)
+**1920** — Nowa granica. Konarzyny są w Polsce, Neuguth w Niemczech. [31](https://polona.pl/preview/00fbeda9-9b54-4b81-b2b5-b53c6f5f094a)
 
-**VI 1920** — Ogłoszenie o prasowanym torfie z Nowej Wsi. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
+**26 II 1920** — Sąd wpisuje do rejestru spółkę od torfu. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6Y2UVAAFVTIPWHO4FZ42HYHL25GUUC5?issuepage=37)
 
-**31 X 1922** — Sąd wpisuje do rejestru firmę młynarza Maxa Fischera. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24)
+**VI 1920** — Ogłoszenie o prasowanym torfie z Nowej Wsi. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
 
-**7 XI 1922** — Sąd wpisuje do rejestru firmę Siegmunda Bauma. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24)
+**31 X 1922** — Sąd wpisuje do rejestru firmę młynarza Maxa Fischera. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24)
+
+**7 XI 1922** — Sąd wpisuje do rejestru firmę Siegmunda Bauma. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24)
 
 **25 I 1927** — Komornik wystawia rodzinę na mróz w Neuhof. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535)
 
@@ -462,25 +466,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 III 1928** — Z Krakowa można zadzwonić do Neuguth. [74](https://polona.pl/preview/6bbbe7f5-76bb-42f6-905c-eacd89197785)
 
-**VI 1928** — S. Baum sprzedaje jagody całymi wagonami. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21)
+**VI 1928** — S. Baum sprzedaje jagody całymi wagonami. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21)
 
-**5 IV 1932** — Zebranie socjaldemokratów, goście na rowerach. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+**5 IV 1932** — Zebranie socjaldemokratów, goście na rowerach. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
 **X 1936** — Przejście graniczne Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409)
 
+**IV 1937** — Jenny Neumann, urodzona w Nowej Wsi, traci niemieckie obywatelstwo. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=1)
+
 **1 XI 1938** — Pociąg zderza się z drezyną. Giną czterej kolejarze. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
-**IV 1939** — Wyrok po zderzeniu: dwie kary więzienia i grzywna. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
+**IV 1939** — Wyrok po zderzeniu: dwie kary więzienia i grzywna. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
 
-**23 II 1940** — Śmierć z wyroku sądu specjalnego. Stracony urodził się w Nowej Wsi. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2)
+**23 II 1940** — Śmierć z wyroku sądu specjalnego. Stracony urodził się w Nowej Wsi. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2)
 
-**18 I 1941** — Umiera Siegmund Baum, kupiec z Nowej Wsi. [112](http://spurenimvest.de/2024/03/08/baum-lieselotte/)
+**18 I 1941** — Umiera Siegmund Baum, kupiec z Nowej Wsi. [111](http://spurenimvest.de/2024/03/08/baum-lieselotte/)
 
-**IV 1942** — Rose i Liselotte, córki Baumów urodzone w Nowej Wsi, wywiezione do getta w Warszawie. [114](https://www.bundesarchiv.de/gedenkbuch/de838345) [115](https://www.bundesarchiv.de/gedenkbuch/de838276)
+**IV 1942** — Rose i Liselotte, córki Baumów urodzone w Nowej Wsi, wywiezione do getta w Warszawie. [113](https://www.bundesarchiv.de/gedenkbuch/de838345) [114](https://www.bundesarchiv.de/gedenkbuch/de838276)
 
-**21 X 1942** — Gazeta ogłasza, że państwo zabiera majątek Pauli Baum. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1)
+**21 X 1942** — Gazeta ogłasza, że państwo zabiera majątek Pauli Baum. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1)
 
 **XII 1944** — Gestapo aresztuje Praksedę Gierszewską. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+
+**28 II 1945** — Koniec walk o Przechlewo. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 **15 VIII 1945** — Zaczyna się organizowanie polskiej szkoły. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
@@ -492,25 +500,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 V 1966** — Maksymilian Hoppe łowi suma. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231)
 
-**4 IV 1967** — Gazeta radzi, gdzie kupić sieć do stawu. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419)
-
 **II 1970** — Na próbę rośnie tu żurawina. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224)
 
-**XI 1971** — Gazeta pisze o asfalcie na ulicach. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378)
+**XI 1971** — Gazeta pisze o asfalcie na ulicach. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378)
 
 **13 VII 1984** — Biskup poświęca nowy kościół. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464)
 
 **X 1995** — Decyzja o rozebraniu torów. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
 
-**X 2000** — W szkole uczą się rosyjskiego, w gimnazjum niemieckiego. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
-
 **I 2001** — 280 podpisów w obronie szkoły. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
 **III 2001** — Gazeta: „Szkoła ocalała”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
 
-**IX 2005** — Gazeta opisuje dożynki w świetlicy. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
-
 **X 2006** — Świetlica po remoncie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
+
+**X 2006** — Gazeta pisze o decyzji, żeby zamknąć szkołę. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
 
 **6 I 2009** — Wniosek o upadłość firmy „Poltarex”. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
 
@@ -524,14 +528,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1864 | 486 | 48 domów. 271 ewangelików, 206 katolików. Druk z 1868 roku. [11](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n224/mode/1up) |
 | 1867 | 518 | Podano przy spisie z 1871 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 501 | 54 domy. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 473 | 289 ewangelików, 175 katolików, 9 Żydów. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 516 | 274 ewangelików, 230 katolików, 12 Żydów. [22](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 512 | 243 ewangelików, 265 katolików, 4 Żydów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 533 | 62 domy. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
-| 1925 | 590 | Najwyższa liczba, jaką znamy. [126](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1933 | 532 | Spis powszechny. [126](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 590 | Najwyższa liczba, jaką znamy. [125](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 532 | Spis powszechny. [125](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 466 | Większy obszar niż w 1910 roku. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
 | 2021 | 490 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/Nowa_Wie%C5%9B_(powiat_cz%C5%82uchowski)) |
 
@@ -957,132 +962,129 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 94. [Königsberger Hartungsche Zeitung, 16 X 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JFIOF35NKYZUVMU5WJ23PTMEOH5K5Q7Q?issuepage=6) · DE  
    s. 6: dwa pożary w Neuguth. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-95. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
-   s. 28: zapowiedź otwarcia odcinka kolei 1 listopada. Skan obejrzany — Odczyt ze skanu · XII 2026
-
-96. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 I 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27) · DE  
+95. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 I 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27) · DE  
    s. 27: wpis spółki Adolf Honig & Jacoby do rejestru. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-97. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 III 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38) · DE  
+96. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 III 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38) · DE  
    s. 38: upadłość spółki z 6 marca. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-98. [Deutsche Tageszeitung (Berlin), 6 VI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11) · DE  
+97. [Deutsche Tageszeitung (Berlin), 6 VI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11) · DE  
    s. 11: ogłoszenie o torfie z Neuguth. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-99. [Hamburger Fremdenblatt, 19 VI 1928, wydanie wieczorne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21) · DE  
+98. [Hamburger Fremdenblatt, 19 VI 1928, wydanie wieczorne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21) · DE  
    s. 21: ogłoszenie S. Bauma o jagodach. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-100. [Sauerländisches Volksblatt (Olpe), 15 XI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEQN47WMSZ2EXUNGXALCIL2TWZ5LYZMG?issuepage=3) · DE  
+99. [Sauerländisches Volksblatt (Olpe), 15 XI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEQN47WMSZ2EXUNGXALCIL2TWZ5LYZMG?issuepage=3) · DE  
    s. 3: gospodarstwa dla katolików w Neuhof — Odczyt ze skanu · XII 2026
 
-101. [Vorwärts (Berlin), 13 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) · DE  
+100. [Vorwärts (Berlin), 13 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) · DE  
    s. 5: relacja mówcy z kampanii wyborczej. Gazeta socjaldemokratów. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-102. [Hamburger Fremdenblatt, 6 IV 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4) · DE  
+101. [Hamburger Fremdenblatt, 6 IV 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4) · DE  
    s. 4: wyrok po zderzeniu pociągu z drezyną. Prasa sterowana przez państwo. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-103. [Illustriertes Tageblatt, Drezno, 2 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3FKXHDR4ADKKVSBDTUXNX7HG7UFLGX2?issuepage=4) · DE  
+102. [Illustriertes Tageblatt, Drezno, 2 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3FKXHDR4ADKKVSBDTUXNX7HG7UFLGX2?issuepage=4) · DE  
    S. 4: komunikat biura prasowego kolei w Szczecinie o zderzeniu pociągu z drezyną — Odczyt ze skanu · XII 2026
 
-104. [Głos Koszaliński / Głos Słupski, 10 XI 1971, nr 314 (6070)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) · PL  
+103. [Głos Koszaliński / Głos Słupski, 10 XI 1971, nr 314 (6070)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) · PL  
    S. 2: „Jak gospodarzymy”, Sąpolno i Nowa Wieś, asfalt na ulicach i plan sklepu. — Tekst rozpoznany maszynowo · XII 2026
 
-105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000, nr 41 (102)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
+104. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000, nr 41 (102)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
    S. 2: podpis pod zdjęciem o nauce języków w Nowej Wsi i Sąpolnie. W tekście maszynowym polskie litery są zepsute. — Tekst rozpoznany maszynowo · XII 2026
 
-106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
    S. 6: „Dożynki z tradycją”, święto plonów w świetlicy w Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
 
-107. [Berliner Morgenpost, 7 IV 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15) · DE  
+106. [Berliner Morgenpost, 7 IV 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15) · DE  
    S. 15: ogłoszenie „Markenzentrale Stella, Neuguth I”. — Odczyt ze skanu · XII 2026
 
-108. [Deutscher Reichsanzeiger, 18 XI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) · DE  
+107. [Deutscher Reichsanzeiger, 18 XI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) · DE  
    S. 24: sąd w Człuchowie wpisał 7 listopada firmę Siegmund Baum w Neuguth. — Odczyt ze skanu · XII 2026
 
-109. [Berliner Tageblatt, 23 I 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PS73BZIITYR3G4UWVH25VPZ23D5O23OY?issuepage=10) · DE  
+108. [Berliner Tageblatt, 23 I 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PS73BZIITYR3G4UWVH25VPZ23D5O23OY?issuepage=10) · DE  
    S. 10: śmierć Johanny Rosenthal z Człuchowa. Podpisali Paula Baum z domu Rosenthal, Siegmund Baum i inni. — Odczyt ze skanu · XII 2026
 
-110. [Berliner Tageblatt, 27 V 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JZOQI2T34HC3OSUQ5XQYI57XVCO5A4M?issuepage=11) · DE  
+109. [Berliner Tageblatt, 27 V 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JZOQI2T34HC3OSUQ5XQYI57XVCO5A4M?issuepage=11) · DE  
    S. 11: śmierć kupca Samuela Bauma. Podpisali synowie Siegmund i Leo, Neuguth, 24 maja. — Odczyt ze skanu · XII 2026
 
-111. [Deutscher Reichsanzeiger, 21 IV 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NUZ4FNRBTONNPDHWIK3SU6PJE2S7ZBEK?issuepage=6) · DE  
+110. [Deutscher Reichsanzeiger, 21 IV 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NUZ4FNRBTONNPDHWIK3SU6PJE2S7ZBEK?issuepage=6) · DE  
    S. 6: kupiec Siegmund Baum z Neuguth szuka przez sąd zaginionego dokumentu długu z 1893 roku. — Odczyt ze skanu · XII 2026
 
-112. [Spuren im Vest, Lieselotte Baum](http://spurenimvest.de/2024/03/08/baum-lieselotte/) · DE  
+111. [Spuren im Vest, Lieselotte Baum](http://spurenimvest.de/2024/03/08/baum-lieselotte/) · DE  
    rodzice, ślub, daty urodzenia i śmierć Siegmunda Bauma; stronę prowadzi Franz-Josef Wittstamm — Strona internetowa · XII 2026
 
-113. [Bundesarchiv, księga ofiar, Pauline Dora Baum](https://www.bundesarchiv.de/gedenkbuch/de838314) · DE  
+112. [Bundesarchiv, księga ofiar, Pauline Dora Baum](https://www.bundesarchiv.de/gedenkbuch/de838314) · DE  
    z domu Rosenthal, ur. 1875 w Człuchowie, mieszkała w Neuguth i w Radinkendorf — Strona internetowa · XII 2026
 
-114. [Bundesarchiv, księga ofiar, Rose Fleischhacker](https://www.bundesarchiv.de/gedenkbuch/de838345) · DE  
+113. [Bundesarchiv, księga ofiar, Rose Fleischhacker](https://www.bundesarchiv.de/gedenkbuch/de838345) · DE  
    z domu Baum, ur. 4 IV 1909 w Neuguth; obóz pracy Radinkendorf, 14 IV 1942 do getta w Warszawie — Strona internetowa · XII 2026
 
-115. [Bundesarchiv, księga ofiar, Liselotte Baum](https://www.bundesarchiv.de/gedenkbuch/de838276) · DE  
+114. [Bundesarchiv, księga ofiar, Liselotte Baum](https://www.bundesarchiv.de/gedenkbuch/de838276) · DE  
    ur. 24 VIII 1912 w Neuguth; 2 IV 1942 do getta w Warszawie — Strona internetowa · XII 2026
 
-116. [Statistik des Holocaust, rejencja pilska](https://statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
+115. [Statistik des Holocaust, rejencja pilska](https://statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
    21 lutego 1940 roku zebrano w Pile 544 Żydów z całej rejencji; dokąd ich potem wywieziono — Strona internetowa · XII 2026
 
-117. [Statistik des Holocaust, transport z 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
+116. [Statistik des Holocaust, transport z 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
    lista ludzi wywiezionych do Warszawy, 124 osoby z Radinkendorf — Strona internetowa · XII 2026
 
-118. [Jüdisches Nachrichtenblatt, 18 II 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) · DE  
+117. [Jüdisches Nachrichtenblatt, 18 II 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) · DE  
    S. 3: podziękowanie Pauli Baum i córek po śmierci Siegmunda Bauma, „dawniej Neuguth”. Gazeta dla Żydów pod nadzorem władz. — Odczyt ze skanu · XII 2026
 
-119. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
+118. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
    „żydowski dom pracy” w Radinkendorf, w którym gestapo od kwietnia 1940 roku przetrzymywało wypędzonych Żydów — Strona internetowa · XII 2026
 
-120. [Niemiecka Wikipedia, rozporządzenie o imionach](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) · DE  
+119. [Niemiecka Wikipedia, rozporządzenie o imionach](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) · DE  
    nakaz imion „Israel” i „Sara” od stycznia 1939 roku — Strona internetowa · XII 2026
 
-121. [Deutscher Reichsanzeiger, 14 IV 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=1) · DE  
+120. [Deutscher Reichsanzeiger, 14 IV 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=1) · DE  
    S. 1: lista osób, którym odebrano obywatelstwo. Jest na niej Jenny Neumann, urodzona w Neuguth. — Odczyt ze skanu · XII 2026
 
-122. [Deutscher Reichsanzeiger, 21 X 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) · DE  
+121. [Deutscher Reichsanzeiger, 21 X 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) · DE  
    S. 1–2: lista 82 Żydów, którym państwo zabiera majątek. Nr 22: Pauline Baum, ur. 8 XII 1875 w Człuchowie. — Odczyt ze skanu · XII 2026
 
-123. [Deutscher Reichsanzeiger, 23 IX 1874](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) · DE  
+122. [Deutscher Reichsanzeiger, 23 IX 1874](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) · DE  
    S. 10: wpis firmy „Glasfabrik Eisenbrueck, Gebrüder Becker” z 19 września. — Odczyt ze skanu · XII 2026
 
-124. [Deutscher Reichsanzeiger, 20 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) · DE  
+123. [Deutscher Reichsanzeiger, 20 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) · DE  
    S. 31: wykreślenie tej firmy 3 kwietnia. — Odczyt ze skanu · XII 2026
 
-125. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
+124. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
    S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli od stacji Zechlau (później Ulrichsdorf) do Nowej Brdy: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
 
-126. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+125. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Neuguth: 1925: 590, 1933: 532, 1939: 466. — Sprawdzono ze źródłem · XII 2026
 
-127. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 5 III 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6Y2UVAAFVTIPWHO4FZ42HYHL25GUUC5?issuepage=37) · DE  
+126. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 5 III 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6Y2UVAAFVTIPWHO4FZ42HYHL25GUUC5?issuepage=37) · DE  
    S. 37, rejestr handlowy B, nr 7: Deutsche Großhandelsgesellschaft w Neuguth, torf i drewno, kierownik Arnold Jacoby, wpis z 26 II 1920. — Odczyt ze skanu · XII 2026
 
-128. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 V 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3BZBPCH2HGSKVX3RV24DWBNTYLEAOEJ?issuepage=20) · DE  
+127. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 V 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3BZBPCH2HGSKVX3RV24DWBNTYLEAOEJ?issuepage=20) · DE  
    S. 20, rejestr handlowy B, nr 7: 11 IV 1928 zapisano, że spółka z Neuguth już nie istnieje. — Odczyt ze skanu · XII 2026
 
-129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 XI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) · DE  
+128. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 XI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) · DE  
    S. 24, rejestr handlowy A, nr 157: firma właściciela młyna Maxa Fischera w Neuguth, wpis z 31 X 1922. — Odczyt ze skanu · XII 2026
 
-130. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 V 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54GS6AJ2WMNUMCTA6KBRK45RF2PD47LN?issuepage=19) · DE  
+129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 V 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54GS6AJ2WMNUMCTA6KBRK45RF2PD47LN?issuepage=19) · DE  
    S. 19, rejestr handlowy A, nr 157: 27 III 1934 zapisano, że firma Max Fischer wygasła. — Odczyt ze skanu · XII 2026
 
-131. [Derner Lokal-Anzeiger, 27 II 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) · DE  
+130. [Derner Lokal-Anzeiger, 27 II 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) · DE  
    S. 2: urzędowa wiadomość z Berlina o wykonaniu wyroku 23 lutego. Tę samą drukowały gazety w całych Niemczech. — Odczyt ze skanu · XII 2026
 
-132. [Sondergericht, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Sondergericht) · DE  
+131. [Sondergericht, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Sondergericht) · DE  
    Sądy specjalne III Rzeszy: masowe wyroki śmierci i ciężkie kary, najczęściej za drobne czyny, bez odwołania. — Opracowanie wtórne · odczyt XII 2026
 
-133. [Szczeciński Dziennik Wojewódzki, nr 1, 14 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) · PL  
+132. [Szczeciński Dziennik Wojewódzki, nr 1, 14 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) · PL  
    Poz. 7, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 9, nr 1085: tartak, Fr. Austen; s. 13, nr 1222: „Tartak przy młynie”. — Odczyt ze skanu · XII 2026
 
-134. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+133. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4162: młyn elektryczny, Nowa Wieś, gm. Przechlewo, Macke Bernard. — Odczyt ze skanu · XII 2026
 
-135. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) · DE  
+134. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) · DE  
    S. 1326, centrala Prechlau: „Austen, Franz, Sägewerk, Prechlauermühle” i „Sägew., Bahnhofstr., Neuguth”. — Odczyt ze skanu · XII 2026
 
-136. [„Głos Słupski” nr 81, 4 IV 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419) · PL  
+135. [„Głos Słupski” nr 81, 4 IV 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419) · PL  
    S. 4: „Gdzie kupić sieć rybacką?”, odpowiedź redakcji na list z Nowej Wsi w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Nie znaleźliśmy dokumentu założenia wsi ani źródeł o latach wojny. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Nie znaleźliśmy dokumentu założenia wsi. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
