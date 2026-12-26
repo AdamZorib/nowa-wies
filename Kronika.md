@@ -316,6 +316,8 @@ W styczniu i lutym 1947 roku państwo ogłosiło listy zakładów, które prz
 
 Nr 1638 w wykazie zakładów do przejęcia przez państwo. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71)
 
+W marcu 1947 roku na podobny wykaz trafił młyn elektryczny w Nowej Wsi. Należał do Bernarda Mackego. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Styczniowy wykaz podaje we wsi dwa tartaki. Jeden miał Austen, drugi stał „przy młynie” i nazwiska przy nim nie ma. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) W lutym „przy młynie” zapisano już tartak Franza Austena. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Może więc był tylko jeden, wpisany dwa razy. W 1942 roku Austen miał telefon w tartaku przy Bahnhofstraße w Nowej Wsi i drugi w tartaku w Przechlewku. [135](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
+
 ### „Jeden skandal”
 
 W październiku 1949 roku dziennikarz „Ilustrowanego Kuriera Polskiego” opisał stację Nowa Wieś Człuchowska. Nikt na niej nie pracował. „Wszystkie szyby powybijane, otwory okienne zabite deskami”, napisał. Z pieca kaflowego została „kupka gliny”, a ściany pokrywały niecenzuralne napisy. „Jeden skandal”. Dziennikarz pytał, czy nie taniej zabezpieczyć takie budynki od razu, niż potem je remontować. Dodał, że podobnych stacji widział więcej. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up)
@@ -1060,6 +1062,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Sondergericht, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Sondergericht) · DE  
    Sądy specjalne III Rzeszy: masowe wyroki śmierci i ciężkie kary, najczęściej za drobne czyny, bez odwołania. — Opracowanie wtórne · odczyt XII 2026
+
+133. [Szczeciński Dziennik Wojewódzki, nr 1, 14 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) · PL  
+   Poz. 7, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 9, nr 1085: tartak, Fr. Austen; s. 13, nr 1222: „Tartak przy młynie”. — Odczyt ze skanu · XII 2026
+
+134. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4162: młyn elektryczny, Nowa Wieś, gm. Przechlewo, Macke Bernard. — Odczyt ze skanu · XII 2026
+
+135. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) · DE  
+   S. 1326, centrala Prechlau: „Austen, Franz, Sägewerk, Prechlauermühle” i „Sägew., Bahnhofstr., Neuguth”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
