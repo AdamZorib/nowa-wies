@@ -54,7 +54,7 @@ W 1847 roku gazeta opisała, jak to wyszło w Przechlewie, Nowej Wsi i kilku
 
 ### Kariolka o jedenastej w nocy
 
-Zanim powstała kolej, przez wieś jeździła poczta. W 1843 roku Neuguth miało własne hasło w pruskiej książce odległości pocztowych. Do [Człuchowa](https://adamzorib.github.io/czluchow/) było trzy mile, do Chojnic trzy i pół, do Miastka cztery, do Bytowa pięć i pół. [69](https://www.digitale-sammlungen.de/de/view/bsb10014941?page=179) Pruska mila to siedem i pół kilometra.
+Zanim powstała kolej, przez wieś jeździła poczta. W 1843 roku Neuguth miało własne hasło w pruskiej książce odległości pocztowych. Do Człuchowa było trzy mile, do Chojnic trzy i pół, do Miastka cztery, do Bytowa pięć i pół. [69](https://www.digitale-sammlungen.de/de/view/bsb10014941?page=179) Pruska mila to siedem i pół kilometra.
 
 ![Neuguth w książce pocztowej](assets/poczta1843.webp)
 
@@ -248,6 +248,8 @@ Notatka z krakowskiego „Nowego Dziennika”. „Neuguth Kr. Schlochau” stoi
 
 Po polsku: uwaga, jagody. Ogłoszenie S. Bauma z Nowej Wsi w gazecie z Hamburga, 19 czerwca 1928 roku. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21)
 
+Ten S. Baum to najpewniej kupiec Siegmund Baum. Dwa miesiące wcześniej, w kwietniu 1928 roku, Siegmund na pewno był kupcem w Nowej Wsi. Szukał wtedy przez sąd zaginionego dokumentu starego długu. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NUZ4FNRBTONNPDHWIK3SU6PJE2S7ZBEK?issuepage=6) W listopadzie 1922 roku sąd w Człuchowie wpisał do rejestru jego firmę w Nowej Wsi. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) Pół roku później umarł jego ojciec, kupiec Samuel Baum. Miał 71 lat. Zawiadomienie w berlińskiej gazecie podpisali synowie, Siegmund i Leo. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JZOQI2T34HC3OSUQ5XQYI57XVCO5A4M?issuepage=11) Co stało się z rodziną w czasie wojny, piszemy w rozdziale Rodzina Baum.
+
 ### Dwunastu na rowerach
 
 We wtorek 5 kwietnia 1932 roku, przed wyborami, przyjechał tu mówca socjaldemokratów. Z [Przechlewa](https://adamzorib.github.io/przechlewo/#wiec1932) jechał osiem kilometrów na rowerze. Towarzyszyło mu dwunastu ludzi z Reichsbanneru, związku obrońców republiki. Mieli przy rowerach czarno-czerwono-złote chorągiewki, w barwach republiki. Ludzie po drodze otwierali usta ze zdziwienia. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
@@ -263,6 +265,26 @@ Na początku kwietnia 1939 roku gazeta podała wyrok sądu w Pile. Dyżurny ru
 ### Przed wojną
 
 W 1939 roku gmina miała 466 mieszkańców i 132 gospodarstwa domowe. Największy był majątek Eichenfelde, 325 hektarów. Dwudziestu trzech gospodarzy miało mniej niż pięć. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+### Rodzina Baum
+
+Siegmund Baum, najpewniej ten od jagód, był Żydem. Urodził się w Nowej Wsi w 1883 roku. W 1907 roku ożenił się tu z Pauline Rosenthal z Człuchowa. [112](http://spurenimvest.de/2024/03/08/baum-lieselotte/) W ogłoszeniach podpisywała się Paula. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PS73BZIITYR3G4UWVH25VPZ23D5O23OY?issuepage=10) [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) Mieli córki, Rose i Liselotte. Obie urodziły się w Nowej Wsi, w 1909 i 1912 roku. [114](https://www.bundesarchiv.de/gedenkbuch/de838345) [115](https://www.bundesarchiv.de/gedenkbuch/de838276)
+
+21 lutego 1940 roku naziści zebrali w Pile Żydów z całej rejencji pilskiej, 544 osoby. Należał do niej powiat człuchowski. [116](https://statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Czy Baumowie mieszkali wtedy jeszcze w Nowej Wsi, nie wiemy. W lutym 1941 roku Paula była w Radinkendorf koło Beeskow, na południowy wschód od Berlina. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) Gestapo urządziło tam 1 kwietnia 1940 roku „żydowski dom pracy”. Przez trzy lata przetrzymywano w nim około 300 osób, które wypędzono z ich miejscowości. [119](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) Niemiecka księga ofiar nazywa to miejsce obozem pracy. [114](https://www.bundesarchiv.de/gedenkbuch/de838345)
+
+Siegmund zmarł 18 stycznia 1941 roku. Miał 57 lat. Gdzie i na co umarł, nie wiemy. [112](http://spurenimvest.de/2024/03/08/baum-lieselotte/) Miesiąc po jego śmierci Paula i córki podziękowały w gazecie dla Żydów za wyrazy współczucia. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3)
+
+![„Dawniej Neuguth”](assets/u_baum1941.webp)
+
+Całe ogłoszenie Pauli Baum i jej córek, gazeta dla Żydów z 18 lutego 1941 roku. Imiona „Israel” i „Sara” kazały dopisywać władze. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) [120](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung)
+
+W ogłoszeniu są imiona „Siegmund Israel” i „Paula Sara”. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) „Israel” i „Sara” kazały Żydom dopisywać władze, od stycznia 1939 roku. [120](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung)
+
+W kwietniu 1942 roku obie córki wywieziono do getta w Warszawie, Liselotte drugiego, a Rose czternastego. [115](https://www.bundesarchiv.de/gedenkbuch/de838276) [114](https://www.bundesarchiv.de/gedenkbuch/de838345) Według niemieckiej księgi ofiar Paulę wywieziono razem z Rose. [113](https://www.bundesarchiv.de/gedenkbuch/de838314) Na odtworzonej liście tego transportu Rose jest, a jej matki nie ma. [117](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Dokąd naprawdę zabrano Paulę, nie wiemy.
+
+21 października 1942 roku urzędowa gazeta wydrukowała listę 82 „żydowskich osób”. Państwo zabierało im cały majątek. Pod numerem 22 jest Pauline Baum, ostatnio z Radinkendorf, urodzona w Człuchowie 8 grudnia 1875 roku. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) Paula, Rose i Liselotte są w księdze ofiar nazistowskiego prześladowania Żydów. Kiedy zginęły, księga nie podaje. [113](https://www.bundesarchiv.de/gedenkbuch/de838314) [114](https://www.bundesarchiv.de/gedenkbuch/de838345) [115](https://www.bundesarchiv.de/gedenkbuch/de838276)
+
+W urzędowej gazecie jest jeszcze jedna kobieta z Nowej Wsi. Jenny Neumann z domu Eisenstädt urodziła się tu 9 września 1874 roku. W kwietniu 1937 roku odebrano jej niemieckie obywatelstwo. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=1) O takich listach piszemy w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#obywatelstwo). Gdzie Jenny wtedy mieszkała, nie wiemy.
 
 ### Posiłek na szopę
 
@@ -414,6 +436,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1920** — Ogłoszenie o prasowanym torfie z Nowej Wsi. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
 
+**7 XI 1922** — Sąd wpisuje do rejestru firmę Siegmunda Bauma. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24)
+
 **25 I 1927** — Komornik wystawia rodzinę na mróz w Neuhof. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535)
 
 **1 V 1927** — W szkole jest 142 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
@@ -429,6 +453,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XI 1938** — Pociąg zderza się z drezyną. Giną czterej kolejarze. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
 **IV 1939** — Wyrok po zderzeniu: dwie kary więzienia i grzywna. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
+
+**18 I 1941** — Umiera Siegmund Baum, kupiec z Nowej Wsi. [112](http://spurenimvest.de/2024/03/08/baum-lieselotte/)
+
+**IV 1942** — Rose i Liselotte, córki Baumów urodzone w Nowej Wsi, wywiezione do getta w Warszawie. [114](https://www.bundesarchiv.de/gedenkbuch/de838345) [115](https://www.bundesarchiv.de/gedenkbuch/de838276)
+
+**21 X 1942** — Gazeta ogłasza, że państwo zabiera majątek Pauli Baum. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1)
 
 **XII 1944** — Gestapo aresztuje Praksedę Gierszewską. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
@@ -506,6 +536,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Johannes Fritz** — żołnierz, ranny w Chinach w 1901 roku
 
 **Ernst Putz** — poseł komunistyczny, w 1927 roku czytał w Reichstagu list osadników
+
+**Siegmund i Paula Baumowie, córki Rose i Liselotte** — rodzina kupca, prześladowana, bo byli Żydami
 
 **Franz Austen** — dawny właściciel młyna i tartaku
 
@@ -937,6 +969,51 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Berliner Morgenpost, 7 IV 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15) · DE  
    S. 15: ogłoszenie „Markenzentrale Stella, Neuguth I”. — Odczyt ze skanu · XII 2026
+
+108. [Deutscher Reichsanzeiger, 18 XI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) · DE  
+   S. 24: sąd w Człuchowie wpisał 7 listopada firmę Siegmund Baum w Neuguth. — Odczyt ze skanu · XII 2026
+
+109. [Berliner Tageblatt, 23 I 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PS73BZIITYR3G4UWVH25VPZ23D5O23OY?issuepage=10) · DE  
+   S. 10: śmierć Johanny Rosenthal z Człuchowa. Podpisali Paula Baum z domu Rosenthal, Siegmund Baum i inni. — Odczyt ze skanu · XII 2026
+
+110. [Berliner Tageblatt, 27 V 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JZOQI2T34HC3OSUQ5XQYI57XVCO5A4M?issuepage=11) · DE  
+   S. 11: śmierć kupca Samuela Bauma. Podpisali synowie Siegmund i Leo, Neuguth, 24 maja. — Odczyt ze skanu · XII 2026
+
+111. [Deutscher Reichsanzeiger, 21 IV 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NUZ4FNRBTONNPDHWIK3SU6PJE2S7ZBEK?issuepage=6) · DE  
+   S. 6: kupiec Siegmund Baum z Neuguth szuka przez sąd zaginionego dokumentu długu z 1893 roku. — Odczyt ze skanu · XII 2026
+
+112. [Spuren im Vest, Lieselotte Baum](http://spurenimvest.de/2024/03/08/baum-lieselotte/) · DE  
+   rodzice, ślub, daty urodzenia i śmierć Siegmunda Bauma; stronę prowadzi Franz-Josef Wittstamm — Strona internetowa · XII 2026
+
+113. [Bundesarchiv, księga ofiar, Pauline Dora Baum](https://www.bundesarchiv.de/gedenkbuch/de838314) · DE  
+   z domu Rosenthal, ur. 1875 w Człuchowie, mieszkała w Neuguth i w Radinkendorf — Strona internetowa · XII 2026
+
+114. [Bundesarchiv, księga ofiar, Rose Fleischhacker](https://www.bundesarchiv.de/gedenkbuch/de838345) · DE  
+   z domu Baum, ur. 4 IV 1909 w Neuguth; obóz pracy Radinkendorf, 14 IV 1942 do getta w Warszawie — Strona internetowa · XII 2026
+
+115. [Bundesarchiv, księga ofiar, Liselotte Baum](https://www.bundesarchiv.de/gedenkbuch/de838276) · DE  
+   ur. 24 VIII 1912 w Neuguth; 2 IV 1942 do getta w Warszawie — Strona internetowa · XII 2026
+
+116. [Statistik des Holocaust, rejencja pilska](https://statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
+   21 lutego 1940 roku zebrano w Pile 544 Żydów z całej rejencji; dokąd ich potem wywieziono — Strona internetowa · XII 2026
+
+117. [Statistik des Holocaust, transport z 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
+   lista ludzi wywiezionych do Warszawy, 124 osoby z Radinkendorf — Strona internetowa · XII 2026
+
+118. [Jüdisches Nachrichtenblatt, 18 II 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V6WIFWDKTQ5NYLINRPWGT7636LBRHIJE?issuepage=3) · DE  
+   S. 3: podziękowanie Pauli Baum i córek po śmierci Siegmunda Bauma, „dawniej Neuguth”. Gazeta dla Żydów pod nadzorem władz. — Odczyt ze skanu · XII 2026
+
+119. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
+   „żydowski dom pracy” w Radinkendorf, w którym gestapo od kwietnia 1940 roku przetrzymywało wypędzonych Żydów — Strona internetowa · XII 2026
+
+120. [Niemiecka Wikipedia, rozporządzenie o imionach](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) · DE  
+   nakaz imion „Israel” i „Sara” od stycznia 1939 roku — Strona internetowa · XII 2026
+
+121. [Deutscher Reichsanzeiger, 14 IV 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=1) · DE  
+   S. 1: lista osób, którym odebrano obywatelstwo. Jest na niej Jenny Neumann, urodzona w Neuguth. — Odczyt ze skanu · XII 2026
+
+122. [Deutscher Reichsanzeiger, 21 X 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) · DE  
+   S. 1–2: lista 82 Żydów, którym państwo zabiera majątek. Nr 22: Pauline Baum, ur. 8 XII 1875 w Człuchowie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
