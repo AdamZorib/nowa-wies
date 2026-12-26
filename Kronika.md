@@ -326,6 +326,12 @@ W październiku 1949 roku dziennikarz „Ilustrowanego Kuriera Polskiego” op
 
 Maksymilian Hoppe z Nowej Wsi pracował sezonowo w państwowym gospodarstwie rybackim. 19 maja 1966 roku złowił w niewielkim Jeziorze Kiełpińskim suma. Ryba ważyła 30 kilogramów i miała 172 centymetry, „tyle, co rosły człowiek”. Trafiła do baru rybnego w Chojnicach. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231)
 
+### Gdzie kupić sieć?
+
+W kwietniu 1967 roku gazeta wydrukowała list z Nowej Wsi. Zamiast nazwiska dała dwie litery: B. M. „Jestem właścicielem stawu i nie wiem czym odłowić ryby”, pisał autor. Pytał, gdzie można kupić sieć. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419)
+
+Redakcja odpowiedziała. W Koszalinie sieci sprzedawano tylko rybakom morskim. Ci, którzy łowili w jeziorach, mieli jeździć do Gdyni. Wyjazd mógł jednak kosztować więcej niż sama sieć. Gazeta poradziła więc napisać do dyrekcji w Gdyni i podać dokładne wymiary. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419) Czy B. M. dostał sieć, nie wiemy.
+
 ### Żurawina z Ameryki
 
 Na początku 1970 roku Nowa Wieś była jednym z pięciu miejsc w województwie, w których na próbę sadzono żurawinę, amerykańską i krajową. Wszystkie poletka razem miały tylko około dziesięciu arów. Jeszcze w tym samym roku miały być dwa razy większe. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224)
@@ -485,6 +491,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1949** — Gazeta opisuje zniszczoną stację. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up)
 
 **19 V 1966** — Maksymilian Hoppe łowi suma. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66231)
+
+**4 IV 1967** — Gazeta radzi, gdzie kupić sieć do stawu. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419)
 
 **II 1970** — Na próbę rośnie tu żurawina. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224)
 
@@ -1071,6 +1079,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) · DE  
    S. 1326, centrala Prechlau: „Austen, Franz, Sägewerk, Prechlauermühle” i „Sägew., Bahnhofstr., Neuguth”. — Odczyt ze skanu · XII 2026
+
+136. [„Głos Słupski” nr 81, 4 IV 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419) · PL  
+   S. 4: „Gdzie kupić sieć rybacką?”, odpowiedź redakcji na list z Nowej Wsi w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
