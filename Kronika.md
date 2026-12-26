@@ -166,13 +166,13 @@ Jesienią 1892 roku sejmik powiatowy postanowił zapytać firmę Orenstein i K
 
 Kolej szuka firm, które postawią budynki w Sąpolnie, Przechlewie i Nowej Wsi. Oferty do 5 listopada, do godziny jedenastej. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
 
-W 1910 roku mieszkały tu 533 osoby, najwięcej ze wszystkich spisów. Po polsku mówiły 23, a pięć podało dwa języki. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+W 1910 roku mieszkały tu 533 osoby. Po polsku mówiły 23, a pięć podało dwa języki. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ### Spółka numer jeden
 
 Pod koniec 1906 roku sąd w Człuchowie wpisał do swojej księgi pierwszą spółkę z ograniczoną odpowiedzialnością. Nazywała się Adolf Honig i Jacoby. Miała w Nowej Wsi i w Człuchowie prowadzić tartak parowy, handlować drewnem, mleć zboże i sprzedawać mąkę. Honig był z Człuchowa, Jacoby z Eberswalde koło Berlina. Włożyli razem 55 000 marek. Umówili się, że interes powyżej tysiąca marek jeden może zawrzeć tylko za zgodą drugiego. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27)
 
-W marcu 1910 roku spółkę już zamykano. 6 marca sąd ogłosił jej upadłość. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38) Tartak z młynem był we wsi jeszcze w 1947 roku. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Czy to ten sam, nie wiemy.
+W marcu 1910 roku spółkę już zamykano. 6 marca sąd ogłosił jej upadłość. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38) W 1922 roku młyn w Nowej Wsi miał Max Fischer. 31 października sąd wpisał jego firmę do rejestru. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) W marcu 1934 roku ją wykreślono. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54GS6AJ2WMNUMCTA6KBRK45RF2PD47LN?issuepage=19) Tartak z młynem był we wsi jeszcze w 1947 roku. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Czy to wciąż ten sam zakład, nie wiemy.
 
 ### Wypadek przy kotle
 
@@ -204,7 +204,7 @@ Na drodze do Nowej Karczmy, na północny wschód od wsi, stanął niemiecki urz
 
 ### Czarny torf
 
-W czerwcu 1920 roku niemiecka spółka handlowa ogłaszała w berlińskiej gazecie torf z Nowej Wsi. Był czarny, prasowany maszyną, „najlepszy” i własnej roboty. Większe ilości były jeszcze do wzięcia. Spółka miała tu cały oddział do spraw torfu. Telefonować trzeba było przez Sąpolno, pod numer 2 albo 7. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
+W czerwcu 1920 roku niemiecka spółka handlowa ogłaszała w berlińskiej gazecie torf z Nowej Wsi. Był czarny, prasowany maszyną, „najlepszy” i własnej roboty. Większe ilości były jeszcze do wzięcia. Spółka miała tu cały oddział do spraw torfu. Telefonować trzeba było przez Sąpolno, pod numer 2 albo 7. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11) Siedzibę miała właśnie w Nowej Wsi. Sąd wpisał ją do rejestru 26 lutego 1920 roku. Kierował nią kupiec Arnold Jacoby. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6Y2UVAAFVTIPWHO4FZ42HYHL25GUUC5?issuepage=37) Tak samo nazywał się wspólnik tartaku, który upadł w 1910 roku. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27) To najpewniej ten sam człowiek. W kwietniu 1928 roku sąd zapisał, że spółki już nie ma. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3BZBPCH2HGSKVX3RV24DWBNTYLEAOEJ?issuepage=20)
 
 ![Torf z Nowej Wsi](assets/u_torf1920.webp)
 
@@ -258,13 +258,19 @@ Na zebranie przyszło dużo ludzi. Naziści też byli, ale według mówcy żaden
 
 ### Drezyna we mgle
 
-We wtorek 1 listopada 1938 roku o 6.13 pociąg do Człuchowa stanął na stacji Nowa Brda. Następna była Nowa Wieś. Nad okolicą wisiała gęsta mgła. Dwa kilometry dalej pociąg zderzył się z drezyną, czyli małym wozem kolejarzy, która jechała z przeciwka. Zginęli wszyscy czterej kolejarze z drezyny. Był wśród nich Konrad Vogler, szef urzędu ruchu kolei w Szczecinku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3FKXHDR4ADKKVSBDTUXNX7HG7UFLGX2?issuepage=4) Na skarpie dawnego toru stoi mały kamień z literami „KV” i datą. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+We wtorek 1 listopada 1938 roku o 6.13 pociąg do Człuchowa stanął na stacji Nowa Brda. Następna była Nowa Wieś. Nad okolicą wisiała gęsta mgła. Dwa kilometry dalej pociąg zderzył się z drezyną, czyli małym wozem kolejarzy, która jechała z przeciwka. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) Drezyna się spaliła. Zginęli wszyscy czterej kolejarze, którzy nią jechali. Był wśród nich Konrad Vogler, szef urzędu ruchu kolei w Szczecinku. Komunikat kolei podaje inną godzinę, 6.54, i pisze, że stało się to koło stacji Nowa Wieś. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3FKXHDR4ADKKVSBDTUXNX7HG7UFLGX2?issuepage=4) Na skarpie dawnego toru stoi mały kamień z literami „KV” i datą. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
 Na początku kwietnia 1939 roku gazeta podała wyrok sądu w Pile. Dyżurny ruchu z Człuchowa i zawiadowca stacji w Przechlewie dostali po pięć tygodni więzienia, a zawiadowca z Nowej Brdy 150 marek grzywny. Sąd złagodził kary, bo według biegłego winni byli przede wszystkim ci, którzy zginęli. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
 
 ### Przed wojną
 
-W 1939 roku gmina miała 466 mieszkańców i 132 gospodarstwa domowe. Największy był majątek Eichenfelde, 325 hektarów. Dwudziestu trzech gospodarzy miało mniej niż pięć. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+W 1925 roku gmina miała 590 mieszkańców, a w 1933 roku 532. [126](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) W 1939 roku było ich już tylko 466, w 132 gospodarstwach domowych. Największy był majątek Eichenfelde, 325 hektarów. Dwudziestu trzech gospodarzy miało mniej niż pięć. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+### Śmierć za torebkę
+
+23 lutego 1940 roku stracono człowieka, który urodził się w Nowej Wsi. Miał 25 lat. Sąd specjalny w Szczecinie skazał go na śmierć. Według gazet w czasie zaciemnienia, gdy na ulicach nie wolno było świecić, napadł na kobietę i wyrwał jej torebkę. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) Sądy specjalne służyły nazistom do szybkiego i bardzo surowego karania. Często skazywały na śmierć za drobne czyny. Od wyroku nie było odwołania. [132](https://de.wikipedia.org/wiki/Sondergericht)
+
+Gazety w całych Niemczech wydrukowały jego imię, nazwisko i miejsce urodzenia. Nazwały go „szkodnikiem narodu”. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) My nazwiska nie powtarzamy. Prasą kierowali naziści, więc nie wiemy, czy napisała całą prawdę. Czy mieszkał jeszcze wtedy w Nowej Wsi, też nie wiemy.
 
 ### Rodzina Baum
 
@@ -418,7 +424,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1901** — Nauczyciel Schlumm dostaje posadę w Chile. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1)
 
-**1902** — Pierwszy pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo)
+**1 XI 1902** — Otwarcie kolei. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9)
 
 **I 1905** — Pali się budynek stacji. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4)
 
@@ -434,7 +440,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 15 nazwiskach słowo „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
 
+**26 II 1920** — Sąd wpisuje do rejestru spółkę od torfu. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6Y2UVAAFVTIPWHO4FZ42HYHL25GUUC5?issuepage=37)
+
 **VI 1920** — Ogłoszenie o prasowanym torfie z Nowej Wsi. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
+
+**31 X 1922** — Sąd wpisuje do rejestru firmę młynarza Maxa Fischera. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24)
 
 **7 XI 1922** — Sąd wpisuje do rejestru firmę Siegmunda Bauma. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24)
 
@@ -453,6 +463,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XI 1938** — Pociąg zderza się z drezyną. Giną czterej kolejarze. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
 **IV 1939** — Wyrok po zderzeniu: dwie kary więzienia i grzywna. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
+
+**23 II 1940** — Śmierć z wyroku sądu specjalnego. Stracony urodził się w Nowej Wsi. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2)
 
 **18 I 1941** — Umiera Siegmund Baum, kupiec z Nowej Wsi. [112](http://spurenimvest.de/2024/03/08/baum-lieselotte/)
 
@@ -508,6 +520,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 516 | 274 ewangelików, 230 katolików, 12 Żydów. [22](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 512 | 243 ewangelików, 265 katolików, 4 Żydów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 533 | 62 domy. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 590 | Najwyższa liczba, jaką znamy. [126](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 532 | Spis powszechny. [126](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 466 | Większy obszar niż w 1910 roku. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
 | 2021 | 490 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/Nowa_Wie%C5%9B_(powiat_cz%C5%82uchowski)) |
 
@@ -536,6 +550,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Johannes Fritz** — żołnierz, ranny w Chinach w 1901 roku
 
 **Ernst Putz** — poseł komunistyczny, w 1927 roku czytał w Reichstagu list osadników
+
+**Arnold Jacoby** — kupiec, prowadził spółkę od torfu
 
 **Siegmund i Paula Baumowie, córki Rose i Liselotte** — rodzina kupca, prześladowana, bo byli Żydami
 
@@ -1023,6 +1039,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
    S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli od stacji Zechlau (później Ulrichsdorf) do Nowej Brdy: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
+
+126. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Neuguth: 1925: 590, 1933: 532, 1939: 466. — Sprawdzono ze źródłem · XII 2026
+
+127. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 5 III 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6Y2UVAAFVTIPWHO4FZ42HYHL25GUUC5?issuepage=37) · DE  
+   S. 37, rejestr handlowy B, nr 7: Deutsche Großhandelsgesellschaft w Neuguth, torf i drewno, kierownik Arnold Jacoby, wpis z 26 II 1920. — Odczyt ze skanu · XII 2026
+
+128. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 V 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3BZBPCH2HGSKVX3RV24DWBNTYLEAOEJ?issuepage=20) · DE  
+   S. 20, rejestr handlowy B, nr 7: 11 IV 1928 zapisano, że spółka z Neuguth już nie istnieje. — Odczyt ze skanu · XII 2026
+
+129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 XI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) · DE  
+   S. 24, rejestr handlowy A, nr 157: firma właściciela młyna Maxa Fischera w Neuguth, wpis z 31 X 1922. — Odczyt ze skanu · XII 2026
+
+130. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 V 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54GS6AJ2WMNUMCTA6KBRK45RF2PD47LN?issuepage=19) · DE  
+   S. 19, rejestr handlowy A, nr 157: 27 III 1934 zapisano, że firma Max Fischer wygasła. — Odczyt ze skanu · XII 2026
+
+131. [Derner Lokal-Anzeiger, 27 II 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) · DE  
+   S. 2: urzędowa wiadomość z Berlina o wykonaniu wyroku 23 lutego. Tę samą drukowały gazety w całych Niemczech. — Odczyt ze skanu · XII 2026
+
+132. [Sondergericht, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Sondergericht) · DE  
+   Sądy specjalne III Rzeszy: masowe wyroki śmierci i ciężkie kary, najczęściej za drobne czyny, bez odwołania. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
