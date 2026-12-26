@@ -148,9 +148,9 @@ Tuż obok wsi leżała osada z młynem, Prechlauer Mühle, dzisiejsze Przechlew
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 105 wpisów z miejscem Neuguth (albo Neugut) w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Menguth. To 83 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 14 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 107 wpisów z miejscem Neuguth (albo Neugut) w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Menguth. To 84 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 15 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Johs. von Pruski. Z 1915 roku: Hermann Pantel, Julius Teschendorf, Bernhard Mausolf. Z 1916 roku: Reinhold Sieg, Johann Meyer, Franz Roggenbuck, Max Teschendorf, Georg Ziemer. Z 1917 roku: Franz Gierschewski, Martin Braun, Reinhold Schramm, Wilhelm Völzke. Z 1918 roku: Johann Schütz. [86](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Johs. von Pruski. Z 1915 roku: Hermann Pantel, Julius Teschendorf, Bernhard Mausolf, Richard Kaps. Z 1916 roku: Reinhold Sieg, Johann Meyer, Franz Roggenbuck, Max Teschendorf, Georg Ziemer. Z 1917 roku: Franz Gierschewski, Martin Braun, Reinhold Schramm, Wilhelm Völzke. Z 1918 roku: Johann Schütz. [86](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Hermann Pantel z 64. rezerwowego pułku piechoty jest na liście rannych z 13 listopada 1915 roku. Sześć dni później wydrukowano, że nie żyje. [86](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -312,7 +312,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 I 1912** — Uczeń ślusarza parzy się przy kotle. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5)
 
-**1914–1919** — Listy strat z wojny. Przy 14 nazwiskach słowo „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 15 nazwiskach słowo „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
 
 **25 I 1927** — Komornik wystawia rodzinę na mróz w Neuhof. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535)
 
@@ -755,7 +755,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z Człuchowa z 17 stycznia: wypadek w Prechlauer Mühle — Odczyt ze skanu · XII 2026
 
 86. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks niemieckich list strat: 105 wpisów z miejscem Neuguth (albo Neugut), Kreis Schlochau, 83 różne nazwiska z imieniem, 14 ze słowem „tot”. Także z przekręconą nazwą, na przykład Menguth. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 107 wpisów z miejscem Neuguth (albo Neugut), Kreis Schlochau, 84 różne nazwiska z imieniem, 15 ze słowem „tot”. Także z przekręconą nazwą, na przykład Menguth. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
