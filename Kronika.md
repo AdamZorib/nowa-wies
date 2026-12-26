@@ -947,7 +947,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 21: ogłoszenie S. Bauma o jagodach. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 100. [Sauerländisches Volksblatt (Olpe), 15 XI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEQN47WMSZ2EXUNGXALCIL2TWZ5LYZMG?issuepage=3) · DE  
-   s. 3: gospodarstwa dla katolików w Neuhof — Tekst rozpoznany maszynowo · XII 2026
+   s. 3: gospodarstwa dla katolików w Neuhof — Odczyt ze skanu · XII 2026
 
 101. [Vorwärts (Berlin), 13 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) · DE  
    s. 5: relacja mówcy z kampanii wyborczej. Gazeta socjaldemokratów. Skan obejrzany — Odczyt ze skanu · XII 2026
