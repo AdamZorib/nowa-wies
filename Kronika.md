@@ -82,6 +82,10 @@ Wpis o pogrzebie Augusta Döpke w spisie kapelana. Druk z 1872 roku. [12](ht
 
 1 grudnia 1871 roku naliczono 54 domy i 501 mieszkańców. Trzystu dwóch urodziło się we wsi. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Od 1 października 1874 roku działał urząd stanu cywilnego Neuguth dla czterech miejscowości. Zapisywał narodziny, śluby i zgony. Prowadził go Zierold z folwarku Josephshof, tuż za wsią. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) Potem poczta wróciła do wsi. [15](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=566) Od 20 lipca 1885 roku można tu było nadać telegram. [73](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=917) W 1898 roku można też było zadzwonić, na przykład do Człuchowa. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
+### Dwie noce w październiku
+
+Nocą na 8 października 1884 roku spaliły się w Nowej Wsi dwa gospodarstwa. Przepadła cała pasza i całe żniwa. Gospodarze nie byli ubezpieczeni. Trzy noce później ogień zabrał następne budynki. Zatrzymano człowieka podejrzanego o podpalenie i odwieziono go do Człuchowa. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JFIOF35NKYZUVMU5WJ23PTMEOH5K5Q7Q?issuepage=6) Czy sąd go skazał, nie wiemy.
+
 ### Biblia i klucz
 
 Zimą 1885 roku na folwarku tuż pod Chojnicami okradziono robotnicę. Poszła do „mądrej” kobiety w Neuguth. Ta wzięła rodzinną Biblię i rodzinny klucz, odprawiła swoje czary i bez wahania wskazała złodzieja. Miał nim być młody robotnik z tego samego folwarku. Podała nawet miejsce, gdzie miały leżeć skradzione rzeczy. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
@@ -156,13 +160,19 @@ Po polsku: do Ameryki Południowej. Neuguth to Nowa Wieś. Gazeta pisze Valparai
 
 ### Trzecia stacja
 
-Jesienią 1892 roku sejmik powiatowy postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść z Chojnic albo z Człuchowa do Słosinka, także przez Neuguth, czyli Nową Wieś. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała. Dopiero w październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Jesienią 1892 roku sejmik powiatowy postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść z Chojnic albo z Człuchowa do Słosinka, także przez Neuguth, czyli Nową Wieś. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała. Dopiero w październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Odcinek z Sąpolnem, Przechlewem i Nową Wsią miano otworzyć 1 listopada 1902 roku. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ![Budynki na trzech przystankach](assets/przetarg1901.webp)
 
 Kolej szuka firm, które postawią budynki w Sąpolnie, Przechlewie i Nowej Wsi. Oferty do 5 listopada, do godziny jedenastej. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
 
 W 1910 roku mieszkały tu 533 osoby, najwięcej ze wszystkich spisów. Po polsku mówiły 23, a pięć podało dwa języki. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+### Spółka numer jeden
+
+Pod koniec 1906 roku sąd w Człuchowie wpisał do swojej księgi pierwszą spółkę z ograniczoną odpowiedzialnością. Nazywała się Adolf Honig i Jacoby. Miała w Nowej Wsi i w Człuchowie prowadzić tartak parowy, handlować drewnem, mleć zboże i sprzedawać mąkę. Honig był z Człuchowa, Jacoby z Eberswalde koło Berlina. Włożyli razem 55 000 marek. Umówili się, że interes powyżej tysiąca marek jeden może zawrzeć tylko za zgodą drugiego. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27)
+
+W marcu 1910 roku spółkę już zamykano. 6 marca sąd ogłosił jej upadłość. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38) Tartak z młynem był we wsi jeszcze w 1947 roku. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Czy to ten sam, nie wiemy.
 
 ### Wypadek przy kotle
 
@@ -184,6 +194,14 @@ Po pierwszej wojnie światowej wytyczono nową granicę. Konarzyny przypadły Po
 
 Na drodze do Nowej Karczmy, na północny wschód od wsi, stanął niemiecki urząd celny. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) W 1939 roku był osobną osadą w gminie. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Polska gazeta urzędowa z października 1936 roku wymienia przejście Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409) Były też inne drogi, bez okienka. Z Niemiec przemycano tytoń, alkohol, zegarki i rowery. Z Polski szły zwierzęta, mięso, kiełbasa i jajka. Jeszcze w 2006 roku gazeta pisała, że budynek straży granicznej w Nowej Wsi stoi do dziś. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643)
 
+### Czarny torf
+
+W czerwcu 1920 roku niemiecka spółka handlowa ogłaszała w berlińskiej gazecie torf z Nowej Wsi. Był czarny, prasowany maszyną, „najlepszy” i własnej roboty. Większe ilości były jeszcze do wzięcia. Spółka miała tu cały oddział do spraw torfu. Telefonować trzeba było przez Sąpolno, pod numer 2 albo 7. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
+
+![Torf z Nowej Wsi](assets/u_torf1920.webp)
+
+Ogłoszenie w berlińskiej gazecie, 6 czerwca 1920 roku. Neuguth to Nowa Wieś. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
+
 ### Dziewięć osób na polu
 
 12 marca 1927 roku w berlińskim Reichstagu poseł Ernst Putz, komunista, czytał na głos list. Znalazł go w piśmie drobnych rolników. List przyszedł z osady Neuhof, „poczta Neuguth”, tuż obok Nowej Wsi. Bank ziemski wydzielił tam z majątku jedenaście gospodarstw. Osadnicy pisali, że ziemia jest licha. W pierwszym roku zebrali z morgi cetnar żyta, czyli pięćdziesiąt kilogramów. Resztę majątku miał baron. Drugi, jeszcze większy majątek w tej samej gminie należał do innego barona. „Wobec obu baronów mamy ciężkie położenie”, skarżyli się. Wybory do rady gminy unieważniono po skardze. Komisji przewodniczył jeden z baronów. [67](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=534)
@@ -195,6 +213,8 @@ Początek listu osadników w protokole Reichstagu z 12 marca 1927 roku. W pi
 Dalej było o jednej rodzinie, która zalegała ze spłatami. 25 stycznia 1927 roku komornik z Człuchowa opróżnił jej dom, chociaż nikt nie znalazł jej innego mieszkania. Dziewięć osób, w tym małe dzieci, stanęło z meblami na polu. Był ostry mróz i wiatr. Zostali tam całą noc, do piątej po południu następnego dnia. Wieczorem urzędnik zawiózł ich z meblami do domu ubogich. Osadnicy pisali, że dom się wali i jest pełen szczurów. Leżał tam ciężko chory człowiek i ojciec rodziny nie chciał z nim mieszkać. Trzeciego dnia rodzina wciąż nie miała dachu nad głową. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535)
 
 Autorzy listu sami przenieśli się tu z Polski, „z miłości do niemieckiej ojczyzny”. „To niesłychany skandal, jak tu, na polskiej granicy, obchodzi się z ludźmi. W Polsce coś takiego się nie zdarzy”, napisali. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535) Znamy tylko ich stronę tej historii. Co stało się z rodziną później, nie wiemy.
+
+W listopadzie 1928 roku gazeta z Olpe w Westfalii zapraszała do Neuhof nowych osadników, tylko katolików. Gospodarstwo miało od 60 do 70 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Na początek trzeba było zapłacić 5000 marek, a potem co roku około dwunastu marek za morgę. Gospodarstwo można było przejąć 1 kwietnia 1929 roku. Wiosenne siewy miał jeszcze zrobić dwór. Gazeta przyznała, że gleba bywa różna, od drugiej do szóstej klasy. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEQN47WMSZ2EXUNGXALCIL2TWZ5LYZMG?issuepage=3) Ilu ludzi przyjechało, nie wiemy.
 
 ### Szkoła wspólna
 
@@ -212,9 +232,25 @@ Od 1 marca 1928 roku z Krakowa można było zadzwonić do Neuguth. Krakowski �
 
 Notatka z krakowskiego „Nowego Dziennika”. „Neuguth Kr. Schlochau” stoi w trzecim wierszu od dołu. [74](https://polona.pl/preview/6bbbe7f5-76bb-42f6-905c-eacd89197785)
 
+### Jagody na wagony
+
+„Uwaga! Jagody!”, zaczynało się ogłoszenie w gazecie z Hamburga z 19 czerwca 1928 roku. S. Baum z Nowej Wsi szukał kupców, którzy mają pieniądze. Codziennie mógł im wysyłać świeże jagody, całymi wagonami. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21) Kto je dla niego zbierał i ile za to dostawał, nie wiemy.
+
+![„Achtung! Blaubeeren!”](assets/u_jagody1928.webp)
+
+Po polsku: uwaga, jagody. Ogłoszenie S. Bauma z Nowej Wsi w gazecie z Hamburga, 19 czerwca 1928 roku. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21)
+
+### Dwunastu na rowerach
+
+We wtorek 5 kwietnia 1932 roku, przed wyborami, przyjechał tu mówca socjaldemokratów. Z [Przechlewa](https://adamzorib.github.io/przechlewo/#wiec1932) jechał osiem kilometrów na rowerze. Towarzyszyło mu dwunastu ludzi z Reichsbanneru, związku obrońców republiki. Mieli przy rowerach czarno-czerwono-złote chorągiewki, w barwach republiki. Ludzie po drodze otwierali usta ze zdziwienia. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+
+Na zebranie przyszło dużo ludzi. Naziści też byli, ale według mówcy żaden nie odważył się przerwać. W nocy wszyscy wracali z zapalonymi lampami i śpiewali. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) Znamy to tylko z jego relacji, z gazety jego partii.
+
 ### Drezyna we mgle
 
-We wtorek 1 listopada 1938 roku o 6.13 pociąg do Człuchowa stanął na stacji Nowa Brda. Następna była Nowa Wieś. Nad okolicą wisiała gęsta mgła. Dwa kilometry dalej pociąg zderzył się z drezyną, czyli małym wozem kolejarzy, która jechała z przeciwka. Zginęli wszyscy czterej kolejarze z drezyny. Był wśród nich Konrad Vogler, nowy prezes szczecińskiego okręgu kolei. Na skarpie dawnego toru stoi mały kamień z literami „KV” i datą. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+We wtorek 1 listopada 1938 roku o 6.13 pociąg do Człuchowa stanął na stacji Nowa Brda. Następna była Nowa Wieś. Nad okolicą wisiała gęsta mgła. Dwa kilometry dalej pociąg zderzył się z drezyną, czyli małym wozem kolejarzy, która jechała z przeciwka. Zginęli wszyscy czterej kolejarze z drezyny. Był wśród nich Konrad Vogler, szef urzędu ruchu kolei w Szczecinku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3FKXHDR4ADKKVSBDTUXNX7HG7UFLGX2?issuepage=4) Na skarpie dawnego toru stoi mały kamień z literami „KV” i datą. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+
+Na początku kwietnia 1939 roku gazeta podała wyrok sądu w Pile. Dyżurny ruchu z Człuchowa i zawiadowca stacji w Przechlewie dostali po pięć tygodni więzienia, a zawiadowca z Nowej Brdy 150 marek grzywny. Sąd złagodził kary, bo według biegłego winni byli przede wszystkim ci, którzy zginęli. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
 
 ### Przed wojną
 
@@ -316,6 +352,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1874** — Zaczyna działać urząd stanu cywilnego Neuguth. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
 
+**8 X 1884** — Nocą palą się dwa gospodarstwa. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JFIOF35NKYZUVMU5WJ23PTMEOH5K5Q7Q?issuepage=6)
+
 **6 II 1885** — Gazeta opisuje „mądrą” z Neuguth. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331001/page/n1/mode/1up)
 
 **20 VII 1885** — Telegraf na poczcie. [73](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=917)
@@ -344,11 +382,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1907** — Gazeta pisze o pożarze u Isbauera. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599216)
 
+**6 III 1910** — Sąd ogłasza upadłość spółki Honig i Jacoby. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38)
+
 **1 XII 1910** — Spis: 533 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **17 I 1912** — Uczeń ślusarza parzy się przy kotle. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 15 nazwiskach słowo „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
+
+**VI 1920** — Ogłoszenie o prasowanym torfie z Nowej Wsi. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11)
 
 **25 I 1927** — Komornik wystawia rodzinę na mróz w Neuhof. [68](https://www.digitale-sammlungen.de/de/view/bsb00000076?page=535)
 
@@ -356,9 +398,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 III 1928** — Z Krakowa można zadzwonić do Neuguth. [74](https://polona.pl/preview/6bbbe7f5-76bb-42f6-905c-eacd89197785)
 
+**VI 1928** — S. Baum sprzedaje jagody całymi wagonami. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21)
+
+**5 IV 1932** — Zebranie socjaldemokratów, goście na rowerach. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+
 **X 1936** — Przejście graniczne Nowa Karczma – Neuguth. [33](https://polona.pl/preview/4c16eb44-e09e-437c-9b3d-96bb50263409)
 
 **1 XI 1938** — Pociąg zderza się z drezyną. Giną czterej kolejarze. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
+
+**IV 1939** — Wyrok po zderzeniu: dwie kary więzienia i grzywna. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
 
 **XII 1944** — Gestapo aresztuje Praksedę Gierszewską. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
@@ -716,7 +764,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Plac zabaw na terenie dawnej szkoły podstawowej. — Tekst rozpoznany maszynowo · XII 2026
 
 59. [ks. Jacek Halman, „Historia i kalendarium parafii pw. Ducha Świętego w Borowym Młynie”, cz. II, „Osorya” nr 3 (22) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) · PL  
-   S. 4: zderzenie pociągu z drezyną 1 listopada 1938 roku. Drugiego źródła jeszcze nie znaleźliśmy. — Opracowanie wtórne · odczyt XII 2026
+   S. 4: zderzenie pociągu z drezyną 1 listopada 1938 roku. — Opracowanie wtórne · odczyt XII 2026
 
 60. [Kamil Frymark, „Morderstwo w Nowej Wsi”, „Osorya” nr 3 (22) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf) · PL  
    S. 27–30: wojna w gospodarstwie w Neuguth. Autor jest z rodziny i korzysta ze wspomnień siostrzeńca. — Opracowanie wtórne · odczyt XII 2026
@@ -819,6 +867,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
    Wiadomość z 23 października: sejmik powiatowy o małych kolejach — Odczyt ze skanu · XII 2026
+
+94. [Königsberger Hartungsche Zeitung, 16 X 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JFIOF35NKYZUVMU5WJ23PTMEOH5K5Q7Q?issuepage=6) · DE  
+   s. 6: dwa pożary w Neuguth. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+95. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
+   s. 28: zapowiedź otwarcia odcinka kolei 1 listopada. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+96. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 I 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X656ABL3RZ5OR2LLKQENDKWWXG5VQOGW?issuepage=27) · DE  
+   s. 27: wpis spółki Adolf Honig & Jacoby do rejestru. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+97. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 III 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38) · DE  
+   s. 38: upadłość spółki z 6 marca. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+98. [Deutsche Tageszeitung (Berlin), 6 VI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOEH5XLEOJWQWY4BDPDU7CEZWSZUVCPE?issuepage=11) · DE  
+   s. 11: ogłoszenie o torfie z Neuguth. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+99. [Hamburger Fremdenblatt, 19 VI 1928, wydanie wieczorne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAMYRTYM3B3NYPSMZ5VTCPBMN7R5DEVA?issuepage=21) · DE  
+   s. 21: ogłoszenie S. Bauma o jagodach. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+100. [Sauerländisches Volksblatt (Olpe), 15 XI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEQN47WMSZ2EXUNGXALCIL2TWZ5LYZMG?issuepage=3) · DE  
+   s. 3: gospodarstwa dla katolików w Neuhof — Tekst rozpoznany maszynowo · XII 2026
+
+101. [Vorwärts (Berlin), 13 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) · DE  
+   s. 5: relacja mówcy z kampanii wyborczej. Gazeta socjaldemokratów. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+102. [Hamburger Fremdenblatt, 6 IV 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4) · DE  
+   s. 4: wyrok po zderzeniu pociągu z drezyną. Prasa sterowana przez państwo. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+103. [Illustriertes Tageblatt, Drezno, 2 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3FKXHDR4ADKKVSBDTUXNX7HG7UFLGX2?issuepage=4) · DE  
+   S. 4: komunikat biura prasowego kolei w Szczecinie o zderzeniu pociągu z drezyną — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
