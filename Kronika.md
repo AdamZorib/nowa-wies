@@ -156,7 +156,7 @@ Po polsku: do Ameryki Południowej. Neuguth to Nowa Wieś. Gazeta pisze Valparai
 
 ### Trzecia stacja
 
-W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Jesienią 1892 roku sejmik powiatowy postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść z Chojnic albo z Człuchowa do Słosinka, także przez Neuguth, czyli Nową Wieś. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała. Dopiero w październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ![Budynki na trzech przystankach](assets/przetarg1901.webp)
 
@@ -816,6 +816,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [„Głos Koszaliński”, nr 43, 12 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224) · PL  
    Artykuł o uprawie żurawiny na torfowiskach, poletko w Nowej Wsi w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
+   Wiadomość z 23 października: sejmik powiatowy o małych kolejach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
