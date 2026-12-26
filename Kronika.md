@@ -178,6 +178,14 @@ W marcu 1910 roku spółkę już zamykano. 6 marca sąd ogłosił jej upadło�
 
 Tuż obok wsi leżała osada z młynem, Prechlauer Mühle, dzisiejsze Przechlewko. Rano 17 stycznia 1912 roku pracował tam przy kotle Karl Schlichter z Człuchowa. Uczył się na ślusarza. Poparzył się tak ciężko, że odwieziono go do szpitala w Chojnicach. Gazeta pisała, że może nie przeżyć. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5) Co było dalej, nie wiemy.
 
+### Centrala Znaczków „Stella”
+
+Przed wojną zbierano w Niemczech kolorowe znaczki z reklamami. W kwietniu 1914 roku można je było zamówić przez berlińską gazetę w „Centrali Znaczków Stella”. Sto różnych kosztowało 95 fenigów, pięćdziesiąt 50, a dwadzieścia pięć 35. Adres brzmiał: „Neuguth I, powiat Schlochau”. To najpewniej Nowa Wieś. Co znaczyła jedynka przy nazwie, nie wiemy. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15) Kto prowadził tę centralę, nie wiemy.
+
+![Dla zbieraczy znaczków](assets/u_znaczki1914.webp)
+
+Ogłoszenie centrali „Stella” w berlińskiej gazecie, 7 kwietnia 1914 roku. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15)
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 107 wpisów z miejscem Neuguth (albo Neugut) w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Menguth. To 84 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 15 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
@@ -399,6 +407,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1910** — Spis: 533 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **17 I 1912** — Uczeń ślusarza parzy się przy kotle. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5)
+
+**IV 1914** — Centrala „Stella” sprzedaje znaczki z reklamami, najpewniej stąd. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15)
 
 **1914–1919** — Listy strat z wojny. Przy 15 nazwiskach słowo „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
 
@@ -924,6 +934,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
    S. 6: „Dożynki z tradycją”, święto plonów w świetlicy w Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Berliner Morgenpost, 7 IV 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4QARZAT4RSDMDYHCULNJT62Z2JQV2BMP?issuepage=15) · DE  
+   S. 15: ogłoszenie „Markenzentrale Stella, Neuguth I”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
