@@ -126,6 +126,10 @@ Po polsku: z szybkością błyskawicy. Neuguth to dawna nazwa Nowej Wsi. [89](h
 
 W kwietniu 1907 roku gazeta z Torunia pisała o innym pożarze. Spalił się dom i budynki gospodarza Isbauera, który mieszkał poza wsią, na wybudowaniu. Zwierzęta ledwo uratowano. On też nie był ubezpieczony. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599216)
 
+### Odznaczenie dla sołtysa
+
+18 stycznia 1896 roku sołtys Brenner z Nowej Wsi dostał pruskie odznaczenie Allgemeines Ehrenzeichen, po polsku: powszechna odznaka honorowa. Na tej samej stronie urzędowej listy są pocztowcy, żandarmi, leśnicy, a także latarnik. [136](https://www.digitale-sammlungen.de/de/view/bsb11792661?page=168) Imienia Brennera i powodu lista nie podaje.
+
 ### Grad
 
 27 lipca 1899 roku nad Sąpolno, Nową Wieś, Dąbrowę i Przechlewo nadeszła burza. Zboże było już ścięte i stało na polach w snopach. Spadł grad wielkości małych kurzych jaj i całkiem je powalił. „Co jeszcze oszczędził grad, to deszcz wbił w ziemię”, napisała gazeta. Ziemniaki zaczęły gnić na polach. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
@@ -272,9 +276,9 @@ W 1910 roku mieszkały tu 533 osoby. Po polsku mówiły 23, a pięć podało 
 
 ### Śmierć za torebkę
 
-23 lutego 1940 roku stracono człowieka, który urodził się w Nowej Wsi. Miał 25 lat. Sąd specjalny w Szczecinie skazał go na śmierć. Według gazet w czasie zaciemnienia, gdy na ulicach nie wolno było świecić, napadł na kobietę i wyrwał jej torebkę. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) Sądy specjalne służyły nazistom do szybkiego i bardzo surowego karania. Często skazywały na śmierć za drobne czyny. Od wyroku nie było odwołania. [131](https://de.wikipedia.org/wiki/Sondergericht)
+23 lutego 1940 roku stracono Ottona von Zaluskowskiego. Urodził się w Nowej Wsi 13 listopada 1914 roku, miał więc 25 lat. Sąd specjalny w Szczecinie skazał go na śmierć. Według gazet w czasie zaciemnienia, gdy na ulicach nie wolno było świecić, napadł na kobietę i wyrwał jej torebkę. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) Sądy specjalne służyły nazistom do szybkiego i bardzo surowego karania. Często skazywały na śmierć za drobne czyny. Od wyroku nie było odwołania. [131](https://de.wikipedia.org/wiki/Sondergericht)
 
-Gazety w całych Niemczech wydrukowały jego imię, nazwisko i miejsce urodzenia. Nazwały go „szkodnikiem narodu”. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) My nazwiska nie powtarzamy. Prasą kierowali naziści, więc nie wiemy, czy napisała całą prawdę. Czy mieszkał jeszcze wtedy w Nowej Wsi, też nie wiemy.
+Gazety w całych Niemczech wydrukowały jego nazwisko i miejsce urodzenia. Nazwały go „szkodnikiem narodu”. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2) Prasą kierowali naziści, więc nie wiemy, czy napisała całą prawdę. Czy mieszkał jeszcze wtedy w Nowej Wsi, też nie wiemy.
 
 ### Rodzina Baum
 
@@ -426,6 +430,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 XI 1895** — Pożar u gospodarza Gischewskiego. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604)
 
+**18 I 1896** — Sołtys Brenner dostaje pruskie odznaczenie. [136](https://www.digitale-sammlungen.de/de/view/bsb11792661?page=168)
+
 **27 VII 1899** — Grad niszczy pola. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
 
 **XI 1900** — Kupiec Jacks sprzedaje sklep. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962)
@@ -478,7 +484,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1939** — Wyrok po zderzeniu: dwie kary więzienia i grzywna. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7YH7KQ64CB4W4XESTHJHRYRI2QTUM4O?issuepage=4)
 
-**23 II 1940** — Śmierć z wyroku sądu specjalnego. Stracony urodził się w Nowej Wsi. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2)
+**23 II 1940** — Stracono Ottona von Zaluskowskiego, urodzonego w Nowej Wsi. Wyrok wydał sąd specjalny. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HBRPPAX6WJNVEETRDUEYIU2625K3A63O?issuepage=2)
 
 **18 I 1941** — Umiera Siegmund Baum, kupiec z Nowej Wsi. [111](http://spurenimvest.de/2024/03/08/baum-lieselotte/)
 
@@ -562,11 +568,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Gischewski** — gospodarz, stracił paszę w pożarze w 1895 roku
 
+**Brenner** — sołtys, odznaczony w 1896 roku
+
 **Johannes Fritz** — żołnierz, ranny w Chinach w 1901 roku
 
 **Ernst Putz** — poseł komunistyczny, w 1927 roku czytał w Reichstagu list osadników
 
 **Arnold Jacoby** — kupiec, prowadził spółkę od torfu
+
+**Otto von Zaluskowski** — urodzony we wsi, stracony w 1940 roku z wyroku sądu specjalnego
 
 **Siegmund i Paula Baumowie, córki Rose i Liselotte** — rodzina kupca, prześladowana, bo byli Żydami
 
@@ -1084,6 +1094,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [„Głos Słupski” nr 81, 4 IV 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419) · PL  
    S. 4: „Gdzie kupić sieć rybacką?”, odpowiedź redakcji na list z Nowej Wsi w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Königlich Preußische Ordensliste, dodatek za lata 1895/96](https://www.digitale-sammlungen.de/de/view/bsb11792661?page=168) · DE  
+   S. 162: Brenner, przełożony gminy Neuguth w powiecie człuchowskim, Allgemeines Ehrenzeichen, 18 stycznia 1896 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
