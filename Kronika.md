@@ -294,6 +294,10 @@ Na początku 1970 roku Nowa Wieś była jednym z pięciu miejsc w województw
 
 Potem na torfowiskach koło Nowej Wsi miała powstać prawdziwa plantacja. Zależało na niej grupie tutejszych rolników. Gazeta pisała, że na Zachodzie cena za kilogram sięga pół dolara. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224) Czy plantacja powstała, nie wiemy.
 
+### Dywanik na ulicach
+
+W listopadzie 1971 roku gazeta chwaliła zmiany w powiecie. Napisała, że w Nowej Wsi i w [Sąpolnie](https://adamzorib.github.io/sapolno/) położono na ulicach „dywanik asfaltowy”, bo domagali się tego mieszkańcy. Zdecydowano też, że stary budynek w Nowej Wsi zostanie przerobiony na sklep. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) Który to był budynek i czy sklep powstał, nie wiemy.
+
 ### Na półkach tylko ocet
 
 W 1983 roku wieś zaczęła budować kościół. „Na chwałę Bożą pracowała cała wieś, pomagały nawet dzieci”, opowiadał po latach ksiądz z Sąpolna. W sklepach brakowało wtedy wszystkiego. „Przecież na półkach stał tylko ocet”. Mimo to 13 lipca 1984 roku biskup Ignacy Jeż poświęcił gotową świątynię. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464)
@@ -308,6 +312,10 @@ Dawniej z tartaków w Nowej Wsi i [Bielsku](https://adamzorib.github.io/bielsk
 
 W styczniu 2009 roku „Poltarex” złożył wniosek o upadłość. W trzech tartakach, w Bielsku, [Polnicy](https://adamzorib.github.io/polnica/) i Nowej Wsi, pracę straciły 72 osoby. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) W Nowej Wsi zostało kilku ludzi. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341)
 
+### Najpierw rosyjski, potem niemiecki
+
+W październiku 2000 roku gazeta napisała o kłopocie z językami. Dzieci z Nowej Wsi i [Sąpolna](https://adamzorib.github.io/sapolno/) uczyły się w podstawówce rosyjskiego. W gimnazjum przechodziły na niemiecki. Musiały zaczynać od wysokiego poziomu, bo dzieci z Przechlewa uczyły się go od najmłodszych lat. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
 ### „Wszystko nam weźcie”
 
 W styczniu 2001 roku gmina chciała zostawić w Nowej Wsi tylko klasy od pierwszej do trzeciej. Starsze dzieci miały dojeżdżać do Przechlewa. We wsi nie było już przychodni, kolei ani poczty. „Wszystko nam weźcie, ale szkoły nie oddamy”, krzyczał jeden z mieszkańców na zebraniu. Rodzice zebrali 280 podpisów. Przypominali, że sami tę szkołę budowali, za darmo, po pracy. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
@@ -318,7 +326,11 @@ Nie na długo. W grudniu 2003 roku szkoła miała 63 dzieci i ani jednego ucz
 
 ### „Odnaleźć siebie”
 
-Na 1 czerwca 2002 roku zapowiedziano Dni Nowej Wsi. Miało zacząć działać Koło Przyjaciół Nowej Wsi, a na wystawie miały wisieć stare fotografie. Tytuł brzmiał „Odnaleźć siebie”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Cztery lata później wyremontowano świetlicę. Kosztowało to prawie 84 tysiące złotych, a ponad cztery tysiące dali mieszkańcy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) W 2008 i 2009 roku wieś miała najpiękniejszy wieniec na dożynkach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82456)
+Na 1 czerwca 2002 roku zapowiedziano Dni Nowej Wsi. Miało zacząć działać Koło Przyjaciół Nowej Wsi, a na wystawie miały wisieć stare fotografie. Tytuł brzmiał „Odnaleźć siebie”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
+
+W 2005 roku na dożynkach w świetlicy bawiło się ponad 150 osób. Był wieniec, dzielono się chlebem z nowego ziarna, a dzieci miały konkursy. Sołtyska mówiła, że wieś urządza dożynki od trzydziestu lat. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
+
+W 2006 roku wyremontowano świetlicę. Kosztowało to prawie 84 tysiące złotych, a ponad cztery tysiące dali mieszkańcy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) W 2008 i 2009 roku wieś miała najpiękniejszy wieniec na dożynkach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82456)
 
 ### Dziś
 
@@ -422,13 +434,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1970** — Na próbę rośnie tu żurawina. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224)
 
+**XI 1971** — Gazeta pisze o asfalcie na ulicach. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378)
+
 **13 VII 1984** — Biskup poświęca nowy kościół. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82464)
 
 **X 1995** — Decyzja o rozebraniu torów. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
 
+**X 2000** — W szkole uczą się rosyjskiego, w gimnazjum niemieckiego. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
 **I 2001** — 280 podpisów w obronie szkoły. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
 **III 2001** — Gazeta: „Szkoła ocalała”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
+**IX 2005** — Gazeta opisuje dożynki w świetlicy. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
 
 **X 2006** — Świetlica po remoncie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
 
@@ -897,6 +915,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Illustriertes Tageblatt, Drezno, 2 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3FKXHDR4ADKKVSBDTUXNX7HG7UFLGX2?issuepage=4) · DE  
    S. 4: komunikat biura prasowego kolei w Szczecinie o zderzeniu pociągu z drezyną — Odczyt ze skanu · XII 2026
+
+104. [Głos Koszaliński / Głos Słupski, 10 XI 1971, nr 314 (6070)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) · PL  
+   S. 2: „Jak gospodarzymy”, Sąpolno i Nowa Wieś, asfalt na ulicach i plan sklepu. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000, nr 41 (102)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
+   S. 2: podpis pod zdjęciem o nauce języków w Nowej Wsi i Sąpolnie. W tekście maszynowym polskie litery są zepsute. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+   S. 6: „Dożynki z tradycją”, święto plonów w świetlicy w Nowej Wsi. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
