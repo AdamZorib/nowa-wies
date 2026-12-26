@@ -124,6 +124,10 @@ W listopadzie 1900 roku kupiec Jacks chciał sprzedać swój sklep w Neuguth.
 
 W 1895 roku mieszkało tu dwunastu Żydów, dziesięć lat później już tylko czworo. [22](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Czy należał do nich Jacks, nie wiemy.
 
+### Posada za oceanem
+
+W listopadzie 1901 roku nauczyciel Franz Schlumm z Nowej Wsi dostał nową posadę. Była w Chile, w Ameryce Południowej. Od 15 stycznia 1902 roku miał uczyć w niemieckim seminarium w Valparaíso, mieście nad Oceanem Spokojnym. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1) Seminarium to najpewniej szkoła dla przyszłych nauczycieli. Czy tam popłynął i czy wrócił, nie wiemy.
+
 ### Trzecia stacja
 
 W październiku 1901 roku kolej szukała firm, które postawią budynki na przystankach w Sąpolnie, Przechlewie i Nowej Wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) Osobno szukano kogoś do wykopania studni. [27](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Rok później przyjechał pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo) Budynek stacji nie postał długo. Na początku stycznia 1905 roku spłonął w nocy. Dlaczego, nie wyjaśniono od razu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4) Najpewniej postawiono nowy, bo w 1949 roku dziennikarz opisał tu pusty budynek z piecem kaflowym. [78](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-088246_254419/page/n2/mode/1up) Stacja leżała prawie półtora kilometra od placu. Na mapie z 1935 roku domy ciągną się w jego stronę wzdłuż długiej ulicy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
@@ -281,6 +285,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1900** — Kupiec Jacks sprzedaje sklep. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962)
 
 **15 X 1901** — Przetarg na budynki przystanku. [26](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762)
+
+**XI 1901** — Nauczyciel Schlumm dostaje posadę w Chile. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1)
 
 **1902** — Pierwszy pociąg. [28](https://de.wikipedia.org/wiki/Przechlewo)
 
@@ -721,6 +727,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+84. [„Die Presse”, Toruń, nr 268, 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_268_163961/page/n1) · DE  
+   Wiadomość z 8 listopada: nauczyciel z Nowej Wsi dostaje posadę w Valparaíso — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
