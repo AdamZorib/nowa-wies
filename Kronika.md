@@ -96,7 +96,7 @@ Gazeta nie podała powiatu, a wsi o nazwie Neuguth było kilka. Najpewniej cho
 
 ### Stu siedemdziesięciu jeden na jednego
 
-Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Nazywał się Hugo Schmidt i nie miał jeszcze trzydziestu lat. Uczniów wpisano stu siedemdziesięciu jeden. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) To ogromna liczba, bo cała wieś miała wtedy około 470 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Część dzieci przychodziła najpewniej z okolicy.
+Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Nazywał się Hugo Schmidt i nie miał jeszcze trzydziestu lat. Uczniów wpisano stu siedemdziesięciu jeden. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) To ogromna liczba, bo cała wieś miała wtedy około 470 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Część dzieci przychodziła najpewniej z okolicy. Szkoła była ewangelicka. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W listopadzie 1900 roku urzędowy wykaz podaje przy Nowej Wsi już dwie posady nauczycieli i oba wyznania, katolickie i ewangelickie. [87](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 Wiosną część ludzi wyjeżdżała do pracy za Łabę, głównie na pola buraków w Saksonii. W książce z 1890 roku naliczono we wsi dwanaście takich osób na 473 mieszkańców. [77](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
@@ -756,6 +756,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 107 wpisów z miejscem Neuguth (albo Neugut), Kreis Schlochau, 84 różne nazwiska z imieniem, 15 ze słowem „tot”. Także z przekręconą nazwą, na przykład Menguth. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+87. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 58: Neuguth, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
