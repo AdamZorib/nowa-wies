@@ -346,6 +346,8 @@ Na początku 1970 roku Nowa Wieś była jednym z pięciu miejsc w województw
 
 Potem na torfowiskach koło Nowej Wsi miała powstać prawdziwa plantacja. Zależało na niej grupie tutejszych rolników. Gazeta pisała, że na Zachodzie cena za kilogram sięga pół dolara. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224) Czy plantacja powstała, nie wiemy.
 
+W grudniu 1972 roku małe poletko jeszcze było. Gazeta wymieniła Nową Wieś wśród czterech miejsc w województwie, gdzie na próbę rosła żurawina, nasza z bagien i amerykańska o dużych owocach. W Bruskowie koło Słupska owoce zebrano już tego roku. Dużą plantację planowano gdzie indziej, koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/) w powiecie szczecineckim. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72424)
+
 ### Dywanik na ulicach
 
 W listopadzie 1971 roku gazeta chwaliła zmiany w powiecie. Napisała, że w Nowej Wsi i w [Sąpolnie](https://adamzorib.github.io/sapolno/) położono na ulicach „dywanik asfaltowy”, bo domagali się tego mieszkańcy. Zdecydowano też, że stary budynek w Nowej Wsi zostanie przerobiony na sklep. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71378) Który to był budynek i czy sklep powstał, nie wiemy.
@@ -1097,6 +1099,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [Königlich Preußische Ordensliste, dodatek za lata 1895/96](https://www.digitale-sammlungen.de/de/view/bsb11792661?page=168) · DE  
    S. 162: Brenner, przełożony gminy Neuguth w powiecie człuchowskim, Allgemeines Ehrenzeichen, 18 stycznia 1896 roku. — Odczyt ze skanu · XII 2026
+
+137. [„Głos Koszaliński”, nr 348 (6469), 13 XII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72424) · PL  
+   S. 4: „Plantacje żurawin”, cztery doświadczalne plantacje, wśród nich Nowa Wieś w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
