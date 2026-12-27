@@ -312,7 +312,7 @@ Przyjęła też pięcioro młodszego rodzeństwa tego chłopca, zwolnione z obo
 
 Walki o Przechlewo skończyły się 28 lutego 1945 roku. W marcu w gminie pojawili się pierwsi osadnicy. 15 sierpnia zaczęto w Nowej Wsi organizować szkołę. W tym samym miesiącu znów ruszył pociąg. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
-We wrześniu 1947 roku mieszkało tu 79 rodzin polskich i jedenaście ukraińskich. [35](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców wysiedlono tego lata z południowo-wschodniej Polski, w akcji „Wisła”. Tu mieli zacząć od nowa, wśród ludzi, którzy sami przyjechali niedawno.
+We wrześniu 1947 roku mieszkało tu 79 rodzin polskich i jedenaście ukraińskich. [35](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców wysiedlono w tym samym roku z południowo-wschodniej Polski, w akcji „Wisła”. Tu mieli zacząć od nowa, wśród ludzi, którzy sami przyjechali niedawno.
 
 ### Tartak przy młynie
 
@@ -362,7 +362,7 @@ Zaraz potem rozbudowano szkołę. Wieś dostała za 1985 rok tytuł „Sołectwo
 
 ### Szyny na złom
 
-Dawniej z tartaków w Nowej Wsi i [Bielsku](https://adamzorib.github.io/bielsko/) oraz ze składnicy w Nowej Brdzie odjeżdżało codziennie około trzydziestu wagonów z drewnem. Pociągi osobowe jeździły najpewniej do 1991 roku. [28](https://de.wikipedia.org/wiki/Przechlewo) Towarowe znikły około 1992 roku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 1995 roku kolej postanowiła rozebrać tory. Dyrektor firmy „Poltarex”, która miała tartak w Bielsku, proponował, że wymieni zużyte podkłady. Kolej się nie zgodziła. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+Dawniej z tartaków w Nowej Wsi i [Bielsku](https://adamzorib.github.io/bielsko/) oraz ze składnicy w Nowej Brdzie odjeżdżało codziennie około trzydziestu wagonów z drewnem. Pociągi osobowe jeździły najpewniej do 1991 roku. [28](https://de.wikipedia.org/wiki/Przechlewo) Towarowe znikły około 1992 roku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) W 1995 roku kolej postanowiła rozebrać tory. Dyrektor firmy „Poltarex”, która miała tartak w Bielsku, proponował, że wymieni zużyte podkłady. Kolej się nie zgodziła. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) Rozbiórkę zaczęto jednak dopiero w 2006 roku. Pisze o tym [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#pociag).
 
 W styczniu 2009 roku „Poltarex” złożył wniosek o upadłość. W trzech tartakach, w Bielsku, [Polnicy](https://adamzorib.github.io/polnica/) i Nowej Wsi, pracę straciły 72 osoby. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) W Nowej Wsi zostało kilku ludzi. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82341)
 
