@@ -190,6 +190,12 @@ Pod koniec 1906 roku sąd w Człuchowie wpisał do swojej księgi pierwszą sp
 
 W marcu 1910 roku spółkę już zamykano. 6 marca sąd ogłosił jej upadłość. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38) W 1922 roku młyn w Nowej Wsi miał Max Fischer. 31 października sąd wpisał jego firmę do rejestru. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=24) W marcu 1934 roku ją wykreślono. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54GS6AJ2WMNUMCTA6KBRK45RF2PD47LN?issuepage=19) Tartak z młynem był we wsi jeszcze w 1947 roku. [37](https://polona.pl/preview/a28753bd-996a-4d9f-ba10-06ed55e1bd71) Czy to wciąż ten sam zakład, nie wiemy.
 
+### Pociągi na zabawę
+
+Latem 1909 roku towarzystwo śpiewacze z Nowej Wsi urządziło zabawę na placu przy stacji. Przyjechały chóry z Neukrug i z [Konarzyn](https://adamzorib.github.io/konarzyny/). Przyszło wiele setek ludzi. Pomogła kolej: dyrekcja w Gdańsku zmieniła rozkład jazdy i mogły dojechać całe rodziny. [143](https://pbc.gda.pl/dlibra/publication/edition/41915)
+
+Gości witał przewodniczący towarzystwa, właściciel młyna Jakoby. To najpewniej Jacoby ze spółki z Honigiem. Chórem z Nowej Wsi kierował nauczyciel Steffen. Grała orkiestra wojskowa z Grudziądza. Były strzelnica, budy z grą w kości, loteria, fajerwerki, tańce pod gołym niebem i pochód z pochodniami. [143](https://pbc.gda.pl/dlibra/publication/edition/41915) Dnia zabawy gazeta nie podała. Wiadomość o niej ma datę 26 lipca.
+
 ### Wypadek przy kotle
 
 Niedaleko wsi leżała osada z młynem, Prechlauer Mühle, dzisiejsze Przechlewko. Rano 17 stycznia 1912 roku pracował tam przy kotle Karl Schlichter z Człuchowa. Uczył się na ślusarza. Poparzył się tak ciężko, że odwieziono go do szpitala w Chojnicach. Gazeta pisała, że może nie przeżyć. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5) Co było dalej, nie wiemy.
@@ -477,6 +483,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1905** — Pali się budynek stacji. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549484/page/n4)
 
 **IV 1907** — Gazeta pisze o pożarze u Isbauera. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599216)
+
+**VII 1909** — Zabawa towarzystwa śpiewaczego przy stacji. [143](https://pbc.gda.pl/dlibra/publication/edition/41915)
 
 **6 III 1910** — Sąd ogłasza upadłość spółki Honig i Jacoby. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLY3AABWKIXPNMNJEUTXDF54NIKOPVGK?issuepage=38)
 
@@ -1147,6 +1155,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 142. [„Historia Nadleśnictwa Niedźwiady”, 2004](https://niedzwiady.szczecinek.lasy.gov.pl/c/document_library/get_file?uuid=54430d02-171b-4031-89ec-c8a51897681b&groupId=20655970) · PL  
    Plantacja nasienna sosny w Nowej Wsi, 16,93 hektara. — Opracowanie wtórne · odczyt XII 2026
+
+143. [„Konitzer Tageblatt”, Chojnice, nr 175, 29 VII 1909](https://pbc.gda.pl/dlibra/publication/edition/41915) · DE  
+   S. 2, wiadomość z Człuchowa z 26 lipca o letniej zabawie towarzystwa „Gesangverein Neuguth”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
