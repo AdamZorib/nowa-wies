@@ -102,6 +102,10 @@ Gazeta nie podała powiatu, a wsi o nazwie Neuguth było kilka. Najpewniej cho
 
 Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Nazywał się Hugo Schmidt i nie miał jeszcze trzydziestu lat. Uczniów wpisano stu siedemdziesięciu jeden. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) To ogromna liczba, bo cała wieś miała wtedy około 470 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Część dzieci przychodziła najpewniej z okolicy. Szkoła była ewangelicka. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W listopadzie 1900 roku urzędowy wykaz podaje przy Nowej Wsi już dwie posady nauczycieli i oba wyznania, katolickie i ewangelickie. [87](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
+### Gospodarstwo za jedną trzecią ceny
+
+Pod koniec stycznia 1888 roku korespondent gazety z [Przechlewa](https://adamzorib.github.io/przechlewo/) napisał, że gospodarstwo Zandera z Nowej Wsi sprzedano na przymusowej licytacji. Kiedyś Zander zapłacił za nie 12 000 marek. Teraz poszło za 4200. Dodał, że widać po tym, jak bardzo staniały także małe gospodarstwa. [138](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_028_153496/page/n1)
+
 ### Na buraki do Saksonii
 
 Wiosną część ludzi wyjeżdżała ze wsi do pracy za Łabę, głównie na pola buraków w Saksonii. W książce z 1890 roku naliczono we wsi dwanaście takich osób na 473 mieszkańców. [77](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
@@ -141,6 +145,14 @@ Około 1900 roku nauczyciel Spors z Neuguth podarował muzeum w Gdańsku kawa
 ![Dar nauczyciela Sporsa](assets/urna1900.webp)
 
 Sprawozdanie muzeum w Gdańsku. Zdanie o nauczycielu z Neuguth jest w lewej kolumnie. Urna na zdjęciu pochodzi z innej wsi, z Blękwitu. [24](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47)
+
+### Las na torfie
+
+W czerwcu 1900 roku przez kilka dni palił się las gospodarzy z Nowej Wsi. Rósł na torfie. Były tam stare pniaki i młode drzewa, które miały około piętnastu lat. Gdy gazeta o tym pisała, spłonęło już ponad osiem mórg, czyli około dwóch hektarów. [139](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2) Kiedy ogień zgasł, nie wiemy.
+
+![Od kilku dni pali się las](assets/u_las1900.webp)
+
+Wiadomość o pożarze lasu gospodarzy z „Neuguth, Kreis Schlochau”, czyli z Nowej Wsi. [139](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2)
 
 ### „Dobre źródło utrzymania”
 
@@ -197,6 +209,14 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Oto te nazwiska. Na listach z 1914 roku: Johs. von Pruski. Z 1915 roku: Hermann Pantel, Julius Teschendorf, Bernhard Mausolf, Richard Kaps. Z 1916 roku: Reinhold Sieg, Johann Meyer, Franz Roggenbuck, Max Teschendorf, Georg Ziemer. Z 1917 roku: Franz Gierschewski, Martin Braun, Reinhold Schramm, Wilhelm Völzke. Z 1918 roku: Johann Schütz. [86](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Hermann Pantel z 64. rezerwowego pułku piechoty jest na liście rannych z 13 listopada 1915 roku. Sześć dni później wydrukowano, że nie żyje. [86](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+### W odwiedzinach
+
+Johann Fahr urodził się w Nowej Wsi. Walczył w wojnie z Francją w latach 1870–1871. Na starość mieszkał gdzie indziej. Jesienią 1918 roku przyjechał do Nowej Wsi w odwiedziny i tu umarł. Miał 71 lat. Żona Emilie dała ogłoszenie do gazety. Podpisała je w Toruniu, więc tam najpewniej mieszkali. Ciało miano przewieźć, a pogrzeb wyznaczono na 4 listopada w Gramtschen, czyli w Grębocinie pod Toruniem. [140](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_259_170574/page/n3)
+
+![Johann Fahr](assets/u_fahr1918.webp)
+
+„W swoim miejscu urodzenia Neuguth, gdzie był z wizytą”. Tak zaczyna się ogłoszenie żony w toruńskiej gazecie. [140](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_259_170574/page/n3)
 
 ## 1918–1945 · Za polami Polska
 
@@ -340,6 +360,10 @@ W kwietniu 1967 roku gazeta wydrukowała list z Nowej Wsi. Zamiast nazwiska d
 
 Redakcja odpowiedziała. W Koszalinie sieci sprzedawano tylko rybakom morskim. Ci, którzy łowili w jeziorach, mieli jeździć do Gdyni. Wyjazd mógł jednak kosztować więcej niż sama sieć. Gazeta poradziła więc napisać do dyrekcji w Gdyni i podać dokładne wymiary. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66419) Czy B. M. dostał sieć, nie wiemy.
 
+### Las na dawnych polach
+
+Leśnictwo Nowa Wieś to dziewiętnaście osobnych kawałków lasu. Duża ich część rośnie na dawnych polach. Posadzono ją głównie w latach sześćdziesiątych. [141](https://niedzwiady.szczecinek.lasy.gov.pl/lesnictwa) Na prawie siedemnastu hektarach rosną sosny, z których zbiera się nasiona na nowe drzewa. [142](https://niedzwiady.szczecinek.lasy.gov.pl/c/document_library/get_file?uuid=54430d02-171b-4031-89ec-c8a51897681b&groupId=20655970) Leśnicy piszą, że była to pierwsza taka plantacja w szczecineckiej dyrekcji lasów. [141](https://niedzwiady.szczecinek.lasy.gov.pl/lesnictwa) Kiedy ją założono, nie ustaliliśmy. Nad Lipczynką i Kanałem Nowa Wieś są dobre miejsca dla bobrów. Koło rzeki stoi dąb, który ma w obwodzie 430 centymetrów. [141](https://niedzwiady.szczecinek.lasy.gov.pl/lesnictwa)
+
 ### Żurawina z Ameryki
 
 Na początku 1970 roku Nowa Wieś była jednym z pięciu miejsc w województwie, w których na próbę sadzono żurawinę, amerykańską i krajową. Wszystkie poletka razem miały tylko około dziesięciu arów. Jeszcze w tym samym roku miały być dwa razy większe. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70224)
@@ -426,6 +450,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Około tego roku: jeden nauczyciel i 171 uczniów. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
+**29 I 1888** — Wiadomość o licytacji: gospodarstwo Zandera poszło za 4200 marek. [138](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_028_153496/page/n1)
+
 **1893** — Wybory. Potem spór, czy folwark Eichenfelde wolno było doliczyć do Neuguth. [19](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
 
 **II 1894** — Pastor z Sąpolna założył towarzystwa, także w Nowej Wsi. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_046_246702)
@@ -435,6 +461,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 I 1896** — Sołtys Brenner dostaje pruskie odznaczenie. [136](https://www.digitale-sammlungen.de/de/view/bsb11792661?page=168)
 
 **27 VII 1899** — Grad niszczy pola. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_178_259423)
+
+**VI 1900** — Pali się las na torfie. [139](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2)
 
 **XI 1900** — Kupiec Jacks sprzedaje sklep. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_270_260962)
 
@@ -457,6 +485,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 I 1912** — Uczeń ślusarza parzy się przy kotle. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_015_166501/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 15 nazwiskach słowo „nie żyje”. [86](https://doi.org/10.5281/zenodo.18330751)
+
+**jesień 1918** — Johann Fahr umiera w odwiedzinach w rodzinnej wsi. [140](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_259_170574/page/n3)
 
 **1920** — Nowa granica. Konarzyny są w Polsce, Neuguth w Niemczech. [31](https://polona.pl/preview/00fbeda9-9b54-4b81-b2b5-b53c6f5f094a)
 
@@ -1103,6 +1133,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 137. [„Głos Koszaliński”, nr 348 (6469), 13 XII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72424) · PL  
    S. 4: „Plantacje żurawin”, cztery doświadczalne plantacje, wśród nich Nowa Wieś w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
 
+138. [„Thorner Presse”, nr 28, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_028_153496/page/n1) · DE  
+   S. 2, wiadomość z Przechlewa z 29 stycznia: licytacja gospodarstwa Zandera w Neuguth. — Odczyt ze skanu · XII 2026
+
+139. [„Der Gesellige”, Grudziądz, nr 139, 17 VI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2) · DE  
+   Od kilku dni pali się las gospodarzy z Neuguth. — Odczyt ze skanu · XII 2026
+
+140. [„Die Presse”, Toruń, nr 259, 3 XI 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_259_170574/page/n3) · DE  
+   Ogłoszenie żony o śmierci Johanna Fahra, z datą 30 października 1918 roku. — Odczyt ze skanu · XII 2026
+
+141. [Nadleśnictwo Niedźwiady, strona o leśnictwach](https://niedzwiady.szczecinek.lasy.gov.pl/lesnictwa) · PL  
+   Leśnictwo Nowa Wieś: 19 kawałków lasu, zalesione pola, plantacja sosen, bobry i dąb. — Strona internetowa · XII 2026
+
+142. [„Historia Nadleśnictwa Niedźwiady”, 2004](https://niedzwiady.szczecinek.lasy.gov.pl/c/document_library/get_file?uuid=54430d02-171b-4031-89ec-c8a51897681b&groupId=20655970) · PL  
+   Plantacja nasienna sosny w Nowej Wsi, 16,93 hektara. — Opracowanie wtórne · odczyt XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Nie znaleźliśmy dokumentu założenia wsi. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Nie znaleźliśmy dokumentu założenia wsi. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Nowej Wsi, w: Ziemia Czarne, https://adamzorib.github.io/nowa-wies/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
